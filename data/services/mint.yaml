@@ -1,0 +1,113 @@
+service: mint
+name: Mint
+company: intuit
+url: https://mint.intuit.com
+wikipedia: https://en.wikipedia.org/wiki/Intuit_Mint
+
+changes:
+  - id: shutdown
+    date: 2024-03-23
+    date_kind: effective
+    category: removed-feature
+    title: Intuit shuts down Mint and offers to move its users to Credit Karma
+    question: When did Mint shut down?
+    what_changed: >-
+      Intuit shut down Mint, its free budgeting app, after 23 March 2024. Intuit announced on 31
+      October 2023 that Mint was going away, first for 1 January 2024, and offered to move most
+      account balances, net worth history and 3 years of transactions to Credit Karma, which had no
+      monthly or category budgets.
+    before: Mint, with its budgets
+    after: Credit Karma, with no monthly or category budgets
+    user_impact: >-
+      Mint users had to choose between moving to Credit Karma without their monthly and category
+      budgets, or downloading their data and leaving.
+    company_said: >-
+      Credit Karma said Mint was being reimagined as part of Credit Karma, and that Minters would
+      get Credit Karma's features along with some of Mint's most popular ones.
+    severity: 3
+    status: in-force
+    sources:
+      - url: https://mint.intuit.com/support/en-us/help-article/export-transactions/need-know-mint-moving-credit-karma/L30uqxD8W_US_en_US
+        publisher: Mint Help
+        kind: primary
+        published: 2023-11
+        archive: https://web.archive.org/web/20231113232432/https://mint.intuit.com/support/en-us/help-article/export-transactions/need-know-mint-moving-credit-karma/L30uqxD8W_US_en_US
+        quote: >-
+          Mint will go away, but some of the most popular Mint-like features are available on
+          Intuit Credit Karma.
+      - url: https://mint.intuit.com/support/en-us/help-article/export-transactions/need-know-mint-moving-credit-karma/L30uqxD8W_US_en_US
+        publisher: Mint Help
+        kind: primary
+        published: 2023-11
+        archive: https://web.archive.org/web/20231113232432/https://mint.intuit.com/support/en-us/help-article/export-transactions/need-know-mint-moving-credit-karma/L30uqxD8W_US_en_US
+        quote: >-
+          As a current Mint user, you can transfer most of your financial account balances,
+          historical net worth, and three years of transactions over to Credit Karma. While Credit
+          Karma doesn’t offer the ability to set monthly and category budgets
+      - url: https://mint.intuit.com/support/en-us/help-article/export-transactions/need-know-mint-moving-credit-karma/L30uqxD8W_US_en_US
+        publisher: Mint Help
+        kind: primary
+        published: 2023-11
+        archive: https://web.archive.org/web/20231113232432/https://mint.intuit.com/support/en-us/help-article/export-transactions/need-know-mint-moving-credit-karma/L30uqxD8W_US_en_US
+        quote: >-
+          Once your financial account data is moved over, you’ll no longer be able to access your
+          Mint profile, but your Mint transaction data will still be available for download.
+      - url: https://www.creditkarma.com/about/releases/intuit-credit-karma-welcomes-all-minters
+        publisher: Credit Karma
+        kind: primary
+        published: 2023-10-31
+        archive: https://web.archive.org/web/20231107195404/https://www.creditkarma.com/about/releases/intuit-credit-karma-welcomes-all-minters
+        quote: >-
+          October 31, 2023 Intuit Credit Karma welcomes all Minters! We are reimagining Mint as part
+          of Intuit Credit Karma
+      - url: https://www.creditkarma.com/about/releases/intuit-credit-karma-welcomes-all-minters
+        publisher: Credit Karma
+        kind: primary
+        published: 2023-10-31
+        archive: https://web.archive.org/web/20231107195404/https://www.creditkarma.com/about/releases/intuit-credit-karma-welcomes-all-minters
+        quote: >-
+          Credit Karma is thrilled to invite all Minters to continue their financial journey on
+          Credit Karma, where they will have access to Credit Karma’s suite of features, products,
+          tools and services, including some of Mint’s most popular features.
+      - url: https://www.theverge.com/2024/3/22/24109180/its-time-to-wave-goodbye-to-mint-intuits-free-budgeting-app
+        publisher: The Verge
+        kind: press
+        published: 2024-03-22
+        archive: https://web.archive.org/web/20240612134357/https://www.theverge.com/2024/3/22/24109180/its-time-to-wave-goodbye-to-mint-intuits-free-budgeting-app
+        quote: >-
+          The company was originally going to shut it down on January 1st, but now the end has
+          finally come: Mint will disappear after tomorrow, March 23rd
+      - url: https://mint.intuit.com/
+        publisher: Mint
+        kind: primary
+        published: 2024-03-23
+        archive: https://web.archive.org/web/20240323063046/https://mint.intuit.com/
+        quote: >-
+          Mint has been reimagined on Credit Karma. Reviewing transactions, monitoring your spending
+          and tracking your net worth now have a new home.
+      - url: https://www.theverge.com/2023/11/2/23943254/mint-intuit-shutting-down-credit-karma
+        publisher: The Verge
+        kind: press
+        published: 2023-11-02
+        archive: https://web.archive.org/web/20231102203937/https://www.theverge.com/2023/11/2/23943254/mint-intuit-shutting-down-credit-karma
+        quote: >-
+          Intuit announced on Tuesday that Mint will get absorbed into Intuit's other service,
+          Credit Karma, when it officially goes away on January 1st, 2024
+      - url: https://www.theverge.com/2023/11/2/23943254/mint-intuit-shutting-down-credit-karma
+        publisher: The Verge
+        kind: press
+        published: 2023-11-02
+        archive: https://web.archive.org/web/20231102203937/https://www.theverge.com/2023/11/2/23943254/mint-intuit-shutting-down-credit-karma
+        quote: >-
+          it still doesn't come with the same budget tracking tool that many people specifically use
+          Mint for
+      - url: https://www.theverge.com/2023/11/2/23943254/mint-intuit-shutting-down-credit-karma
+        publisher: The Verge
+        kind: press
+        published: 2023-11-02
+        archive: https://web.archive.org/web/20231102203937/https://www.theverge.com/2023/11/2/23943254/mint-intuit-shutting-down-credit-karma
+        quote: Mint had 3.6 million monthly active users as of 2021, Bloomberg reports
+    added: 2026-11-30
+    updated: 2026-11-30
+    sources_checked: 2026-11-30
+    status_checked: 2026-11-30

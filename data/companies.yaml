@@ -220,3 +220,8 @@
   name: Vorwerk
   url: https://www.vorwerk.com
   wikipedia: https://en.wikipedia.org/wiki/Vorwerk
+
+- id: intuit
+  name: Intuit
+  url: https://www.intuit.com
+  wikipedia: https://en.wikipedia.org/wiki/Intuit
