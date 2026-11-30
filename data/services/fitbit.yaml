@@ -1,0 +1,247 @@
+service: fitbit
+name: Fitbit
+company: google
+url: https://www.fitbit.com
+crw: https://consumerrights.wiki/w/Fitbit
+wikipedia: https://en.wikipedia.org/wiki/Fitbit
+
+changes:
+  - id: challenges-adventures-removed
+    date: 2023-02-17
+    date_kind: reported
+    effective: 2023-03-27
+    category: removed-feature
+    title: Fitbit removes Challenges, Adventures and Open Groups from its app
+    what_changed: >-
+      9to5Google reported on 17 February 2023 that the Fitbit app would lose Challenges, Adventure
+      Races, Solo Adventures and Open Groups on 27 March 2023. Challenges and adventures in progress
+      ended, and trophies earned in Adventures were no longer available.
+    user_impact: >-
+      Fitbit users who competed with friends and family in challenges or walked virtual adventures
+      lost them, with Fitbit pointing them to private closed groups, the Friends leaderboard and the
+      Community Feed instead.
+    company_said: >-
+      Fitbit said it was streamlining areas of the app as it worked on enhancing it with Google
+      technology.
+    severity: 2
+    status: in-force
+    related: [fitbit/google-account-required]
+    sources:
+      - url: https://9to5google.com/2023/03/27/fitbit-challenges-groups-removed/
+        publisher: 9to5Google
+        kind: press
+        published: 2023-03-27
+        archive: https://web.archive.org/web/20230327180727/https://9to5google.com/2023/03/27/fitbit-challenges-groups-removed/
+        quote: >-
+          Fitbit has today pulled the plug on challenges and open groups, two longtime features of its
+          app.
+      - url: https://9to5google.com/2023/03/27/fitbit-challenges-groups-removed/
+        publisher: 9to5Google
+        kind: press
+        published: 2023-03-27
+        archive: https://web.archive.org/web/20230327180727/https://9to5google.com/2023/03/27/fitbit-challenges-groups-removed/
+        quote: >-
+          As a result, we’re streamlining areas of the Fitbit app and will remove all challenges,
+          including adventures, and trophies on March 27, 2023.
+      - url: https://9to5google.com/2023/02/17/fitbit-challenges-adventures/
+        publisher: 9to5Google
+        kind: press
+        published: 2023-02-17
+        archive: https://web.archive.org/web/20230330061400/https://9to5google.com/2023/02/17/fitbit-challenges-adventures/
+        quote: >-
+          The Fitbit app is set to lose Challenges & Adventures and support for Open Groups on March
+          27 as the integration with Google continues.
+      - url: https://9to5google.com/2023/02/17/fitbit-challenges-adventures/
+        publisher: 9to5Google
+        kind: press
+        published: 2023-02-17
+        archive: https://web.archive.org/web/20230330061400/https://9to5google.com/2023/02/17/fitbit-challenges-adventures/
+        quote: >-
+          In progress challenges and adventures will automatically end and starting a new challenge
+          or adventure will no longer be available. The Fitbit app is also losing support for Open
+          Groups, but you can still create private closed groups with friends.
+      - url: https://9to5google.com/2023/02/17/fitbit-challenges-adventures/
+        publisher: 9to5Google
+        kind: press
+        published: 2023-02-17
+        archive: https://web.archive.org/web/20230330061400/https://9to5google.com/2023/02/17/fitbit-challenges-adventures/
+        quote: >-
+          In removing Adventures, which never added new locations, earned trophies will no longer be
+          available.
+      - url: https://9to5google.com/2023/02/17/fitbit-challenges-adventures/
+        publisher: 9to5Google
+        kind: press
+        published: 2023-02-17
+        archive: https://web.archive.org/web/20230330061400/https://9to5google.com/2023/02/17/fitbit-challenges-adventures/
+        quote: As an alternative, Fitbit points to the Friends leaderboard and Community Feed.
+    added: 2026-11-22
+    updated: 2026-11-30
+    sources_checked: 2026-11-30
+    status_checked: 2026-11-30
+
+  - id: google-account-required
+    date: 2026-05-19
+    date_kind: effective
+    category: lock-out
+    title: Fitbit stops working with a Fitbit account, only with a Google Account
+    question: When did Fitbit accounts stop working?
+    what_changed: >-
+      From 19 May 2026 you couldn't use Fitbit with a Fitbit account, only with a Google Account. Google first set the cut-off for 2 February 2026 in March 2025, saying data that
+      wasn't moved would be deleted, then pushed it to 19 May and said it would begin processing
+      data deletions on 15 July 2026.
+    before: Fitbit with its own Fitbit account
+    after: Fitbit with a Google Account only
+    user_impact: >-
+      Fitbit users who hadn't moved to a Google Account couldn't use the app until they did, and
+      Google said it would start deleting data that hadn't been moved from 15 July 2026.
+    severity: 2
+    status: in-force
+    related: [fitbit/challenges-adventures-removed]
+    sources:
+      - url: https://support.google.com/googlehealth/answer/14237024
+        publisher: Google Health Help
+        kind: primary
+        published: 2026-07-27
+        archive: https://web.archive.org/web/20260727043246/https://support.google.com/googlehealth/answer/14237024
+        quote: >-
+          Starting May 19, you will no longer be able to access the app with your Fitbit Account.
+          You will not be able to use other parts of the app until you move to a Google Account.
+      - url: https://support.google.com/fitbit/answer/14237024
+        publisher: Fitbit Help
+        kind: primary
+        published: 2026-05-18
+        archive: https://web.archive.org/web/20260518131906/https://support.google.com/fitbit/answer/14237024
+        quote: >-
+          Important: After May 19, 2026, you can no longer access Fitbit with your Fitbit account.
+      - url: https://support.google.com/fitbit/answer/14237024
+        publisher: Fitbit Help
+        kind: primary
+        published: 2026-05-18
+        archive: https://web.archive.org/web/20260518131906/https://support.google.com/fitbit/answer/14237024
+        quote: >-
+          You can still download or delete your data any time before we begin processing data
+          deletions on July 15, 2026.
+      - url: https://support.google.com/fitbit/answer/14237024
+        publisher: Fitbit Help
+        kind: primary
+        published: 2025-04-10
+        archive: https://web.archive.org/web/20250410001355/https://support.google.com/fitbit/answer/14237024
+        quote: >-
+          Important: After February 2, 2026, you can no longer access Fitbit with your Fitbit
+          account.
+      - url: https://9to5google.com/2025/03/28/fitbit-google-account-2026/
+        publisher: 9to5Google
+        kind: press
+        published: 2025-03-28
+        archive: https://web.archive.org/web/20250810070425/https://9to5google.com/2025/03/28/fitbit-google-account-2026/
+        quote: >-
+          Your historical data will not be retained beyond 2 February 2026 (except as needed to
+          comply with laws), and your account and data will be deleted.
+      - url: https://9to5google.com/2026/01/31/fitbit-google-account-may-2026-deadline/
+        publisher: 9to5Google
+        kind: press
+        published: 2026-01-31
+        archive: https://web.archive.org/web/20260514194326/https://9to5google.com/2026/01/31/fitbit-google-account-may-2026-deadline/
+        quote: >-
+          Google says that users on a Fitbit account who do not migrate will be able to download
+          their Fitbit data anytime prior to July 15, 2026, at which point that data will be deleted.
+    added: 2026-11-22
+    updated: 2026-11-30
+    sources_checked: 2026-11-30
+    status_checked: 2026-11-30
+
+  - id: web-dashboard-shut
+    date: 2024-06-11
+    date_kind: announced
+    effective: 2024-07-08
+    category: removed-feature
+    title: Fitbit shuts its fitbit.com web dashboard in favour of the app
+    what_changed: >-
+      Fitbit said on 11 June 2024 that its fitbit.com web dashboard would close after 8 July 2024,
+      so seeing your data and logging it in a browser went. Fitbit said the details and logging
+      were available in the app.
+    before: Fitbit data and logging on fitbit.com in a browser
+    after: The Fitbit app
+    user_impact: >-
+      People who logged food or read their data on the bigger web dashboard had to use the phone app
+      instead.
+    company_said: >-
+      Fitbit said folding the dashboard into the app would let it focus on features that give users
+      more valuable insights.
+    severity: 2
+    status: in-force
+    sources:
+      - url: https://community.fitbit.com/t5/Fitbit-com-Dashboard/Fitbit-com-web-dashboard-is-transitioning-to-the-Fitbit-app/td-p/5613159
+        publisher: Fitbit Community
+        kind: primary
+        published: 2024-06-11
+        archive: https://web.archive.org/web/20240612112857/https://community.fitbit.com/t5/Fitbit-com-Dashboard/Fitbit-com-web-dashboard-is-transitioning-to-the-Fitbit-app/td-p/5613159?nobounce
+        quote: >-
+          The web browser will no longer offer access to the Fitbit.com dashboard after July 8, 2024
+      - url: https://community.fitbit.com/t5/Fitbit-com-Dashboard/Fitbit-com-web-dashboard-is-transitioning-to-the-Fitbit-app/td-p/5613159
+        publisher: Fitbit Community
+        kind: primary
+        published: 2024-06-11
+        archive: https://web.archive.org/web/20240612112857/https://community.fitbit.com/t5/Fitbit-com-Dashboard/Fitbit-com-web-dashboard-is-transitioning-to-the-Fitbit-app/td-p/5613159?nobounce
+        quote: >-
+          Consolidating the Fitbit.com dashboard into the Fitbit app is a part of that mission, and
+          will allow us to focus on features that provide even more valuable insights to our users.
+      - url: https://9to5google.com/2024/06/11/fitbit-web-dashboard/
+        publisher: 9to5Google
+        kind: press
+        published: 2024-06-11
+        archive: https://web.archive.org/web/20240612131124/https://9to5google.com/2024/06/11/fitbit-web-dashboard/
+        quote: >-
+          some people really like the large web interface and additional functionality (related to
+          food logging) compared to the simplified mobile apps.
+    added: 2026-11-23
+    updated: 2026-11-23
+    sources_checked: 2026-11-23
+    status_checked: 2026-11-23
+
+  - id: app-gallery-third-party-ended
+    date: 2026-11-09
+    date_kind: announced
+    effective: 2026-11-28
+    category: removed-feature
+    title: Fitbit Versa and Sense watches can't get new third-party apps or clock faces
+    what_changed: >-
+      Google said on 9 November 2026 that from 28 November the Fitbit App Gallery would only offer
+      apps and clock faces made by Fitbit and Google. That's on the Versa, Versa 2, Versa 3, Versa
+      4, Sense and Sense 2, and developers can't upload new apps or update the ones already there.
+    before: Third-party apps and clock faces in the Fitbit App Gallery
+    after: Fitbit and Google's own only
+    user_impact: >-
+      Versa and Sense owners keep the third-party apps and clock faces already on their watch, but
+      can't get new ones or updates, or reinstall one after deleting it or a factory reset.
+    severity: 2
+    status: scheduled
+    sources:
+      - url: https://support.google.com/googlehealth/blog/477099339/important-update-to-the-fitbit-app-gallery
+        publisher: Google Health Community
+        kind: primary
+        published: 2026-11-09
+        archive: https://web.archive.org/web/20261130201528/https://support.google.com/googlehealth/blog/477099339/important-update-to-the-fitbit-app-gallery?hl=en
+        quote: >-
+          the Fitbit App Gallery for Versa, Versa 2, Versa 3, Versa 4, Sense, and Sense 2 devices
+          will exclusively feature apps and clock faces created by Fitbit and Google.
+      - url: https://support.google.com/googlehealth/blog/477099339/important-update-to-the-fitbit-app-gallery
+        publisher: Google Health Community
+        kind: primary
+        published: 2026-11-09
+        archive: https://web.archive.org/web/20261130201528/https://support.google.com/googlehealth/blog/477099339/important-update-to-the-fitbit-app-gallery?hl=en
+        quote: >-
+          November 28, 2026, we will no longer support uploading new apps and clock faces or
+          updating existing ones.
+      - url: https://9to5google.com/2026/11/09/fitbit-sense-versa-clocks-apps/
+        publisher: 9to5Google
+        kind: press
+        published: 2026-11-09
+        archive: https://web.archive.org/web/20261110131730/https://9to5google.com/2026/11/09/fitbit-sense-versa-clocks-apps/
+        quote: >-
+          if you choose to delete an app or clock face, or factory reset your device, you will no
+          longer be able to re-install it.
+    added: 2026-11-30
+    updated: 2026-11-30
+    sources_checked: 2026-11-30
+    status_checked: 2026-11-30
