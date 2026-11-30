@@ -3,7 +3,6 @@
 <i>Every price rise, new ad format, paywall and API lockdown at the big services, dated and sourced</i>
 <br />
 <b>🌐 <a href="https://enshittification.peng.ly/">enshittification.peng.ly</a></b><br />
-<a href="https://doi.org/10.5281/zenodo.24696126"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.24696126.svg" alt="DOI 10.5281/zenodo.24696126" /></a>
 </p>
 
 <details>
@@ -30,9 +29,9 @@ Each change is graded 1 to 5 by how badly it hit people, and shown as caution, w
 
 ## Using the data
 
-The data's under [CC BY 4.0](../data/LICENSE) and the code's [MIT](../LICENSE), so use the data for whatever you like, just credit "The Enshittification Index" with a link back. To cite it, the DOI is [10.5281/zenodo.24696126](https://doi.org/10.5281/zenodo.24696126).
+The data's under [CC BY 4.0](../data/LICENSE) and the code's [MIT](../LICENSE), so use the data for whatever you like, just credit "The Enshittification Index" with a link back.
 
-Get the data as CSVs from [Hugging Face](https://huggingface.co/datasets/NotAFlightRisk/enshittification-index) or [Zenodo](https://doi.org/10.5281/zenodo.24696126), or straight from the site:
+Get the data as CSVs from [Hugging Face](https://huggingface.co/datasets/NotAFlightRisk/enshittification-index), or straight from the site:
 
 - [`/api/changes.json`](https://enshittification.peng.ly/api/changes.json) - every change with its sources, plans and prices
 - [`/api/changes.csv`](https://enshittification.peng.ly/api/changes.csv) - one row per change

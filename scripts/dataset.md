@@ -29,7 +29,7 @@ configs:
 
 Every price rise, new ad format, paywall, removed feature and API lockdown at the big services, each one dated and backed by a quoted, archived source.
 
-Browse it at [enshittification.peng.ly](https://enshittification.peng.ly), see how it's put together at [NotAFlightRisk/enshittification](https://github.com/NotAFlightRisk/enshittification), and cite it as [10.5281/zenodo.24696126](https://doi.org/10.5281/zenodo.24696126).
+Browse it at [enshittification.peng.ly](https://enshittification.peng.ly) and see how it's put together at [NotAFlightRisk/enshittification](https://github.com/NotAFlightRisk/enshittification).
 
 ## Files
 
@@ -45,10 +45,10 @@ Browse it at [enshittification.peng.ly](https://enshittification.peng.ly), see h
 
 ## Updates
 
-The copy on Hugging Face is refreshed with every release of the site, and Zenodo gets a new version once a month if anything's changed.
+It's refreshed with every release of the site.
 
 ## Licence
 
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), so use it for anything, just credit "The Enshittification Index" with a link to https://enshittification.peng.ly. Quotes in the sources belong to whoever wrote them.
 
-To cite it, use [10.5281/zenodo.24696126](https://doi.org/10.5281/zenodo.24696126), which always points at the latest version.
+To cite it, the details are in [CITATION.cff](https://github.com/NotAFlightRisk/enshittification/blob/main/CITATION.cff).

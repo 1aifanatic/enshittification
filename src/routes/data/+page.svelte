@@ -20,8 +20,7 @@
       description: `${site.description} ${description}`,
       url: absolute('/data'),
       license: 'https://creativecommons.org/licenses/by/4.0/',
-      identifier: site.doi,
-      sameAs: [site.doi, site.huggingface],
+      sameAs: [site.huggingface],
       isAccessibleForFree: true,
       creator: { '@type': 'Organization', name: site.name, url: site.url },
       temporalCoverage: `${counts.first}/${counts.last}`,
@@ -48,8 +47,7 @@
     <li><a href="/api/changes.json">changes.json</a>: every change with its sources, plans and prices</li>
     <li><a href="/api/changes.csv">changes.csv</a>: one row per change, for a spreadsheet</li>
     <li>
-      <a href={site.huggingface} rel="external">Hugging Face</a> and
-      <a href={site.doi} rel="external">Zenodo</a>: changes, sources, prices, services and companies,
+      <a href={site.huggingface} rel="external">Hugging Face</a>: changes, sources, prices, services and companies,
       a CSV each
     </li>
     <li><a href="{site.repo}/tree/main/data">The YAML it's built from</a>, one file per service, on GitHub</li>
@@ -61,7 +59,6 @@
     so credit "{site.name}" with a link to {site.url}. The code is MIT. Quotes in the sources belong to
     whoever wrote them, and are there so you can check the claim.
   </p>
-  <p>To cite it, the DOI is <a href={site.doi} rel="external">{site.doi.replace('https://doi.org/', '')}</a>.</p>
 
   <h2>Inflation figures</h2>
   <ul>

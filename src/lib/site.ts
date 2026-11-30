@@ -3,7 +3,6 @@ export const site = {
   short: 'Enshittification Index',
   url: 'https://enshittification.peng.ly',
   repo: 'https://github.com/NotAFlightRisk/enshittification',
-  doi: 'https://doi.org/10.5281/zenodo.24696126',
   huggingface: 'https://huggingface.co/datasets/NotAFlightRisk/enshittification-index',
   description:
     'Every price rise, new ad format, paywall, removed feature and API lockdown at the big services, dated, sourced and archived.'
