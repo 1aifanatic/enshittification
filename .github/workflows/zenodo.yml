@@ -1,0 +1,23 @@
+name: 📚 Zenodo
+
+on:
+  schedule:
+    - cron: '41 6 1 * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  zenodo:
+    name: 📚 Send the data to Zenodo
+    if: github.repository_owner == 'NotAFlightRisk'
+    permissions:
+      contents: read
+    secrets:
+      ZENODO_TOKEN: ${{ secrets.ZENODO_TOKEN }}
+    uses: NotAFlightRisk/.github/.github/workflows/dataset.yml@826582509fe212cb8172ab100032d27dcebe50b4
+    with:
+      to: zenodo
+      zenodo-id: '24696127'
+      hf-repo: NotAFlightRisk/enshittification-index

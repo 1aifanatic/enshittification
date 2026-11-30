@@ -52,3 +52,6 @@ desktop.ini
 # Working notes - design, plan, debug and review scratch, never committed
 iains-notes/
 /.impeccable/
+
+# Dataset export
+/dataset/

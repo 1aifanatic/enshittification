@@ -20,6 +20,7 @@
     "archive": "node scripts/archive.ts",
     "cdx": "node scripts/cdx.ts",
     "cpi": "node scripts/cpi.ts",
+    "dataset": "node scripts/dataset.ts",
     "build": "npm run validate && vite build",
     "preview": "vite preview",
     "prepare": "svelte-kit sync || echo ''",
