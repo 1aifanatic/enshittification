@@ -1,0 +1,95 @@
+service: duolingo
+name: Duolingo
+company: duolingo
+url: https://www.duolingo.com
+crw: https://consumerrights.wiki/w/Duolingo
+wikipedia: https://en.wikipedia.org/wiki/Duolingo
+
+changes:
+  - id: forums-shut
+    date: 2022-03-22
+    date_kind: effective
+    category: removed-feature
+    title: Duolingo shuts its forums and makes sentence discussions read-only
+    what_changed: >-
+      Duolingo removed its forums on 22 March 2022, so their posts and comments could no longer be
+      read or added to, except sentence discussions. Its help centre then said sentence discussions
+      were read-only on every platform, and forum data could be downloaded until 1 May 2022.
+    user_impact: >-
+      Learners lost the forums where they swapped language tips and resources, and Android and web
+      users could no longer post in sentence discussions.
+    severity: 2
+    status: in-force
+    sources:
+      - url: https://support.duolingo.com/hc/en-us/articles/4424678300301-Forum-Announcement-FAQ-
+        publisher: Duolingo Help Center
+        kind: primary
+        published: 2022-05-23
+        archive: https://web.archive.org/web/20220523061833/https://support.duolingo.com/hc/en-us/articles/4424678300301-Forum-Announcement-FAQ-
+        quote: >-
+          The forums are now removed from Duolingo’s website. This means all discussions and posts
+          in our forums are no longer accessible, except Sentence Discussions. This change took
+          effect on March 22nd, 2022.
+      - url: https://support.duolingo.com/hc/en-us/articles/4424678300301
+        publisher: Duolingo Help Center
+        kind: primary
+        published: 2022-02-26
+        archive: https://web.archive.org/web/20220226205117/https://support.duolingo.com/hc/en-us/articles/4424678300301
+        quote: >-
+          From this date forward, you will no longer be able to view, make new posts or comments in
+          those forums.
+    added: 2026-11-26
+    updated: 2026-11-26
+    sources_checked: 2026-11-26
+    status_checked: 2026-11-26
+
+  - id: energy-replaces-hearts
+    date: 2025-07-03
+    date_kind: announced
+    category: paywall
+    title: Duolingo starts replacing hearts with energy, which runs down on right answers too
+    what_changed: >-
+      Duolingo said on 3 July 2025 that energy was replacing hearts, starting with a small number of
+      users. Android Authority found it runs down on every exercise, right or wrong, where hearts only went
+      on mistakes, and in August 2025 Duolingo's CEO said more than half of daily iOS users had it,
+      and less than half on Android.
+    before: Hearts lost only on mistakes
+    after: Energy spent on every exercise, for free users
+    user_impact: >-
+      A minority of free users, the ones who made few mistakes and did a lot of lessons, get capped
+      unless they pay, watch ads, spend gems or do practice lessons to top up.
+    company_said: >-
+      Duolingo said it wanted a system that rewards right answers instead of penalising mistakes,
+      and that favours daily practice over bingeing.
+    severity: 2
+    status: in-force
+    sources:
+      - url: https://blog.duolingo.com/duolingo-energy/
+        publisher: Duolingo Blog
+        kind: primary
+        published: 2025-07-03
+        archive: https://web.archive.org/web/20250707015409/https://blog.duolingo.com/duolingo-energy/
+        quote: >-
+          But we want to create a system that rewards you for getting things right instead of
+          penalizing you for getting something wrong. We also want to encourage learning habits
+          that prioritize daily practice and consistency over bingeing.
+      - url: https://www.fool.com/earnings/call-transcripts/2025/08/06/duolingo-duol-q2-2025-earnings-call-transcript/
+        publisher: The Motley Fool (Q2 2025 earnings call transcript)
+        kind: press
+        published: 2025-08-06
+        archive: https://web.archive.org/web/20251013223120/https://www.fool.com/earnings/call-transcripts/2025/08/06/duolingo-duol-q2-2025-earnings-call-transcript/
+        quote: >-
+          If you're going to do a lot of lessons and not pay us, you're going to end up getting
+          capped. This affects only a minority of users
+      - url: https://www.androidauthority.com/quitting-duolingo-energy-system-3599842/
+        publisher: Android Authority
+        kind: press
+        published: 2025-10-01
+        archive: https://web.archive.org/web/20260923042906/https://www.androidauthority.com/quitting-duolingo-energy-system-3599842/
+        quote: >-
+          The main difference is that while hearts depleted only when you made mistakes, energy
+          depletes with every exercise you do.
+    added: 2026-11-26
+    updated: 2026-12-01
+    sources_checked: 2026-11-26
+    status_checked: 2026-11-26

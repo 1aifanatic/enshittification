@@ -285,3 +285,8 @@
   name: 1Password
   url: https://1password.com
   wikipedia: https://en.wikipedia.org/wiki/1Password
+
+- id: duolingo
+  name: Duolingo
+  url: https://www.duolingo.com
+  wikipedia: https://en.wikipedia.org/wiki/Duolingo
