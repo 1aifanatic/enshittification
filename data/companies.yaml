@@ -230,3 +230,8 @@
   name: Broadcom
   url: https://www.broadcom.com
   wikipedia: https://en.wikipedia.org/wiki/Broadcom
+
+- id: dropbox
+  name: Dropbox
+  url: https://www.dropbox.com/about
+  wikipedia: https://en.wikipedia.org/wiki/Dropbox
