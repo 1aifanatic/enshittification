@@ -270,3 +270,8 @@
   name: Withings
   url: https://www.withings.com
   wikipedia: https://en.wikipedia.org/wiki/Withings
+
+- id: francisco-partners
+  name: Francisco Partners
+  url: https://www.franciscopartners.com
+  wikipedia: https://en.wikipedia.org/wiki/Francisco_Partners

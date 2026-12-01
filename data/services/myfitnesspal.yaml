@@ -1,0 +1,79 @@
+service: myfitnesspal
+name: MyFitnessPal
+company: francisco-partners
+url: https://www.myfitnesspal.com
+wikipedia: https://en.wikipedia.org/wiki/MyFitnessPal
+
+changes:
+  - id: barcode-scan-premium
+    date: 2022-10-01
+    date_kind: effective
+    category: paywall
+    title: MyFitnessPal moves its barcode scanner to Premium
+    question: When did MyFitnessPal start charging for the barcode scanner?
+    what_changed: >-
+      MyFitnessPal's Barcode Scan feature needed a Premium subscription from 1 October 2022.
+      MyFitnessPal announced it that August, accounts made on or after 1 September needed Premium to
+      scan straight away, and free users could still log food by searching the database.
+    before: Barcode Scan free for everyone
+    after: Barcode Scan with Premium only
+    user_impact: >-
+      Free users had to search for packaged foods by name to log them, or pay for Premium to keep
+      scanning barcodes.
+    company_said: >-
+      MyFitnessPal said the change would let it build better features and keep offering a free
+      version of the app.
+    severity: 2
+    status: in-force
+    sources:
+      - url: https://blog.myfitnesspal.com/barcode-scan-moving-to-myfitnesspal-premium/
+        publisher: MyFitnessPal
+        kind: primary
+        published: 2022-08
+        archive: https://web.archive.org/web/20220824125349/https://blog.myfitnesspal.com/barcode-scan-moving-to-myfitnesspal-premium/
+        quote: >-
+          As of October 1, 2022, the MyFitnessPal app’s Barcode Scan feature will only be available
+          with a Premium subscription.
+      - url: https://blog.myfitnesspal.com/barcode-scan-moving-to-myfitnesspal-premium/
+        publisher: MyFitnessPal
+        kind: primary
+        published: 2022-08
+        archive: https://web.archive.org/web/20220824125349/https://blog.myfitnesspal.com/barcode-scan-moving-to-myfitnesspal-premium/
+        quote: >-
+          Members who sign up for a new MyFitnessPal account on or after September 1: You’ll need a
+          Premium subscription to access Barcode Scan.
+      - url: https://blog.myfitnesspal.com/barcode-scan-moving-to-myfitnesspal-premium/
+        publisher: MyFitnessPal
+        kind: primary
+        published: 2022-08
+        archive: https://web.archive.org/web/20220824125349/https://blog.myfitnesspal.com/barcode-scan-moving-to-myfitnesspal-premium/
+        quote: >-
+          But we also know that making this change will open doors for building even better features
+          down the road, and allow us to continue to offer and maintain a free version of the app.
+      - url: https://support.myfitnesspal.com/hc/en-us/articles/360032624771-How-to-use-the-Barcode-Scanner
+        publisher: MyFitnessPal Help
+        kind: primary
+        published: 2026-09-03
+        archive: https://web.archive.org/web/20260927110051/https://support.myfitnesspal.com/hc/en-us/articles/360032624771-How-to-use-the-Barcode-Scanner
+        quote: As of October 1, 2022, Barcode Scan is available only with a Premium subscription.
+      - url: https://www.theverge.com/2022/8/25/23321408/myfitnesspal-weight-loss-app-barcode-scanning-premium-paywall
+        publisher: The Verge
+        kind: press
+        published: 2022-08-25
+        archive: https://web.archive.org/web/20220825150251/https://www.theverge.com/2022/8/25/23321408/myfitnesspal-weight-loss-app-barcode-scanning-premium-paywall
+        quote: >-
+          Once October 1st rolls around, free users will still be able to search the database for
+          their food entries, but the barcode scanner will cost $19.99 per month or $79.99 for an
+          annual plan, along with other premium features.
+      - url: https://www.droid-life.com/2022/08/24/myfitnesspal-puts-barcode-scanner-behind-premium-paywall/
+        publisher: Droid Life
+        kind: press
+        published: 2022-08-24
+        archive: https://web.archive.org/web/20220824161228/https://www.droid-life.com/2022/08/24/myfitnesspal-puts-barcode-scanner-behind-premium-paywall/
+        quote: >-
+          Now, users will need to manually search for a product by typing in the product’s name,
+          then ensuring they have the right match.
+    added: 2026-11-22
+    updated: 2026-12-01
+    sources_checked: 2026-12-01
+    status_checked: 2026-11-22
