@@ -295,3 +295,8 @@
   name: IFTTT
   url: https://ifttt.com
   wikipedia: https://en.wikipedia.org/wiki/IFTTT
+
+- id: snap
+  name: Snap
+  url: https://www.snap.com
+  wikipedia: https://en.wikipedia.org/wiki/Snap_Inc.
