@@ -1,0 +1,85 @@
+service: zoom
+name: Zoom
+company: zoom
+url: https://www.zoom.com
+crw: https://consumerrights.wiki/w/Zoom
+wikipedia: https://en.wikipedia.org/wiki/Zoom_(software)
+
+changes:
+  - id: free-one-to-one-40-minutes
+    date: 2022-05-02
+    date_kind: effective
+    category: paywall
+    title: Zoom limits one-to-one meetings on free accounts to 40 minutes
+    question: When did Zoom start limiting free one-on-one meetings to 40 minutes?
+    what_changed: >-
+      Zoom capped one-to-one meetings hosted on free accounts at 40 minutes from 2 May 2022, after
+      allowing them up to 30 hours. On 15 July 2022 it did the same for free (Basic) users on paid
+      accounts, giving meetings hosted by Basic users a uniform 40-minute limit on every account
+      type.
+    before: 1:1 meetings up to 30 hours, group meetings 40 minutes
+    after: Every meeting hosted by a free (Basic) user, 40 minutes
+    user_impact: >-
+      People who hosted one-to-one calls on a free Zoom account were cut off after 40 minutes unless
+      they upgraded to Pro, though they could start it again for another 40.
+    severity: 2
+    status: in-force
+    sources:
+      - url: https://support.zoom.us/hc/en-us/articles/5809097508109-Basic-user-meeting-duration-changes
+        publisher: Zoom Support
+        kind: primary
+        published: 2022-06-28
+        archive: https://web.archive.org/web/20220719002542/https://support.zoom.us/hc/en-us/articles/5809097508109-Basic-user-meeting-duration-changes
+        quote: >-
+          On July 15, 2022, Zoom is changing the meeting duration limit for 1:1 meetings hosted by
+          Basic (free) users on paid accounts to 40 minutes. This change creates a uniform 40-minute
+          meeting duration limit for all meetings hosted by Basic (free) users on all account types.
+      - url: https://support.zoom.us/hc/en-us/articles/5809097508109-Basic-user-meeting-duration-changes
+        publisher: Zoom Support
+        kind: primary
+        published: 2022-06-28
+        archive: https://web.archive.org/web/20220719002542/https://support.zoom.us/hc/en-us/articles/5809097508109-Basic-user-meeting-duration-changes
+        quote: >-
+          if you prefer to avoid a meeting timeout at 40 minutes, upgrade to a Pro account or
+          contact your account owner/admin to assign a license
+      - url: https://support.zoom.us/hc/en-us/articles/5809097508109
+        publisher: Zoom Support
+        kind: primary
+        published: 2022-05-02
+        archive: https://web.archive.org/web/20220525093516/https://support.zoom.us/hc/en-us/articles/5809097508109
+        quote: >-
+          Starting May 2, 2022, Zoom is changing the meeting duration limit for 1:1 meetings hosted
+          by Basic users on Free and Free (Credit Card Verified) accounts to 40 minutes.
+      - url: https://zoom.us/pricing
+        publisher: Zoom
+        kind: pricing-page
+        published: 2022-03-03
+        archive: https://web.archive.org/web/20220303162135/https://zoom.us/pricing
+        quote: >-
+          Host up to 100 participants Unlimited group meetings for up to 40 minutes Unlimited
+          one-to-one meetings with a 30 hour time limit per meeting.
+      - url: https://www.techrepublic.com/article/zoom-limits-free-meetings/
+        publisher: TechRepublic
+        kind: press
+        published: 2022-07-19
+        archive: https://web.archive.org/web/20220719152518/https://www.techrepublic.com/article/zoom-limits-free-meetings/
+        quote: >-
+          Those of you who create Zoom meetings with a free account will now be kicked off after 40
+          minutes no matter how many people are on the call.
+      - url: https://www.techrepublic.com/article/zoom-limits-free-meetings/
+        publisher: TechRepublic
+        kind: press
+        published: 2022-07-19
+        archive: https://web.archive.org/web/20220719152518/https://www.techrepublic.com/article/zoom-limits-free-meetings/
+        quote: >-
+          the meeting will start over again with another 40 minutes left on the clock
+      - url: https://zoom.us/pricing
+        publisher: Zoom
+        kind: pricing-page
+        published: 2026-11-30
+        archive: https://web.archive.org/web/20261130142033/https://zoom.us/pricing
+        quote: "Meeting duration basic: 40 mins pro: 30 hours"
+    added: 2026-11-22
+    updated: 2026-12-01
+    sources_checked: 2026-11-22
+    status_checked: 2026-12-01

@@ -260,3 +260,8 @@
   name: Discord
   url: https://discord.com/company
   wikipedia: https://en.wikipedia.org/wiki/Discord
+
+- id: zoom
+  name: Zoom Communications
+  url: https://www.zoom.com
+  wikipedia: https://en.wikipedia.org/wiki/Zoom_Communications
