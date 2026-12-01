@@ -1,0 +1,82 @@
+service: onedrive
+name: OneDrive
+company: microsoft
+url: https://www.microsoft.com/microsoft-365/onedrive
+crw: https://consumerrights.wiki/w/OneDrive
+wikipedia: https://en.wikipedia.org/wiki/OneDrive
+
+changes:
+  - id: free-storage-cut
+    date: 2015-11-02
+    date_kind: announced
+    effective: '2016'
+    category: removed-feature
+    title: OneDrive cuts free storage from 15GB to 5GB and ends the 15GB camera roll bonus
+    question: When did OneDrive cut free storage to 5GB?
+    what_changed: >-
+      Microsoft said on 2 November 2015 that free OneDrive storage would drop from 15GB to 5GB for
+      all users, and the 15GB camera roll bonus would end. Free accounts left over quota would go
+      read-only after 90 days' notice, be locked after 9 months and could have their files deleted
+      after 1 year. In December 2015 Microsoft let existing users keep their 15GB and camera roll
+      bonus if they opted in.
+    before: 15GB free, plus a 15GB camera roll bonus
+    after: 5GB free, unless you opted in to keep your 15GB and bonus
+    user_impact: >-
+      Free users who didn't opt in to keep their old storage dropped to 5GB, and anyone left over the
+      limit had to delete or move files, or pay.
+    company_said: >-
+      Microsoft said the changes were needed so it could keep delivering a collaborative, connected
+      and intelligent service.
+    severity: 2
+    status: in-force
+    sources:
+      - url: https://blog.onedrive.com/onedrive_changes/
+        publisher: Microsoft
+        kind: primary
+        published: 2015-11-02
+        archive: https://web.archive.org/web/20151103051743/https://blog.onedrive.com/onedrive_changes/
+        quote: >-
+          Free OneDrive storage will decrease from 15 GB to 5 GB for all users, current and new. The
+          15 GB camera roll storage bonus will also be discontinued.
+      - url: https://blogs.office.com/2015/11/02/onedrive_changes/
+        publisher: Microsoft
+        kind: primary
+        published: 2015-11-02
+        archive: https://web.archive.org/web/20170102225532/https://blogs.office.com/2015/11/02/onedrive_changes/
+        quote: >-
+          These changes are needed to ensure that we can continue to deliver a collaborative,
+          connected, and intelligent service.
+      - url: https://blog.onedrive.com/onedrive_changes_FAQ/
+        publisher: Microsoft
+        kind: primary
+        published: 2015-11-02
+        archive: https://web.archive.org/web/20160625101030/https://blog.onedrive.com/onedrive_changes_FAQ/
+        quote: >-
+          You will be notified and will have 90 days’ notice to take action before your account will
+          become read-only.
+      - url: https://blog.onedrive.com/onedrive_changes_FAQ/
+        publisher: Microsoft
+        kind: primary
+        published: 2015-11-02
+        archive: https://web.archive.org/web/20160625101030/https://blog.onedrive.com/onedrive_changes_FAQ/
+        quote: >-
+          If after 9 months and you are still over quota, your account will be locked.
+      - url: https://blog.onedrive.com/onedrive_changes_FAQ/
+        publisher: Microsoft
+        kind: primary
+        published: 2015-11-02
+        archive: https://web.archive.org/web/20160625101030/https://blog.onedrive.com/onedrive_changes_FAQ/
+        quote: If after 1 year you fail to take action, your content may be deleted.
+      - url: https://www.theverge.com/2015/12/11/9890966/microsoft-onedrive-free-storage
+        publisher: The Verge
+        kind: press
+        published: 2015-12-11
+        archive: https://web.archive.org/web/20260204082810/https://www.theverge.com/2015/12/11/9890966/microsoft-onedrive-free-storage
+        quote: >-
+          the company is going to allow OneDrive users to keep their existing 15GB of free storage
+          and the 15GB camera roll bonus (30GB in total of free storage). This won’t be automatic
+          though, and OneDrive users will need to opt-in to keep their storage.
+    added: 2026-11-20
+    updated: 2026-12-01
+    sources_checked: 2026-11-20
+    status_checked: 2026-11-20
