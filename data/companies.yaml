@@ -290,3 +290,8 @@
   name: Duolingo
   url: https://www.duolingo.com
   wikipedia: https://en.wikipedia.org/wiki/Duolingo
+
+- id: ifttt
+  name: IFTTT
+  url: https://ifttt.com
+  wikipedia: https://en.wikipedia.org/wiki/IFTTT

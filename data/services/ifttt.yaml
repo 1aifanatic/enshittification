@@ -1,0 +1,185 @@
+service: ifttt
+name: IFTTT
+company: ifttt
+url: https://ifttt.com
+wikipedia: https://en.wikipedia.org/wiki/IFTTT
+
+changes:
+  - id: free-three-applets
+    date: 2020-09-10
+    date_kind: announced
+    effective: 2020-11-01
+    category: paywall
+    title: IFTTT limits free accounts to 3 Applets of their own
+    what_changed: >-
+      IFTTT launched its paid Pro plan on 10 September 2020 and capped free accounts at 3 Applets
+      made from scratch. Free accounts with more had all but the 3 most recently active archived on
+      1 November unless they upgraded, though Applets from IFTTT's gallery stayed free.
+    after: 3 Applets of your own
+    user_impact: >-
+      Free users who'd built more than 3 of their own Applets had the rest archived unless they paid
+      for Pro.
+    severity: 2
+    status: reversed
+    reversed:
+      date: 2026-10-28
+      what: >-
+        By 28 October 2026 IFTTT had swapped Applet caps for a monthly credit balance, and its Free
+        plan lets you create and enable unlimited Applets, which pause when the credits run out.
+      sources:
+        - url: https://help.ifttt.com/hc/en-us/articles/360053706813-IFTTT-Plans-at-a-glance
+          publisher: IFTTT
+          kind: primary
+          published: 2026-10-28
+          archive: https://web.archive.org/web/20261028135522/https://help.ifttt.com/hc/en-us/articles/360053706813-IFTTT-Plans-at-a-glance
+          quote: >-
+            Access to all Applet features and services Create and enable unlimited Applets Monthly
+            credit balance
+    related: [ifttt/free-two-applets]
+    sources:
+      - url: https://help.ifttt.com/hc/en-us/articles/360055682873-What-happens-if-I-do-not-upgrade-to-IFTTT-Pro-
+        publisher: IFTTT
+        kind: primary
+        published: 2020-09-10
+        archive: https://web.archive.org/web/20210123201636/https://help.ifttt.com/hc/en-us/articles/360055682873-What-happens-if-I-do-not-upgrade-to-IFTTT-Pro-
+        quote: >-
+          On September 10th, 2020, we launched IFTTT Pro as a new plan for creators who want the
+          best tools IFTTT has to offer
+      - url: https://help.ifttt.com/hc/en-us/articles/360055682873-What-happens-if-I-do-not-upgrade-to-IFTTT-Pro-
+        publisher: IFTTT
+        kind: primary
+        published: 2020-09-10
+        archive: https://web.archive.org/web/20210123201636/https://help.ifttt.com/hc/en-us/articles/360055682873-What-happens-if-I-do-not-upgrade-to-IFTTT-Pro-
+        quote: >-
+          For accounts with more than 3 Applets created already, you will have to upgrade to IFTTT
+          Pro or all but 3 custom Applets will be archived on November 1st.
+      - url: https://help.ifttt.com/hc/en-us/articles/360055682873-What-happens-if-I-do-not-upgrade-to-IFTTT-Pro-
+        publisher: IFTTT
+        kind: primary
+        published: 2020-09-10
+        archive: https://web.archive.org/web/20210123201636/https://help.ifttt.com/hc/en-us/articles/360055682873-What-happens-if-I-do-not-upgrade-to-IFTTT-Pro-
+        quote: >-
+          every Applet you discover or search for at ifttt.com/explore on the web or in the app is
+          available for free with no limits.
+    added: 2026-11-23
+    updated: 2026-12-01
+    sources_checked: 2026-11-23
+    status_checked: 2026-11-23
+
+  - id: free-two-applets
+    date: 2023-05-17
+    date_kind: announced
+    effective: 2023-05-23
+    category: paywall
+    title: IFTTT limits free accounts to 2 Applets and cuts off Twitter Applets
+    question: When did IFTTT limit free accounts to 2 Applets?
+    what_changed: >-
+      IFTTT said on 17 May 2023 that from 23 May, free users could run at most 2 Applets and none
+      for Twitter. Extra Applets were switched off, and keeping them meant paying for Pro or Pro+.
+    after: 2 Applets, no Twitter
+    user_impact: >-
+      Free users running more than 2 Applets, including ones from IFTTT's gallery that had been free
+      with no limits, had the rest switched off unless they paid, and free users with Twitter
+      Applets lost them.
+    company_said: >-
+      IFTTT said the change was designed to help it better support its community and keep making
+      IFTTT better.
+    severity: 2
+    status: reversed
+    reversed:
+      date: 2026-10-28
+      what: >-
+        By 28 October 2026 IFTTT had swapped Applet caps for a monthly credit balance, and its Free
+        plan lets you create and enable unlimited Applets, which pause when the credits run out.
+      sources:
+        - url: https://help.ifttt.com/hc/en-us/articles/360053706813-IFTTT-Plans-at-a-glance
+          publisher: IFTTT
+          kind: primary
+          published: 2026-10-28
+          archive: https://web.archive.org/web/20261028135522/https://help.ifttt.com/hc/en-us/articles/360053706813-IFTTT-Plans-at-a-glance
+          quote: >-
+            Access to all Applet features and services Create and enable unlimited Applets Monthly
+            credit balance
+    related: [ifttt/free-three-applets]
+    sources:
+      - url: https://ifttt.com/explore/updates-to-free-tier-2023
+        publisher: IFTTT
+        kind: primary
+        published: 2023-05-17
+        archive: https://web.archive.org/web/20260730005200/https://ifttt.com/explore/updates-to-free-tier-2023
+        quote: >-
+          Starting on May 23, all free users will be limited to 2 Applets and unable to use Twitter
+          Applets.
+      - url: https://ifttt.com/explore/updates-to-free-tier-2023
+        publisher: IFTTT
+        kind: primary
+        published: 2023-05-17
+        archive: https://web.archive.org/web/20260730005200/https://ifttt.com/explore/updates-to-free-tier-2023
+        quote: >-
+          Free users with more than 2 Applets will have additional Applets or Applets that are
+          outside your tier deactivated.
+      - url: https://ifttt.com/explore/updates-to-free-tier-2023
+        publisher: IFTTT
+        kind: primary
+        published: 2023-05-17
+        archive: https://web.archive.org/web/20260730005200/https://ifttt.com/explore/updates-to-free-tier-2023
+        quote: >-
+          We hope you understand this change is designed to help us better support our community
+          and continue to focus on making IFTTT better than ever.
+      - url: https://help.ifttt.com/hc/en-us/articles/360055682873-What-happens-if-I-do-not-upgrade-to-IFTTT-Pro-
+        publisher: IFTTT
+        kind: primary
+        published: 2020-09-10
+        archive: https://web.archive.org/web/20210123201636/https://help.ifttt.com/hc/en-us/articles/360055682873-What-happens-if-I-do-not-upgrade-to-IFTTT-Pro-
+        quote: >-
+          every Applet you discover or search for at ifttt.com/explore on the web or in the app is
+          available for free with no limits.
+    added: 2026-11-23
+    updated: 2026-12-01
+    sources_checked: 2026-11-23
+    status_checked: 2026-11-23
+
+  - id: legacy-pro-ends
+    date: 2023-06-01
+    date_kind: announced
+    category: removed-feature
+    title: IFTTT ends Legacy Pro and moves subscribers who set their own price to Pro+
+    what_changed: >-
+      IFTTT said on 1 June 2023 that it would move Legacy Pro subscribers, who'd picked their own
+      price at Pro's launch, to Pro+ at their next renewal. It said that plan no longer existed.
+    before: Legacy Pro, at a price you set
+    after: Pro+
+    user_impact: >-
+      Early Pro subscribers were moved off the plan and price they'd chosen, to Pro+, when they next
+      renewed.
+    company_said: >-
+      IFTTT said rising infrastructure costs had created an unsustainable pattern for its business.
+    severity: 2
+    status: in-force
+    sources:
+      - url: https://help.ifttt.com/hc/en-us/articles/16014462721435-Important-Update-to-the-Legacy-Pro-Plan
+        publisher: IFTTT
+        kind: primary
+        published: 2023-06-01
+        archive: https://web.archive.org/web/20250216092704/https://help.ifttt.com/hc/en-us/articles/16014462721435-Important-Update-to-the-Legacy-Pro-Plan
+        quote: >-
+          Nearly three years ago, we introduced a set your price option for our original Pro launch.
+      - url: https://help.ifttt.com/hc/en-us/articles/16014462721435-Important-Update-to-the-Legacy-Pro-Plan
+        publisher: IFTTT
+        kind: primary
+        published: 2023-06-01
+        archive: https://web.archive.org/web/20250216092704/https://help.ifttt.com/hc/en-us/articles/16014462721435-Important-Update-to-the-Legacy-Pro-Plan
+        quote: >-
+          On an upcoming renewal, legacy accounts will be migrated from our Legacy Pro tier to Pro+.
+      - url: https://help.ifttt.com/hc/en-us/articles/16014462721435-Important-Update-to-the-Legacy-Pro-Plan
+        publisher: IFTTT
+        kind: primary
+        published: 2023-06-01
+        archive: https://web.archive.org/web/20250216092704/https://help.ifttt.com/hc/en-us/articles/16014462721435-Important-Update-to-the-Legacy-Pro-Plan
+        quote: >-
+          Our decision is driven by increasing infrastructure costs that have created an
+          unsustainable pattern for our business.
+    added: 2026-11-23
+    updated: 2026-12-01
+    sources_checked: 2026-11-23
+    status_checked: 2026-11-23
