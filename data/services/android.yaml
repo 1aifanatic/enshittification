@@ -1,0 +1,139 @@
+service: android
+name: Android
+company: google
+url: https://www.android.com
+crw: https://consumerrights.wiki/w/Android
+wikipedia: https://en.wikipedia.org/wiki/Android_(operating_system)
+
+changes:
+  - id: developer-verification
+    date: 2026-09-30
+    date_kind: effective
+    category: lock-out
+    title: Android starts blocking apps from unverified developers in app stores in 4 countries
+    what_changed: >-
+      Android began blocking apps from unverified developers in participating app stores in Brazil,
+      Indonesia, Singapore and Thailand on 30 September 2026. Google had announced it on 25 August
+      2025 for certified devices, short of an advanced flow for experienced users, and says it will
+      reach all countries and installation sources over several months from January 2027.
+    before: No developer check on installs from outside Google Play
+    after: Registered developers only, unless you use the advanced flow or ADB
+    user_impact: >-
+      People installing an app from an unregistered developer through a participating store in
+      those 4 countries have to turn on the advanced flow in Developer options and wait a day the
+      first time, and developers have to register their apps with Google, with free limited
+      accounts for students and hobbyists.
+    company_said: >-
+      Google said verification is an ID check that makes it harder for scammers to keep spreading
+      malware, which it found over 50 times more often from sideloaded sources than on Google
+      Play.
+    severity: 1
+    status: in-force
+    regions: [BR, ID, SG, TH]
+    sources:
+      - url: https://android-developers.googleblog.com/2025/08/elevating-android-security.html
+        publisher: Android Developers Blog
+        kind: primary
+        published: 2025-08-25
+        archive: https://web.archive.org/web/20250825180134/https://android-developers.googleblog.com/2025/08/elevating-android-security.html
+        quote: >-
+          Starting next year, Android will require all apps to be registered by verified developers
+          in order to be installed by users on certified Android devices
+      - url: https://android-developers.googleblog.com/2025/08/elevating-android-security.html
+        publisher: Android Developers Blog
+        kind: primary
+        published: 2025-08-25
+        archive: https://web.archive.org/web/20250825180134/https://android-developers.googleblog.com/2025/08/elevating-android-security.html
+        quote: >-
+          our recent analysis found over 50 times more malware from internet-sideloaded sources
+          than on apps available through Google Play.
+      - url: https://developer.android.com/blog/posts/android-developer-verification-2027
+        publisher: Android Developers Blog
+        kind: primary
+        published: 2026-11-19
+        archive: https://web.archive.org/web/20261119183118/https://developer.android.com/blog/posts/android-developer-verification-2027
+        quote: >-
+          our user protections successfully went live on September 30 for participating stores
+          across Brazil, Indonesia, Singapore, and Thailand.
+      - url: https://developer.android.com/blog/posts/android-developer-verification-2027
+        publisher: Android Developers Blog
+        kind: primary
+        published: 2026-11-19
+        archive: https://web.archive.org/web/20261119183118/https://developer.android.com/blog/posts/android-developer-verification-2027
+        quote: >-
+          Our global rollout will begin in January 2027 in partnership with seven app distributors
+      - url: https://developer.android.com/blog/posts/android-developer-verification-2027
+        publisher: Android Developers Blog
+        kind: primary
+        published: 2026-11-19
+        archive: https://web.archive.org/web/20261119183118/https://developer.android.com/blog/posts/android-developer-verification-2027
+        quote: >-
+          User protections will continue to gradually expand to all countries to cover all
+          installation sources on certified Android devices over several months.
+      - url: https://developer.android.com/blog/posts/android-developer-verification-2027
+        publisher: Android Developers Blog
+        kind: primary
+        published: 2026-11-19
+        archive: https://web.archive.org/web/20261119183118/https://developer.android.com/blog/posts/android-developer-verification-2027
+        quote: >-
+          we launched limited distribution accounts for student and hobbyists who want to share
+          apps without registration fees or verifying a government ID.
+      - url: https://developer.android.com/blog/posts/android-developer-verification-balancing-openness-and-choice-with-safety
+        publisher: Android Developers Blog
+        kind: primary
+        published: 2026-03-19
+        archive: https://web.archive.org/web/20260411233622/https://developer.android.com/blog/posts/android-developer-verification-balancing-openness-and-choice-with-safety
+        quote: >-
+          Come back after the protective waiting period and verify: There is a one-time, one-day
+          wait
+      - url: https://developer.android.com/blog/posts/android-developer-verification-balancing-openness-and-choice-with-safety
+        publisher: Android Developers Blog
+        kind: primary
+        published: 2026-03-19
+        archive: https://web.archive.org/web/20260411233622/https://developer.android.com/blog/posts/android-developer-verification-balancing-openness-and-choice-with-safety
+        quote: >-
+          For safety, you’ll still see a warning that the app is from an unverified developer, but
+          you can just tap “Install Anyway.”
+      - url: https://developer.android.com/developer-verification
+        publisher: Android Developers
+        kind: primary
+        published: 2026-11-24
+        archive: https://web.archive.org/web/20261124133510/https://developer.android.com/developer-verification
+        quote: >-
+          Protections begin for all users who install apps from participating stores in Brazil,
+          Indonesia, Singapore, and Thailand on certified devices running Android 8 (API level 26)
+          or higher.
+      - url: https://9to5google.com/2025/08/25/android-apps-developer-verification/
+        publisher: 9to5Google
+        kind: press
+        published: 2025-08-25
+        archive: https://web.archive.org/web/20250825171913/https://9to5google.com/2025/08/25/android-apps-developer-verification/
+        quote: >-
+          Google is now mandating this for all install methods, including third-party app stores
+          and sideloading where you download an APK file from a third-party source.
+      - url: https://9to5google.com/2026/08/18/google-gradually-rolling-out-androids-advanced-sideloading-ahead-of-developer-verification/
+        publisher: 9to5Google
+        kind: press
+        published: 2026-08-18
+        archive: https://web.archive.org/web/20260818222927/https://9to5google.com/2026/08/18/google-gradually-rolling-out-androids-advanced-sideloading-ahead-of-developer-verification/
+        quote: >-
+          Users will need to go into Developer options and turn on “Allow apps from unverified
+          developers.”
+      - url: https://9to5google.com/2026/08/18/google-gradually-rolling-out-androids-advanced-sideloading-ahead-of-developer-verification/
+        publisher: 9to5Google
+        kind: press
+        published: 2026-08-18
+        archive: https://web.archive.org/web/20260818222927/https://9to5google.com/2026/08/18/google-gradually-rolling-out-androids-advanced-sideloading-ahead-of-developer-verification/
+        quote: The post further notes that ADB installs are not affected here
+      - url: https://9to5google.com/2026/06/18/android-developer-verification-progress-timeline/
+        publisher: 9to5Google
+        kind: press
+        published: 2026-06-18
+        archive: https://web.archive.org/web/20260618183647/https://9to5google.com/2026/06/18/android-developer-verification-progress-timeline/
+        quote: >-
+          users in Brazil, Indonesia, Singapore, and Thailand will see the developer verification
+          protections, which will block installs from unknown developers to combat malicious actors.
+    added: 2026-11-30
+    updated: 2026-12-01
+    sources_checked: 2026-11-30
+    status_checked: 2026-11-30
