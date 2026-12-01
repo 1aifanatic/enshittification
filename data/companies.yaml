@@ -250,3 +250,8 @@
   name: Etsy
   url: https://investors.etsy.com
   wikipedia: https://en.wikipedia.org/wiki/Etsy
+
+- id: docker
+  name: Docker
+  url: https://www.docker.com
+  wikipedia: https://en.wikipedia.org/wiki/Docker,_Inc.

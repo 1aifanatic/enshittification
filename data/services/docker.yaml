@@ -1,0 +1,546 @@
+service: docker
+name: Docker
+company: docker
+url: https://www.docker.com
+wikipedia: https://en.wikipedia.org/wiki/Docker_(software)
+
+changes:
+  - id: image-retention-2020
+    date: 2020-08
+    date_kind: announced
+    category: paywall
+    title: Docker Hub plans to delete free accounts' unused images, then pauses it
+    what_changed: >-
+      Docker said in August 2020 that from 1 November 2020 images in free Docker Hub accounts would
+      be scheduled for deletion after 6 months without a pull or push. Pro and Team accounts, from
+      $5 a month on an annual plan, would have unlimited retention.
+    after: Scheduled for deletion after 6 months without a pull or push, unless you paid
+    user_impact: >-
+      Inactive images in free individual and organization accounts would have been scheduled for
+      deletion, but Docker paused it before any were removed.
+    company_said: Docker said it was changing image retention to reduce overall resource consumption.
+    severity: 2
+    status: reversed
+    reversed:
+      date: 2020-10-22
+      what: >-
+        Docker said on 22 October 2020 that it was pausing enforcement until mid 2021 and wouldn't
+        expire images on 1 November.
+      sources:
+        - url: https://www.docker.com/blog/docker-hub-image-retention-policy-delayed-and-subscription-updates/
+          publisher: Docker Blog
+          kind: primary
+          published: 2020-10-22
+          archive: https://web.archive.org/web/20201022163109/https://www.docker.com/blog/docker-hub-image-retention-policy-delayed-and-subscription-updates/
+          quote: >-
+            Today we are announcing that we are pausing enforcement of the changes to image
+            retention until mid 2021.
+        - url: https://www.docker.com/blog/docker-hub-image-retention-policy-delayed-and-subscription-updates/
+          publisher: Docker Blog
+          kind: primary
+          published: 2020-10-22
+          archive: https://web.archive.org/web/20201022163109/https://www.docker.com/blog/docker-hub-image-retention-policy-delayed-and-subscription-updates/
+          quote: >-
+            Today’s announcement means Docker will not enforce image expiration enforcement on
+            November 1 .
+    sources:
+      - url: https://www.docker.com/pricing/retentionfaq
+        publisher: Docker
+        kind: primary
+        published: 2020-08-13
+        archive: https://web.archive.org/web/20200813150435/https://www.docker.com/pricing/retentionfaq
+        quote: >-
+          Docker is introducing a container image retention policy which will be enforced starting
+          November 1, 2020. The container image retention policy will apply to the following plans:
+          Free plans will have a 6 month image retention limit Pro and Team plans will have
+          unlimited image retention
+      - url: https://www.docker.com/pricing/retentionfaq
+        publisher: Docker
+        kind: primary
+        published: 2020-08-13
+        archive: https://web.archive.org/web/20200813150435/https://www.docker.com/pricing/retentionfaq
+        quote: >-
+          If an image has not either been pulled or pushed in the amount of time specified in your
+          subscription plan, the image will be tagged “inactive.” Any images that are tagged as
+          “inactive” will be scheduled for deletion.
+      - url: https://www.docker.com/pricing/retentionfaq
+        publisher: Docker
+        kind: primary
+        published: 2020-08-13
+        archive: https://web.archive.org/web/20200813150435/https://www.docker.com/pricing/retentionfaq
+        quote: >-
+          If you have a Free account, you can easily upgrade to a Pro or Team account starting at $5
+          per month with an annual plan.
+      - url: https://www.docker.com/blog/docker-hub-image-retention-policy-delayed-and-subscription-updates/
+        publisher: Docker Blog
+        kind: primary
+        published: 2020-10-22
+        archive: https://web.archive.org/web/20201022163109/https://www.docker.com/blog/docker-hub-image-retention-policy-delayed-and-subscription-updates/
+        quote: >-
+          Two months ago, we announced a change to Docker image retention policies to reduce overall
+          resource consumption.
+    added: 2026-11-24
+    updated: 2026-12-01
+    sources_checked: 2026-11-24
+    status_checked: 2026-11-24
+
+  - id: pull-rate-limits-2020
+    date: 2020-08-24
+    date_kind: announced
+    effective: 2020-11-02
+    category: api-restriction
+    title: Docker Hub limits free pulls to 100 every 6 hours, or 200 when signed in
+    question: When did Docker Hub add pull rate limits?
+    what_changed: >-
+      Docker said on 24 August 2020 that Docker Hub would limit anonymous users to 100 pulls per 6
+      hours and free accounts to 200, with Pro and Team unlimited. It phased the limits in from 2
+      November 2020, starting at 5,000 pulls per 6 hours and lowering them over a number of weeks,
+      and exempted approved non-commercial open source projects.
+    after: 100 pulls per 6 hours signed out, 200 signed in
+    user_impact: >-
+      Anonymous and free users, including CI/CD pipelines that pulled without signing in, were
+      held to the limits unless they paid for Pro or Team or changed their pipelines.
+    company_said: >-
+      Docker said roughly 30% of all Docker Hub downloads came from 1% of its anonymous users, and
+      that most users wouldn't be affected.
+    severity: 2
+    status: in-force
+    sources:
+      - url: https://www.docker.com/blog/scaling-docker-to-serve-millions-more-developers-network-egress/
+        publisher: Docker Blog
+        kind: primary
+        published: 2020-08-24
+        archive: https://web.archive.org/web/20200824180017/https://www.docker.com/blog/scaling-docker-to-serve-millions-more-developers-network-egress/
+        quote: >-
+          Free plan – anonymous users: 100 pulls per 6 hours Free plan – authenticated users: 200
+          pulls per 6 hours Pro plan – unlimited Team plan – unlimited
+      - url: https://www.docker.com/blog/scaling-docker-to-serve-millions-more-developers-network-egress/
+        publisher: Docker Blog
+        kind: primary
+        published: 2020-08-24
+        archive: https://web.archive.org/web/20200824180017/https://www.docker.com/blog/scaling-docker-to-serve-millions-more-developers-network-egress/
+        quote: >-
+          For example, roughly 30% of all downloads on Hub come from only 1% of our anonymous users.
+          The new pull limits are based on this analysis, such that most of our users will not be
+          impacted.
+      - url: https://www.docker.com/blog/what-you-need-to-know-about-upcoming-docker-hub-rate-limiting/
+        publisher: Docker Blog
+        kind: primary
+        published: 2020-10-30
+        archive: https://web.archive.org/web/20201101054131/https://www.docker.com/blog/what-you-need-to-know-about-upcoming-docker-hub-rate-limiting/
+        quote: >-
+          The limits will be fully enforced Monday, November 2, from 9-10 am PT, and then reduced
+          to 5,000 pulls per 6 hours for anonymous and free users.
+      - url: https://www.docker.com/blog/what-you-need-to-know-about-upcoming-docker-hub-rate-limiting/
+        publisher: Docker Blog
+        kind: primary
+        published: 2020-10-30
+        archive: https://web.archive.org/web/20201101054131/https://www.docker.com/blog/what-you-need-to-know-about-upcoming-docker-hub-rate-limiting/
+        quote: >-
+          This will allow Docker users to address the limitations in one of two ways: upgrade to an
+          unlimited Docker Pro or Docker Team subscription, or adjust application pipelines to
+          accommodate the container image request limits.
+      - url: https://www.docker.com/blog/what-you-need-to-know-about-upcoming-docker-hub-rate-limiting/
+        publisher: Docker Blog
+        kind: primary
+        published: 2020-10-30
+        archive: https://web.archive.org/web/20201101054131/https://www.docker.com/blog/what-you-need-to-know-about-upcoming-docker-hub-rate-limiting/
+        quote: >-
+          No pull rate restrictions will be applied to namespaces approved as non-commercial Open
+          Source projects.
+      - url: https://docs.docker.com/docker-hub/usage/
+        publisher: Docker Docs
+        kind: primary
+        published: 2026-11-16
+        archive: https://web.archive.org/web/20261116192315/https://docs.docker.com/docker-hub/usage/
+        quote: >-
+          Personal (authenticated) 200 Unlimited Up to 1 Unauthenticated users 100 per IPv4 address
+          or IPv6 /64 subnet
+      - url: https://docs.docker.com/docker-hub/usage/
+        publisher: Docker Docs
+        kind: primary
+        published: 2026-11-16
+        archive: https://web.archive.org/web/20261116192315/https://docs.docker.com/docker-hub/usage/
+        quote: >-
+          User type Pull rate limit per 6 hours Number of public repositories Number of private
+          repositories
+    added: 2026-11-24
+    updated: 2026-12-01
+    sources_checked: 2026-11-24
+    status_checked: 2026-12-01
+
+  - id: autobuilds-free-plan-2021
+    date: 2021-06-07
+    date_kind: announced
+    effective: 2021-06-18
+    category: paywall
+    title: Docker Hub removes Autobuilds from its free plan
+    what_changed: >-
+      Docker said on 7 June 2021 that it would stop offering Autobuilds, Docker Hub's automatic
+      image builds, on its free plan from 18 June 2021. It offered 20% off Pro and Team until then,
+      and its docs still list Autobuilds for Pro, Team and Business only, now marked deprecated.
+    before: Autobuilds on the free plan too
+    after: Autobuilds on Pro, Team and Business only
+    user_impact: >-
+      Free users lost Autobuilds unless they paid for Pro or Team, though Docker said it would
+      contact open source program members using them on the free plan.
+    company_said: >-
+      Docker said people were abusing Autobuilds for crypto mining, and it had deactivated about
+      10,000 accounts for it in April 2021.
+    severity: 1
+    status: in-force
+    sources:
+      - url: https://www.docker.com/blog/changes-to-docker-hub-autobuilds/
+        publisher: Docker Blog
+        kind: primary
+        published: 2021-06-07
+        archive: https://web.archive.org/web/20210608001615/https://www.docker.com/blog/changes-to-docker-hub-autobuilds/
+        quote: >-
+          Unfortunately, Docker’s Autobuild service has been targeted by the same bad actors, so
+          today we are disappointed to announce that we will be discontinuing Autobuilds on the free
+          tier starting from June 18, 2021.
+      - url: https://www.docker.com/blog/changes-to-docker-hub-autobuilds/
+        publisher: Docker Blog
+        kind: primary
+        published: 2021-06-07
+        archive: https://web.archive.org/web/20210608001615/https://www.docker.com/blog/changes-to-docker-hub-autobuilds/
+        quote: >-
+          In April we saw the number of build hours spike 2X our usual load and by the end of the
+          month we had already deactivated ~10,000 accounts due to mining abuse
+      - url: https://www.docker.com/blog/changes-to-docker-hub-autobuilds/
+        publisher: Docker Blog
+        kind: primary
+        published: 2021-06-07
+        archive: https://web.archive.org/web/20210608001615/https://www.docker.com/blog/changes-to-docker-hub-autobuilds/
+        quote: >-
+          we are offering 20% off Docker Pro and Team for new and returning subscriptions through
+          June 18, 2021 so you can continue using that Autobuild goodness.
+      - url: https://www.docker.com/blog/changes-to-docker-hub-autobuilds/
+        publisher: Docker Blog
+        kind: primary
+        published: 2021-06-07
+        archive: https://web.archive.org/web/20210608001615/https://www.docker.com/blog/changes-to-docker-hub-autobuilds/
+        quote: >-
+          If you’re part of the Docker Open Source program , and currently leveraging Autobuilds as
+          part of a Free plan, we want to continue supporting you and we will be reaching out to
+          make sure you will not be impacted by this change.
+      - url: https://docs.docker.com/docker-hub/repos/manage/builds/
+        publisher: Docker Docs
+        kind: primary
+        published: 2026-11-01
+        archive: https://web.archive.org/web/20261101205705/https://docs.docker.com/docker-hub/repos/manage/builds/
+        quote: >-
+          Subscription: Pro Team Business Availability: Deprecated
+    added: 2026-11-24
+    updated: 2026-12-01
+    sources_checked: 2026-11-24
+    status_checked: 2026-12-01
+
+  - id: team-business-price-2022
+    date: 2022-10-11
+    date_kind: announced
+    effective: 2022-10-27
+    category: price-rise
+    title: Docker Team goes up $2 to $9 a user a month, and Business $3 to $24
+    what_changed: >-
+      Docker said on 11 October 2022 that Docker Team would go up by $2 to $9 a user a month from
+      27 October 2022, or $11 billed monthly. Docker Business went up by $3 to $24 a user a month,
+      and Team was capped at 100 users, with bigger Team accounts given until at least 31 December
+      2022 to move to Business.
+    after: $9 a user a month (Team, annual)
+    user_impact: >-
+      Team and Business subscribers moved to the new price at their first billing date on or after
+      27 October 2022, and Team accounts over 100 users had until at least 31 December 2022 to move
+      to Business.
+    company_said: The price increase will allow us to continue to invest in Docker.
+    severity: 2
+    status: in-force
+    sources:
+      - url: https://www.docker.com/pricing/october-2022-pricing-change-faq/
+        publisher: Docker
+        kind: primary
+        published: 2022-10-11
+        archive: https://web.archive.org/web/20221012061002/https://www.docker.com/pricing/october-2022-pricing-change-faq/
+        quote: >-
+          The list price of the Docker Team subscription will go up by $2, to $9 (annual
+          commitment) or $11 (monthly), per user per month. The list price of the Docker Business
+          subscription will go up by $3, to $24 per user per month (Business is only available on an
+          annual basis). Team accounts will be limited to a maximum of 100 users.
+      - url: https://www.docker.com/pricing/october-2022-pricing-change-faq/
+        publisher: Docker
+        kind: primary
+        published: 2022-10-11
+        archive: https://web.archive.org/web/20221012061002/https://www.docker.com/pricing/october-2022-pricing-change-faq/
+        quote: >-
+          On the next billing date for your account that happens on or after October 27, 2022, all
+          of your existing users will be moved to the new price.
+      - url: https://www.docker.com/pricing/october-2022-pricing-change-faq/
+        publisher: Docker
+        kind: primary
+        published: 2022-10-11
+        archive: https://web.archive.org/web/20221012061002/https://www.docker.com/pricing/october-2022-pricing-change-faq/
+        quote: >-
+          Existing subscribers with over 100 users will have until at least December 31, 2022, to
+          upgrade to a Business subscription, with a 30% discount on the price of Team.
+      - url: https://www.docker.com/pricing/october-2022-pricing-change-faq/
+        publisher: Docker
+        kind: primary
+        published: 2022-10-11
+        archive: https://web.archive.org/web/20221012061002/https://www.docker.com/pricing/october-2022-pricing-change-faq/
+        quote: The price increase will allow us to continue to invest in Docker
+    added: 2026-11-24
+    updated: 2026-12-01
+    sources_checked: 2026-11-24
+    status_checked: 2026-11-24
+
+  - id: free-team-sunset-2023
+    date: 2023-03-14
+    date_kind: announced
+    category: paywall
+    title: Docker tells Free Team organizations to move plans or lose features, then drops it
+    what_changed: >-
+      Docker emailed Free Team organization members on 14 March 2023 that they'd lose features
+      unless they moved to another free or paid plan. Private repositories would be suspended from
+      13 April 2023, and on 16 March Docker apologised for how it had told people, saying it
+      affected less than 2% of users and public images would stay unless their maintainers deleted
+      them.
+    user_impact: >-
+      Free Team organizations faced paying, applying to Docker's open source program or moving to a
+      personal account, and some paid before Docker backed down and refunded them.
+    company_said: >-
+      Docker said the Free Team plan was poorly targeted and served open source projects less well
+      than its Docker-Sponsored Open Source program.
+    severity: 2
+    status: reversed
+    reversed:
+      date: 2023-03-24
+      what: >-
+        Docker said on 24 March 2023 that both the policy and the way it was announced were wrong,
+        and it was no longer sunsetting the Free Team plan. It refunded people who'd upgraded to a
+        paid plan since 14 March.
+      sources:
+        - url: https://www.docker.com/blog/no-longer-sunsetting-the-free-team-plan/
+          publisher: Docker Blog
+          kind: primary
+          published: 2023-03-24
+          archive: https://web.archive.org/web/20230324212812/https://www.docker.com/blog/no-longer-sunsetting-the-free-team-plan/
+          quote: >-
+            It’s now clear that both the communications and the policy were wrong, so we’re
+            reversing course and no longer sunsetting the Free Team plan
+        - url: https://www.docker.com/blog/no-longer-sunsetting-the-free-team-plan/
+          publisher: Docker Blog
+          kind: primary
+          published: 2023-03-24
+          archive: https://web.archive.org/web/20230324212812/https://www.docker.com/blog/no-longer-sunsetting-the-free-team-plan/
+          quote: >-
+            Customers who upgraded from a Free Team subscription to a paid subscription between the
+            sunsetting announcement on March 14 and today’s announcement will automatically receive
+            a full refund for the transaction in the next 30 days
+    sources:
+      - url: https://www.docker.com/blog/we-apologize-we-did-a-terrible-job-announcing-the-end-of-docker-free-teams/
+        publisher: Docker Blog
+        kind: primary
+        published: 2023-03-16
+        archive: https://web.archive.org/web/20230316194156/https://www.docker.com/blog/we-apologize-we-did-a-terrible-job-announcing-the-end-of-docker-free-teams/
+        quote: >-
+          For those of you catching up, we recently emailed accounts that are members of Free Team
+          organizations, to let them know that they will lose features unless they move to one of
+          our supported free or paid offerings. This impacted less than 2% of our users.
+      - url: https://www.docker.com/blog/we-apologize-we-did-a-terrible-job-announcing-the-end-of-docker-free-teams/
+        publisher: Docker Blog
+        kind: primary
+        published: 2023-03-16
+        archive: https://web.archive.org/web/20230316194156/https://www.docker.com/blog/we-apologize-we-did-a-terrible-job-announcing-the-end-of-docker-free-teams/
+        quote: >-
+          If you currently are accessing a legacy Free Team organization and using private repos,
+          they will be suspended as of April 13, 2023.
+      - url: https://www.docker.com/blog/we-apologize-we-did-a-terrible-job-announcing-the-end-of-docker-free-teams/
+        publisher: Docker Blog
+        kind: primary
+        published: 2023-03-16
+        archive: https://web.archive.org/web/20230316194156/https://www.docker.com/blog/we-apologize-we-did-a-terrible-job-announcing-the-end-of-docker-free-teams/
+        quote: >-
+          We’d also like to clarify that public images will only be removed from Docker Hub if their
+          maintainer decides to delete them.
+      - url: https://www.docker.com/blog/we-apologize-we-did-a-terrible-job-announcing-the-end-of-docker-free-teams/
+        publisher: Docker Blog
+        kind: primary
+        published: 2023-03-16
+        archive: https://web.archive.org/web/20230316194156/https://www.docker.com/blog/we-apologize-we-did-a-terrible-job-announcing-the-end-of-docker-free-teams/
+        quote: >-
+          The Docker Free Team subscription was deprecated in part because it was poorly targeted.
+          In particular, it didn’t serve the open source audience as well as our recently updated
+          Docker-Sponsored Open Source program
+      - url: https://www.docker.com/blog/we-apologize-we-did-a-terrible-job-announcing-the-end-of-docker-free-teams/
+        publisher: Docker Blog
+        kind: primary
+        published: 2023-03-16
+        archive: https://web.archive.org/web/20230316194156/https://www.docker.com/blog/we-apologize-we-did-a-terrible-job-announcing-the-end-of-docker-free-teams/
+        quote: >-
+          You can migrate to a Free Team organization to a Personal account by opening a support
+          ticket .
+      - url: https://www.docker.com/blog/no-longer-sunsetting-the-free-team-plan/
+        publisher: Docker Blog
+        kind: primary
+        published: 2023-03-24
+        archive: https://web.archive.org/web/20230324212812/https://www.docker.com/blog/no-longer-sunsetting-the-free-team-plan/
+        quote: >-
+          Customers who upgraded from a Free Team subscription to a paid subscription between the
+          sunsetting announcement on March 14 and today’s announcement will automatically receive
+          a full refund for the transaction in the next 30 days
+    added: 2026-11-24
+    updated: 2026-11-24
+    sources_checked: 2026-11-24
+    status_checked: 2026-11-24
+
+  - id: pro-team-price-2024
+    date: 2024-09-12
+    date_kind: announced
+    effective: 2024-11-15
+    category: price-rise
+    title: Docker Pro goes from $5 to $9 a month, and Team from $9 to $15 a user
+    what_changed: >-
+      Docker said on 12 September 2024 that Docker Pro would go from $5 to $9 a month on an annual
+      plan, and Docker Team from $9 to $15 a user. The new prices started on 15 November 2024 for
+      new customers and at existing customers' next renewal, and monthly billing went from $7 to
+      $11 for Pro and from $11 to $16 a user for Team.
+    before: $5 a month (Pro, annual)
+    after: $9 a month (Pro, annual)
+    user_impact: >-
+      Pro and Team subscribers paid the new prices from their first renewal after 15 November 2024,
+      with Docker Build Cloud, Scout and Testcontainers Cloud allowances added to the plans.
+    company_said: >-
+      Docker said it was updating prices to reflect the added value of including allowances for its
+      Build Cloud, Scout and Testcontainers Cloud products in each plan.
+    severity: 2
+    status: in-force
+    sources:
+      - url: https://www.docker.com/blog/november-2024-updated-plans-announcement/
+        publisher: Docker Blog
+        kind: primary
+        published: 2024-09-12
+        archive: https://web.archive.org/web/20240912133933/https://www.docker.com/blog/november-2024-updated-plans-announcement/
+        quote: >-
+          Docker Pro will increase from $5/month to $9/month and Docker Team prices will increase
+          from $9/user/month to $15/user/mo (annual discounts).
+      - url: https://www.docker.com/blog/november-2024-updated-plans-announcement/
+        publisher: Docker Blog
+        kind: primary
+        published: 2024-09-12
+        archive: https://web.archive.org/web/20240912133933/https://www.docker.com/blog/november-2024-updated-plans-announcement/
+        quote: >-
+          Docker Pro plans will increase from $5/month (annual) to $9/month (annual) and from
+          $7/month (monthly) to $11/month (monthly).
+      - url: https://www.docker.com/blog/november-2024-updated-plans-announcement/
+        publisher: Docker Blog
+        kind: primary
+        published: 2024-09-12
+        archive: https://web.archive.org/web/20240912133933/https://www.docker.com/blog/november-2024-updated-plans-announcement/
+        quote: >-
+          Docker Team price will increase from $9/user/month (annual) to $15/user/mo (annual) and
+          from $11/user/month (monthly) to $16/user/month (monthly).
+      - url: https://www.docker.com/blog/november-2024-updated-plans-announcement/
+        publisher: Docker Blog
+        kind: primary
+        published: 2024-09-12
+        archive: https://web.archive.org/web/20240912133933/https://www.docker.com/blog/november-2024-updated-plans-announcement/
+        quote: >-
+          New pricing will go into effect on November 15, 2024, for all new customers. For all
+          existing customers, new pricing will take effect on your next renewal date after November
+          15, 2024.
+      - url: https://www.docker.com/blog/november-2024-updated-plans-announcement/
+        publisher: Docker Blog
+        kind: primary
+        published: 2024-09-12
+        archive: https://web.archive.org/web/20240912133933/https://www.docker.com/blog/november-2024-updated-plans-announcement/
+        quote: >-
+          With the rollout of our unified suites, we’re also updating our pricing to reflect the
+          additional value.
+      - url: https://www.docker.com/blog/november-2024-updated-plans-announcement/
+        publisher: Docker Blog
+        kind: primary
+        published: 2024-09-12
+        archive: https://web.archive.org/web/20240912133933/https://www.docker.com/blog/november-2024-updated-plans-announcement/
+        quote: >-
+          Our new unified suite makes it easier for development teams to access everything they
+          need under one subscription with included consumption for each new product
+      - url: https://www.docker.com/pricing/
+        publisher: Docker
+        kind: pricing-page
+        published: 2026-11-23
+        archive: https://web.archive.org/web/20261123201744/https://www.docker.com/pricing/
+        quote: Pro $9 per user/mo Buy now Most popular Team $15 per user/mo
+    added: 2026-11-24
+    updated: 2026-12-01
+    sources_checked: 2026-11-24
+    status_checked: 2026-12-01
+
+  - id: hub-pull-limits-2025
+    date: 2024-09-12
+    date_kind: announced
+    category: api-restriction
+    title: Docker Hub says signed-out pulls will drop to 10 an hour, then drops the cut
+    what_changed: >-
+      Docker said on 12 September 2024 that Docker Hub would limit unauthenticated users to 10
+      pulls an hour per IP address, and free accounts to 40. In February 2025 it said free accounts
+      would get 100 pulls an hour instead, and its docs listed both limits next to unlimited pulls
+      for paid plans from 1 April 2025.
+    after: 10 pulls an hour signed out, 100 signed in
+    user_impact: >-
+      It would have cut how often anyone could pull from Docker Hub without signing in, but Docker
+      dropped the cut before it took effect.
+    severity: 1
+    status: reversed
+    reversed:
+      date: 2025-03
+      what: >-
+        Before 1 April 2025, Docker's docs went back to 100 pulls per 6 hours for unauthenticated
+        users and 200 for free accounts.
+      sources:
+        - url: https://docs.docker.com/docker-hub/usage/
+          publisher: Docker Docs
+          kind: primary
+          published: 2025-03-31
+          archive: https://web.archive.org/web/20250331192534/https://docs.docker.com/docker-hub/usage/
+          quote: >-
+            User type Pull rate limit per 6 hours Number of public repositories Number of private
+            repositories
+        - url: https://docs.docker.com/docker-hub/usage/
+          publisher: Docker Docs
+          kind: primary
+          published: 2025-03-31
+          archive: https://web.archive.org/web/20250331192534/https://docs.docker.com/docker-hub/usage/
+          quote: >-
+            Personal (authenticated) 200 Unlimited Up to 1 Unauthenticated users 100 per IPv4
+            address or IPv6 /64 subnet
+    sources:
+      - url: https://www.docker.com/blog/november-2024-updated-plans-announcement/
+        publisher: Docker Blog
+        kind: primary
+        published: 2024-09-12
+        archive: https://web.archive.org/web/20240912133933/https://www.docker.com/blog/november-2024-updated-plans-announcement/
+        quote: >-
+          Updated Docker Hub image pull rate limit of 40 pulls/hr/user. Unauthenticated users will
+          be limited to 10 Docker Hub pulls/hr/IP address.
+      - url: https://www.docker.com/blog/revisiting-docker-hub-policies-prioritizing-developer-experience/
+        publisher: Docker Blog
+        kind: primary
+        published: 2025-02-21
+        archive: https://web.archive.org/web/20250222054645/https://www.docker.com/blog/revisiting-docker-hub-policies-prioritizing-developer-experience/
+        quote: >-
+          Unauthenticated users : Limited to 10 pulls per hour (as announced previously) Free
+          authenticated users : Increased to 100 pulls per hour (up from 40 pulls / hour)
+      - url: https://docs.docker.com/docker-hub/usage/
+        publisher: Docker Docs
+        kind: primary
+        published: 2025-03-25
+        archive: https://web.archive.org/web/20250325211415/https://docs.docker.com/docker-hub/usage/
+        quote: >-
+          Starting April 1, 2025, all users with a Pro, Team, or Business subscription will have
+          unlimited Docker Hub pulls with fair use. Unauthenticated users and users with a free
+          Personal account have the following pull limits: Unauthenticated users: 10 pulls/hour
+          Authenticated users with a free account: 100 pulls/hour
+    added: 2026-11-24
+    updated: 2026-12-01
+    sources_checked: 2026-11-24
+    status_checked: 2026-11-24
