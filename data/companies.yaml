@@ -280,3 +280,8 @@
   name: Peloton
   url: https://www.onepeloton.com
   wikipedia: https://en.wikipedia.org/wiki/Peloton_Interactive
+
+- id: 1password
+  name: 1Password
+  url: https://1password.com
+  wikipedia: https://en.wikipedia.org/wiki/1Password
