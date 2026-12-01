@@ -1,0 +1,163 @@
+service: yahoo-mail
+name: Yahoo Mail
+company: yahoo
+url: https://mail.yahoo.com
+wikipedia: https://en.wikipedia.org/wiki/Yahoo_Mail
+
+changes:
+  - id: auto-forwarding-paywall
+    date: 2020-11-04
+    date_kind: reported
+    effective: 2021-01-15
+    category: paywall
+    title: Yahoo Mail stops automatic forwarding on free accounts unless people pay
+    what_changed: >-
+      Yahoo said in November 2020 that free Yahoo Mail accounts would lose automatic forwarding, and
+      it stopped on 15 January 2021. The date was first set for 1 January, and keeping it meant
+      paying for Yahoo Mail Pro or subscribing to Access + Forwarding.
+    before: Automatic forwarding on free accounts
+    after: Automatic forwarding only with Yahoo Mail Pro or Access + Forwarding
+    user_impact: >-
+      Free users who forwarded their Yahoo mail to another inbox stopped getting it there, and had to
+      read it in Yahoo Mail or pay.
+    company_said: >-
+      Yahoo said it removed the feature to help keep free Yahoo Mail accounts secure.
+    severity: 2
+    status: in-force
+    sources:
+      - url: https://help.yahoo.com/kb/SLN35503.html
+        publisher: Yahoo Help
+        kind: primary
+        published: 2021-01-11
+        archive: https://web.archive.org/web/20210111210841/https://help.yahoo.com/kb/SLN35503.html
+        quote: >-
+          Beginning January 15, 2021, automatic forwarding of emails from your Yahoo inbox to another
+          email account will no longer be a feature of free Yahoo Mail accounts.
+      - url: https://help.yahoo.com/kb/SLN35503.html
+        publisher: Yahoo Help
+        kind: primary
+        published: 2021-01-11
+        archive: https://web.archive.org/web/20210111210841/https://help.yahoo.com/kb/SLN35503.html
+        quote: >-
+          If your free Yahoo Mail account is set up to automatically forward emails to another inbox,
+          including Yahoo, those emails will stop being delivered to the email address on January 15,
+          2021.
+      - url: https://help.yahoo.com/kb/SLN35503.html
+        publisher: Yahoo Help
+        kind: primary
+        published: 2021-01-11
+        archive: https://web.archive.org/web/20210111210841/https://help.yahoo.com/kb/SLN35503.html
+        quote: >-
+          We regularly evaluate our products and services against current security standards and have
+          decided to remove this feature to help ensure free Yahoo Mail accounts remain secure.
+      - url: https://betanews.com/2020/11/04/yahoo-mail-users-are-losing-free-email-forwarding/
+        publisher: BetaNews
+        kind: press
+        published: 2020-11-04
+        archive: https://web.archive.org/web/20201104093534/https://betanews.com/2020/11/04/yahoo-mail-users-are-losing-free-email-forwarding/
+        quote: >-
+          Unless you are willing to pay for your email, you're no longer going to be able to
+          automatically forward emails to another account.
+      - url: https://help.yahoo.com/kb/SLN35503.html
+        publisher: Yahoo Help
+        kind: primary
+        published: 2025-03-16
+        archive: https://web.archive.org/web/20250316171237/https://help.yahoo.com/kb/SLN35503.html
+        quote: >-
+          Upgrade to Yahoo Mail Pro or for US only accounts, subscribe to Access + Forwarding to use
+          the auto forwarding feature at this time.
+      - url: https://www.ghacks.net/2020/11/05/yahoo-mail-drops-email-forwarding-option-for-free-users/
+        publisher: gHacks
+        kind: press
+        published: 2020-11-05
+        archive: https://web.archive.org/web/20201105053909/https://www.ghacks.net/2020/11/05/yahoo-mail-drops-email-forwarding-option-for-free-users/
+        quote: >-
+          Yahoo Mail owner Verizon announced this week that free users of the Yahoo Mail service will
+          soon be unable to use email forwarding options. The company will drop the feature for free
+          accounts entirely on January 1, 2021.
+    added: 2026-11-22
+    updated: 2026-11-22
+    sources_checked: 2026-11-22
+    status_checked: 2026-11-22
+
+  - id: free-storage-cut
+    date: 2025-06-30
+    date_kind: reported
+    category: paywall
+    title: Yahoo Mail cuts free storage from 1TB to 20GB
+    what_changed: >-
+      Lowyat.NET reported on 30 June 2025 that Yahoo was cutting free Yahoo Mail storage from 1TB to
+      20GB. It rolled out at different times by region, Yahoo Mail Plus went from 5TB to 200GB, more
+      space cost $1.99 a month for 100 GB or $9.99 for 1 TB, and Fox News reported a user being
+      given a 27 August 2025 deadline.
+    before: 1TB of free storage
+    after: 20 GB of free storage
+    user_impact: >-
+      Free users with more than 20 GB of mail had to delete it or pay, and until then couldn't send
+      or receive new email.
+    severity: 2
+    status: in-force
+    sources:
+      - url: https://help.yahoo.com/kb/SLN37064.html
+        publisher: Yahoo Help
+        kind: primary
+        published: 2025-06-25
+        archive: https://web.archive.org/web/20250625070526/https://help.yahoo.com/kb/SLN37064.html
+        quote: >-
+          New Yahoo Mail currently includes 20 GB of free storage with every account, perfect for
+          everyday use.
+      - url: https://help.yahoo.com/kb/SLN37064.html
+        publisher: Yahoo Help
+        kind: primary
+        published: 2025-06-25
+        archive: https://web.archive.org/web/20250625070526/https://help.yahoo.com/kb/SLN37064.html
+        quote: >-
+          You won't be able to receive or send new emails until space is cleared. Emails sent to you
+          while your mailbox is full are not stored and can't be recovered.
+      - url: https://www.lowyat.net/2025/357139/yahoo-mail-drastically-cuts-down-free-storage-from-1tb-to-20gb/
+        publisher: Lowyat.NET
+        kind: press
+        published: 2025-06-30
+        archive: https://web.archive.org/web/20250723205556/https://www.lowyat.net/2025/357139/yahoo-mail-drastically-cuts-down-free-storage-from-1tb-to-20gb/
+        quote: >-
+          One of the selling points of Yahoo Mail is the generous offering of 1TB of storage for free
+          users, which is substantially more than what competing services are providing. However,
+          that is about to change as the company is shrinking the storage to a mere 20GB, which is a
+          dramatic 98% reduction.
+      - url: https://www.lowyat.net/2025/357139/yahoo-mail-drastically-cuts-down-free-storage-from-1tb-to-20gb/
+        publisher: Lowyat.NET
+        kind: press
+        published: 2025-06-30
+        archive: https://web.archive.org/web/20250723205556/https://www.lowyat.net/2025/357139/yahoo-mail-drastically-cuts-down-free-storage-from-1tb-to-20gb/
+        quote: >-
+          Previously, paying users could enjoy 5TB of storage, but the company has now slashed it to
+          just 200GB.
+      - url: https://www.foxnews.com/tech/yahoo-mail-users-must-act-before-aug-27
+        publisher: Fox News
+        kind: press
+        published: 2025-08-11
+        archive: https://web.archive.org/web/20250811102923/https://www.foxnews.com/tech/yahoo-mail-users-must-act-before-aug-27
+        quote: >-
+          Yahoo is making changes that kick in on Aug. 27, 2025. If your account is still over the
+          limit by that date, you won't be able to send or receive emails.
+      - url: https://www.foxnews.com/tech/yahoo-mail-users-must-act-before-aug-27
+        publisher: Fox News
+        kind: press
+        published: 2025-08-11
+        archive: https://web.archive.org/web/20250811102923/https://www.foxnews.com/tech/yahoo-mail-users-must-act-before-aug-27
+        quote: >-
+          100 GB for $1.99/month: Suits more active users who receive newsletters, photos and
+          attachments. 1 TB for $9.99/month: Best for longtime Yahoo users with extensive archives and
+          large files.
+      - url: https://help.yahoo.com/kb/SLN37064.html
+        publisher: Yahoo Help
+        kind: primary
+        published: 2026-09-08
+        archive: https://web.archive.org/web/20260908174447/https://help.yahoo.com/kb/SLN37064.html
+        quote: >-
+          Yahoo Mail currently includes 20 GB of free storage with every account, perfect for everyday
+          use. If you need more space, you can choose to upgrade your storage to one of the new plans
+    added: 2026-11-22
+    updated: 2026-12-01
+    sources_checked: 2026-11-22
+    status_checked: 2026-11-22
