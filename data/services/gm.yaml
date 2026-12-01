@@ -1,0 +1,111 @@
+service: gm
+name: General Motors
+company: general-motors
+url: https://www.gm.com
+wikipedia: https://en.wikipedia.org/wiki/General_Motors
+
+changes:
+  - id: smart-driver-data-sharing
+    date: '2024'
+    date_kind: reported
+    category: tracking
+    title: GM shared OnStar Smart Driver driving data with LexisNexis and Verisk
+    what_changed: >-
+      GM was sharing OnStar Smart Driver data with LexisNexis and Verisk until it ended both deals
+      on 20 March 2024. The FTC said in January 2025 that GM had sold drivers' precise location and
+      driving behaviour data to consumer reporting agencies without their consent.
+    user_impact: >-
+      Drivers in OnStar Smart Driver had their location and driving behaviour data sold on without
+      being clearly told, according to the FTC.
+    company_said: >-
+      GM said it set up Smart Driver to promote safer driving for customers who chose to take part.
+    severity: 2
+    status: reversed
+    reversed:
+      date: 2024-03-20
+      what: >-
+        GM said its data sharing with LexisNexis and Verisk ended on 20 March 2024, and on 24 April
+        2024 that it would discontinue Smart Driver across all GM vehicles and unenrol all
+        customers.
+      sources:
+        - url: https://news.gm.com/home.detail.html/Pages/news/us/en/2024/apr/0424-driver.html
+          publisher: GM News
+          kind: primary
+          published: 2024-04-24
+          archive: https://web.archive.org/web/20261108181319/https://news.gm.com/home.detail.html/Pages/news/us/en/2024/apr/0424-driver.html
+          quote: >-
+            we’ve decided to discontinue Smart Driver across all GM vehicles and unenroll all
+            customers.
+        - url: https://news.gm.com/home.detail.html/Pages/news/us/en/2024/apr/0424-driver.html
+          publisher: GM News
+          kind: primary
+          published: 2024-04-24
+          archive: https://web.archive.org/web/20261108181319/https://news.gm.com/home.detail.html/Pages/news/us/en/2024/apr/0424-driver.html
+          quote: Any data sharing with these companies ended on March 20, 2024.
+    regions: [US]
+    sources:
+      - url: https://news.gm.com/home.detail.html/Pages/news/us/en/2024/apr/0424-driver.html
+        publisher: GM News
+        kind: primary
+        published: 2024-04-24
+        archive: https://web.archive.org/web/20261108181319/https://news.gm.com/home.detail.html/Pages/news/us/en/2024/apr/0424-driver.html
+        quote: >-
+          We terminated our relationships with third-party telematics companies, LexisNexis and
+          Verisk. Any data sharing with these companies ended on March 20, 2024.
+      - url: https://www.ftc.gov/news-events/news/press-releases/2025/01/ftc-takes-action-against-general-motors-sharing-drivers-precise-location-driving-behavior-data
+        publisher: Federal Trade Commission
+        kind: press
+        published: 2025-01-16
+        archive: https://web.archive.org/web/20261118030106/https://www.ftc.gov/news-events/news/press-releases/2025/01/ftc-takes-action-against-general-motors-sharing-drivers-precise-location-driving-behavior-data
+        quote: >-
+          GM failed to clearly disclose that it collected consumers’ precise geolocation and driving
+          behavior data and sold it to third parties, including consumer reporting agencies, without
+          consumers’ consent.
+    added: 2026-11-22
+    updated: 2026-12-01
+    sources_checked: 2026-11-22
+    status_checked: 2026-11-22
+
+  - id: super-cruise-subscription
+    date: 2020-09-21
+    date_kind: reported
+    category: paywall
+    title: GM makes Super Cruise a subscription once the car's free plan ends
+    what_changed: >-
+      Cadillac said in September 2020 that Super Cruise needs a paid plan once the car's free
+      connectivity plan runs out. It costs $25 a month, or $15 a month on top of an OnStar bundle,
+      and the first owners, of 2018 CT6s, got a free extra year.
+    before: Included with the car's free connectivity plan
+    after: $25 a month, or $15 on top of an OnStar bundle
+    user_impact: >-
+      Owners whose free plan runs out have to pay monthly to keep Super Cruise, even on cars like
+      the 2021 Escalade where it was a $2,500 option, though adaptive cruise control and lane-keep
+      assist still work without a plan.
+    company_said: >-
+      GM said the plan pays for the map updates and precise GPS corrections Super Cruise needs to
+      work.
+    severity: 2
+    status: in-force
+    regions: [US]
+    sources:
+      - url: https://www.carscoops.com/2020/08/cadillacs-super-cruise-system-is-only-free-for-the-first-three-years/
+        publisher: Carscoops
+        kind: press
+        published: 2020-08-12
+        archive: https://web.archive.org/web/20260614164749/https://www.carscoops.com/2020/08/cadillacs-super-cruise-system-is-only-free-for-the-first-three-years/
+        quote: >-
+          The first 2018 Cadillac CT6 owners with Super Cruise will see this free access plan expire
+          in September.
+      - url: https://www.thedrive.com/news/36596/cadillac-super-cruise-needs-a-25-monthly-subscription-to-work-after-three-years-no-matter-what
+        publisher: The Drive
+        kind: press
+        published: 2020-09-21
+        archive: https://web.archive.org/web/20260901132938/https://www.thedrive.com/news/36596/cadillac-super-cruise-needs-a-25-monthly-subscription-to-work-after-three-years-no-matter-what
+        quote: >-
+          customers in the U.S. can purchase a stand-alone Super Cruise plan for $25 per month or
+          add Super Cruise to select OnStar and Connected Services bundles for an additional $15 per
+          month
+    added: 2026-11-22
+    updated: 2026-12-01
+    sources_checked: 2026-11-22
+    status_checked: 2026-11-22

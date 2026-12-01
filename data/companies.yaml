@@ -235,3 +235,8 @@
   name: Dropbox
   url: https://www.dropbox.com/about
   wikipedia: https://en.wikipedia.org/wiki/Dropbox
+
+- id: general-motors
+  name: General Motors
+  url: https://www.gm.com
+  wikipedia: https://en.wikipedia.org/wiki/General_Motors
