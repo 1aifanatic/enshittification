@@ -1,0 +1,111 @@
+service: google-url-shortener
+name: Google URL Shortener
+company: google
+url: https://goo.gl
+wikipedia: https://en.wikipedia.org/wiki/Google_URL_Shortener
+
+changes:
+  - id: links-shutdown
+    date: 2025-08-25
+    date_kind: effective
+    category: removed-feature
+    title: Google turns off goo.gl short links that had no activity in late 2024
+    question: When did inactive goo.gl links stop working?
+    what_changed: >-
+      Google stopped redirecting goo.gl links that had no activity in late 2024 after 25 August
+      2025. It had said on 18 July 2024 that every goo.gl link would return a 404 after that date,
+      then on 1 August 2025 that it would keep actively used ones. Inactive links had been sent to
+      a warning page since late 2024, and in July 2024 Google said more than 99% of links had had
+      no activity in the previous month. Links made by Google's own apps, like Maps sharing, kept
+      working.
+    before: Existing goo.gl links still reached their destinations
+    after: Links with no activity in late 2024 stopped working
+    user_impact: >-
+      Anyone relying on a goo.gl link with no activity in late 2024 had to replace it or leave a
+      broken link after 25 August 2025, and Google pointed them to other shorteners.
+    company_said: >-
+      Google said the links saw less and less traffic over the years, and that it changed its
+      approach to keep active ones after hearing they're embedded in countless documents, videos
+      and posts.
+    severity: 2
+    status: in-force
+    sources:
+      - url: https://developers.googleblog.com/en/google-url-shortener-links-will-no-longer-be-available/
+        publisher: Google for Developers Blog
+        kind: primary
+        published: 2024-07-18
+        archive: https://web.archive.org/web/20240718191530/https://developers.googleblog.com/en/google-url-shortener-links-will-no-longer-be-available/
+        quote: >-
+          Any developers using links built with the Google URL Shortener in the form
+          https://goo.gl/* will be impacted, and these URLs will no longer return a response after
+          August 25th, 2025.
+      - url: https://developers.googleblog.com/en/google-url-shortener-links-will-no-longer-be-available/
+        publisher: Google for Developers Blog
+        kind: primary
+        published: 2024-07-18
+        archive: https://web.archive.org/web/20240718191530/https://developers.googleblog.com/en/google-url-shortener-links-will-no-longer-be-available/
+        quote: >-
+          We will continue to display this interstitial page until the shutdown date after which all
+          links served will return a 404 response.
+      - url: https://developers.googleblog.com/en/google-url-shortener-links-will-no-longer-be-available/
+        publisher: Google for Developers Blog
+        kind: primary
+        published: 2025-08-01
+        archive: https://web.archive.org/web/20250909230249/https://developers.googleblog.com/en/google-url-shortener-links-will-no-longer-be-available/
+        quote: >-
+          Updated August 1, 2025: While we previously announced discontinuing support for all goo.gl
+          URLs after August 25, 2025, we've adjusted our approach in order to preserve actively used
+          links.
+      - url: https://developers.googleblog.com/en/google-url-shortener-links-will-no-longer-be-available/
+        publisher: Google for Developers Blog
+        kind: primary
+        published: 2025-08-01
+        archive: https://web.archive.org/web/20250909230249/https://developers.googleblog.com/en/google-url-shortener-links-will-no-longer-be-available/
+        quote: >-
+          Nine months ago, we redirected URLs that showed no activity in late 2024 to a message
+          specifying that the link would be deactivated in August, and these are the only links
+          targeted to be deactivated.
+      - url: https://developers.googleblog.com/en/google-url-shortener-links-will-no-longer-be-available/
+        publisher: Google for Developers Blog
+        kind: primary
+        published: 2025-08-01
+        archive: https://web.archive.org/web/20250909230249/https://developers.googleblog.com/en/google-url-shortener-links-will-no-longer-be-available/
+        quote: >-
+          Over time, these existing URLs saw less and less traffic as the years went on - in fact
+          more than 99% of them had no activity in the last month.
+      - url: https://developers.googleblog.com/en/google-url-shortener-links-will-no-longer-be-available/
+        publisher: Google for Developers Blog
+        kind: primary
+        published: 2025-08-01
+        archive: https://web.archive.org/web/20250909230249/https://developers.googleblog.com/en/google-url-shortener-links-will-no-longer-be-available/
+        quote: >-
+          Note that goo.gl links generated via Google apps (such as Maps sharing) will continue to
+          function.
+      - url: https://9to5google.com/2025/08/01/google-goo-gl-links-shortener/
+        publisher: 9to5Google
+        kind: press
+        published: 2025-08-01
+        archive: https://web.archive.org/web/20260924033337/https://9to5google.com/2025/08/01/google-goo-gl-links-shortener/
+        quote: >-
+          In July of 2024, Google said all existing goo.gl links would stop working. That URL
+          shortener stopped creating new links in March of 2019.
+      - url: https://ws-dl.blogspot.com/2025/10/2025-10-14-goodbye-googl0r8xx6.html
+        publisher: Web Science and Digital Libraries Research Group
+        kind: press
+        published: 2025-10-14
+        archive: https://web.archive.org/web/20251015122238/https://ws-dl.blogspot.com/2025/10/2025-10-14-goodbye-googl0r8xx6.html
+        quote: >-
+          In early September, I verified that Google had indeed implemented this terrible, horrible,
+          no good, very bad idea.
+      - url: https://ws-dl.blogspot.com/2025/10/2025-10-14-goodbye-googl0r8xx6.html
+        publisher: Web Science and Digital Libraries Research Group
+        kind: press
+        published: 2025-10-14
+        archive: https://web.archive.org/web/20251015122238/https://ws-dl.blogspot.com/2025/10/2025-10-14-goodbye-googl0r8xx6.html
+        quote: >-
+          It's been nearly two months since Google stopped redirecting some of its goo.gl short URLs
+          (August 25, 2025).
+    added: 2026-11-22
+    updated: 2026-12-01
+    sources_checked: 2026-12-01
+    status_checked: 2026-12-01
