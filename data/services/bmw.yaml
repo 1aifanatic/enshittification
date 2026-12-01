@@ -1,0 +1,192 @@
+service: bmw
+name: BMW
+company: bmw
+url: https://www.bmw.com
+crw: https://consumerrights.wiki/w/BMW
+wikipedia: https://en.wikipedia.org/wiki/BMW
+
+changes:
+  - id: carplay-subscription
+    date: 2018-01
+    date_kind: reported
+    category: paywall
+    title: BMW makes Apple CarPlay an $80 a year subscription after a free first year
+    what_changed: >-
+      Car and Driver reported in January 2018 that BMW would make Apple CarPlay a subscription on
+      its 2019 model year cars with navigation, free for the first year. After that it cost $80 a year or $300 for
+      20 years, where it had been a one-off $300 option, and was switched off remotely for owners
+      who didn't pay.
+    before: $300 one-off option
+    after: $80 a year after a free first year
+    user_impact: >-
+      Owners of 2019 model year BMWs with navigation faced losing CarPlay after a year unless they
+      paid, where other carmakers included it for the life of the car.
+    company_said: >-
+      BMW told Car and Driver that wireless CarPlay could clash with other factory-installed
+      features whenever Apple updated its software, and the fee paid for the updates that fixed it.
+    severity: 2
+    status: reversed
+    reversed:
+      date: 2019-12-04
+      what: >-
+        BMW said on 4 December 2019 that owners of 2019 and 2020 model year cars in the US and UK
+        would no longer pay for CarPlay, and told Car and Driver that anyone who had paid would be
+        refunded.
+      sources:
+        - url: https://www.theverge.com/2019/12/4/20995630/bmw-apple-carplay-reverse-decision-annual-fee-vehicle
+          publisher: The Verge
+          kind: press
+          published: 2019-12-04
+          archive: https://web.archive.org/web/20260227033235/https://www.theverge.com/2019/12/4/20995630/bmw-apple-carplay-reverse-decision-annual-fee-vehicle
+          quote: >-
+            Anyone who owns 2019 or 2020 model year vehicles and current BMW-Apple CarPlay
+            subscribers will shortly no longer have to pay for a monthly or annual subscription
+        - url: https://www.caranddriver.com/news/a30139034/bmw-apple-carplay-free/
+          publisher: Car and Driver
+          kind: press
+          published: 2019-12-05
+          archive: https://web.archive.org/web/20261011155253/https://www.caranddriver.com/news/a30139034/bmw-apple-carplay-free/
+          quote: Anyone who paid for a subscription will be refunded.
+    regions: [US, GB]
+    sources:
+      - url: https://www.caranddriver.com/news/a15530125/bmw-to-treat-apple-carplay-as-a-subscription-service-and-charge-customers-an-annual-fee/
+        publisher: Car and Driver
+        kind: press
+        published: 2018-01-22
+        archive: https://web.archive.org/web/20260726210636/https://www.caranddriver.com/news/a15530125/bmw-to-treat-apple-carplay-as-a-subscription-service-and-charge-customers-an-annual-fee/
+        quote: >-
+          BMW will turn Apple CarPlay into a subscription service beginning with its
+          2019-model-year vehicles.
+      - url: https://www.caranddriver.com/news/a30139034/bmw-apple-carplay-free/
+        publisher: Car and Driver
+        kind: press
+        published: 2019-12-05
+        archive: https://web.archive.org/web/20261011155253/https://www.caranddriver.com/news/a30139034/bmw-apple-carplay-free/
+        quote: >-
+          for the 2019 model year turned CarPlay from a $300 stand-alone option into a subscription
+          through its ConnectedDrive suite of app services, at $80 per year or $300 for 20 years
+      - url: https://www.caranddriver.com/news/a30139034/bmw-apple-carplay-free/
+        publisher: Car and Driver
+        kind: press
+        published: 2019-12-05
+        archive: https://web.archive.org/web/20261011155253/https://www.caranddriver.com/news/a30139034/bmw-apple-carplay-free/
+        quote: >-
+          Owners could enjoy complimentary CarPlay for the first year, after which it would be
+          remotely disabled unless the person paid for a subscription.
+      - url: https://www.caranddriver.com/news/a30139034/bmw-apple-carplay-free/
+        publisher: Car and Driver
+        kind: press
+        published: 2019-12-05
+        archive: https://web.archive.org/web/20261011155253/https://www.caranddriver.com/news/a30139034/bmw-apple-carplay-free/
+        quote: >-
+          Months ago, BMW told C/D that it had to charge customers for CarPlay because the wireless
+          technology could cause compatibility issues with other factory-installed features when
+          Apple rolled out software updates.
+      - url: https://www.theverge.com/2019/12/4/20995630/bmw-apple-carplay-reverse-decision-annual-fee-vehicle
+        publisher: The Verge
+        kind: press
+        published: 2019-12-04
+        archive: https://web.archive.org/web/20260227033235/https://www.theverge.com/2019/12/4/20995630/bmw-apple-carplay-reverse-decision-annual-fee-vehicle
+        quote: >-
+          A BMW spokesperson noted that the change will apply to both US-based and UK-based
+          customers.
+    added: 2026-11-21
+    updated: 2026-12-01
+    sources_checked: 2026-11-21
+    status_checked: 2026-11-21
+
+  - id: heated-seats-subscription
+    date: 2022-07
+    date_kind: reported
+    category: paywall
+    title: BMW sells heated seats by subscription in cars that already have the hardware
+    what_changed: >-
+      BMW was reported in July 2022 to be selling heated front seats by subscription in some
+      countries, in cars with the hardware already fitted. Its ConnectedDrive stores in the UK,
+      Germany, South Korea, New Zealand and South Africa charged roughly $18 a month, and sold heated
+      steering wheels and automatic high beams by the month too.
+    user_impact: >-
+      Owners in those countries had to pay by the month to switch on heated seats their car already
+      had fitted.
+    company_said: >-
+      BMW's sales board member Pieter Nota said letting owners activate heated seats later was meant
+      as an extra service.
+    severity: 2
+    status: reversed
+    reversed:
+      date: 2023-09-07
+      what: >-
+        Pieter Nota told Autocar on 7 September 2023 that BMW no longer sold seat heating this way,
+        and wasn't considering charging owners to activate hardware-based functions in future. A
+        spokesperson told The Verge the heated steering wheel subscription had gone too.
+      sources:
+        - url: https://www.theverge.com/2023/9/7/23863258/bmw-cancel-heated-seat-subscription-microtransaction
+          publisher: The Verge
+          kind: press
+          published: 2023-09-07
+          archive: https://web.archive.org/web/20261023053718/https://www.theverge.com/2023/9/7/23863258/bmw-cancel-heated-seat-subscription-microtransaction
+          quote: >-
+            A subscription for heated steering wheels was also removed from the company's
+            ConnectedDrive store, the spokesperson added.
+        - url: https://www.autocar.co.uk/car-news/new-cars/bmw-will-not-charge-extra-activate-existing-functions-cars
+          publisher: Autocar
+          kind: press
+          published: 2023-09-07
+          archive: https://web.archive.org/web/20260911004559/https://www.autocar.co.uk/car-news/new-cars/bmw-will-not-charge-extra-activate-existing-functions-cars
+          quote: >-
+            What we don’t do any more – and that is a very well-known example – is offer seat
+            heating by this way.
+        - url: https://www.autocar.co.uk/car-news/new-cars/bmw-will-not-charge-extra-activate-existing-functions-cars
+          publisher: Autocar
+          kind: press
+          published: 2023-09-07
+          archive: https://web.archive.org/web/20260911004559/https://www.autocar.co.uk/car-news/new-cars/bmw-will-not-charge-extra-activate-existing-functions-cars
+          quote: >-
+            its sales boss has said the firm is not considering charging customers to activate
+            hardware-based functions in the future
+    regions: [GB, DE, KR, NZ, ZA]
+    sources:
+      - url: https://www.bmw.co.uk/en/shop/ls/dp/Seat_Heating_SFA_gb
+        publisher: BMW UK ConnectedDrive Store
+        kind: primary
+        published: 2022-07-12
+        archive: https://web.archive.org/web/20220712172215/https://www.bmw.co.uk/en/shop/ls/dp/Seat_Heating_SFA_gb
+        quote: >-
+          If driver and front passenger heat seating is available to you, the hardware for this
+          feature has already been installed in your vehicle during production, at no extra cost.
+      - url: https://www.theverge.com/2022/7/12/23204950/bmw-subscriptions-microtransactions-heated-seats-feature
+        publisher: The Verge
+        kind: press
+        published: 2022-07-12
+        archive: https://web.archive.org/web/20261113064013/https://www.theverge.com/2022/7/12/23204950/bmw-subscriptions-microtransactions-heated-seats-feature
+        quote: >-
+          A monthly subscription to heat your BMW's front seats costs roughly $18
+      - url: https://www.engadget.com/bmw-heated-seats-subscription-uk-south-korea-connected-drive-060140639.html
+        publisher: Engadget
+        kind: press
+        published: 2022-07-13
+        archive: https://web.archive.org/web/20261012074027/https://www.engadget.com/bmw-heated-seats-subscription-uk-south-korea-connected-drive-060140639.html
+        quote: >-
+          Front-seat heating is one of many optional add-on software upgrades available in BMW's
+          ConnectedDrive stores in the United Kingdom, Germany, South Korea, New Zealand and South
+          Africa.
+      - url: https://www.engadget.com/bmw-heated-seats-subscription-uk-south-korea-connected-drive-060140639.html
+        publisher: Engadget
+        kind: press
+        published: 2022-07-13
+        archive: https://web.archive.org/web/20261012074027/https://www.engadget.com/bmw-heated-seats-subscription-uk-south-korea-connected-drive-060140639.html
+        quote: >-
+          Also available for an extra monthly charge is automatic high beams (roughly $12) and
+          steering wheel heating (roughly $12).
+      - url: https://www.autocar.co.uk/car-news/new-cars/bmw-will-not-charge-extra-activate-existing-functions-cars
+        publisher: Autocar
+        kind: press
+        published: 2023-09-07
+        archive: https://web.archive.org/web/20260911004559/https://www.autocar.co.uk/car-news/new-cars/bmw-will-not-charge-extra-activate-existing-functions-cars
+        quote: >-
+          We thought that we would provide an extra service to the customer by offering the chance
+          to activate that later, but the user acceptance isn’t that high.
+    added: 2026-11-21
+    updated: 2026-12-01
+    sources_checked: 2026-11-21
+    status_checked: 2026-11-21

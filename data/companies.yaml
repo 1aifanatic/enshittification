@@ -240,3 +240,8 @@
   name: General Motors
   url: https://www.gm.com
   wikipedia: https://en.wikipedia.org/wiki/General_Motors
+
+- id: bmw
+  name: BMW Group
+  url: https://www.bmwgroup.com
+  wikipedia: https://en.wikipedia.org/wiki/BMW
