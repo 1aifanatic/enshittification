@@ -1,0 +1,218 @@
+service: google-search
+name: Google Search
+company: google
+url: https://www.google.com
+crw: https://consumerrights.wiki/w/Google_Search
+wikipedia: https://en.wikipedia.org/wiki/Google_Search
+
+changes:
+  - id: ai-overviews
+    date: 2024-05-14
+    date_kind: announced
+    category: ai
+    title: Google puts AI Overviews in Search results for everyone in the US, with no off switch
+    question: Can you turn off AI Overviews in Google Search?
+    what_changed: >-
+      Google started rolling out AI Overviews, AI-generated summaries in search results, to
+      everyone in the US on 14 May 2024. By May 2025 they were in more than 200 countries and
+      territories. Google's help page says they're a core feature that can't be turned off, though
+      the Web filter shows only links after you search.
+    user_impact: >-
+      Searchers in the US, and then in more than 200 countries and territories, got AI-generated
+      summaries in their results that they can't turn off, though picking the Web filter after a
+      search shows only links.
+    company_said: >-
+      Google said that with AI Overviews, people use Search more and are more satisfied with their
+      results.
+    severity: 2
+    status: in-force
+    related: [google-search/ai-overviews-ads]
+    sources:
+      - url: https://blog.google/products/search/generative-ai-google-search-may-2024/
+        publisher: The Keyword (Google)
+        kind: primary
+        published: 2024-05-14
+        archive: https://web.archive.org/web/20240514192229/https://blog.google/products/search/generative-ai-google-search-may-2024/
+        quote: >-
+          So today, AI Overviews will begin rolling out to everyone in the U.S., with more countries
+          coming soon.
+      - url: https://blog.google/products/search/generative-ai-google-search-may-2024/
+        publisher: The Keyword (Google)
+        kind: primary
+        published: 2024-05-14
+        archive: https://web.archive.org/web/20240514192229/https://blog.google/products/search/generative-ai-google-search-may-2024/
+        quote: >-
+          We’ve found that with AI Overviews, people use Search more, and are more satisfied with
+          their results.
+      - url: https://support.google.com/websearch/answer/14901683
+        publisher: Google Search Help
+        kind: primary
+        published: 2024-05-16
+        archive: https://web.archive.org/web/20240516004641/https://support.google.com/websearch/answer/14901683
+        quote: >-
+          Turning off “AI Overviews and more” in Search Labs will not disable all AI Overviews.
+      - url: https://blog.google/products/search/ai-overview-expansion-may-2025-update/
+        publisher: The Keyword (Google)
+        kind: primary
+        published: 2025-05-20
+        archive: https://web.archive.org/web/20250520184556/https://blog.google/products/search/ai-overview-expansion-may-2025-update/
+        quote: >-
+          With this expansion, AI Overviews are now available in more than 200 countries and
+          territories and in more than 40 languages
+      - url: https://support.google.com/websearch/answer/14901683
+        publisher: Google Search Help
+        kind: primary
+        published: 2026-10-24
+        archive: https://web.archive.org/web/20261024121950/https://support.google.com/websearch/answer/14901683
+        quote: >-
+          Features cannot be turned off. However, you can select the Web filter after you perform a
+          search. This filter displays only text-based links without features like AI Overviews.
+    added: 2026-11-20
+    updated: 2026-12-01
+    sources_checked: 2026-11-20
+    status_checked: 2026-11-20
+
+  - id: ai-overviews-ads
+    date: 2024-10-03
+    date_kind: announced
+    category: ads
+    title: Google starts showing ads inside AI Overviews on phones in the US
+    what_changed: >-
+      Google said on 3 October 2024 that ads were now live inside AI Overviews for mobile users in
+      the US, after testing them since May. Search and Shopping ads show within the AI-generated
+      summary when relevant to the search and the answer.
+    user_impact: >-
+      People searching on their phones in the US started seeing ads inside the AI summaries, on top
+      of the ads above and below them.
+    company_said: >-
+      Google said people found the ads helpful because they could quickly connect with relevant
+      businesses, products and services at the moment they needed them.
+    severity: 1
+    status: in-force
+    regions: [US]
+    related: [google-search/ai-overviews]
+    sources:
+      - url: https://blog.google/products/ads-commerce/google-lens-ai-overviews-ads-marketers/
+        publisher: Google Ads & Commerce Blog
+        kind: primary
+        published: 2024-10-03
+        archive: https://web.archive.org/web/20241004094133/https://blog.google/products/ads-commerce/google-lens-ai-overviews-ads-marketers/
+        quote: >-
+          After several months of careful testing, we're excited to announce that Ads in AI
+          Overviews are now available for mobile users in the US.
+      - url: https://blog.google/products/ads-commerce/google-lens-ai-overviews-ads-marketers/
+        publisher: Google Ads & Commerce Blog
+        kind: primary
+        published: 2024-10-03
+        archive: https://web.archive.org/web/20241004094133/https://blog.google/products/ads-commerce/google-lens-ai-overviews-ads-marketers/
+        quote: >-
+          At Google Marketing Live, we shared a demo of how Search and Shopping ads would appear
+          directly within AI Overviews when relevant to both the query and the response provided.
+      - url: https://blog.google/products/ads-commerce/google-lens-ai-overviews-ads-marketers/
+        publisher: Google Ads & Commerce Blog
+        kind: primary
+        published: 2024-10-03
+        archive: https://web.archive.org/web/20241004094133/https://blog.google/products/ads-commerce/google-lens-ai-overviews-ads-marketers/
+        quote: >-
+          People have been finding the ads within AI Overviews helpful because they can quickly
+          connect with relevant businesses, products and services to take the next step at the
+          exact moment they need them.
+      - url: https://www.theverge.com/2024/10/3/24260637/googles-ai-overview-ads-launch
+        publisher: The Verge
+        kind: press
+        published: 2024-10-03
+        archive: https://web.archive.org/web/20241003163205/https://www.theverge.com/2024/10/3/24260637/googles-ai-overview-ads-launch
+        quote: >-
+          Google has been testing ads in AI Overviews since May
+      - url: https://blog.google/products/ads-commerce/google-lens-ai-overviews-ads-marketers/
+        publisher: Google Ads & Commerce Blog
+        kind: primary
+        published: 2024-10-03
+        archive: https://web.archive.org/web/20241004094133/https://blog.google/products/ads-commerce/google-lens-ai-overviews-ads-marketers/
+        quote: >-
+          We’ve found that people who engage with AI Overviews are more satisfied with their search
+          results, and find ads appearing above and below the overview helpful.
+    added: 2026-11-20
+    updated: 2026-11-20
+    sources_checked: 2026-11-20
+    status_checked: 2026-11-20
+
+  - id: view-image-button-removed
+    date: 2018-02-15
+    date_kind: announced
+    category: removed-feature
+    title: Google Images removes the View image button that opened a picture on its own
+    what_changed: >-
+      Google said on 15 February 2018 that it was removing the View image button from Google
+      Images, leaving the Visit button that opens the page an image is on. It also took the Search
+      by image button out of the image viewer, the week after announcing a deal with Getty Images
+      that included these changes.
+    user_impact: >-
+      People who wanted the image itself had to take extra steps to save it, like loading the site
+      or right-clicking to open the image in a new tab.
+    company_said: >-
+      Google said the changes would help connect users and useful websites, so people see images
+      in the context of the pages they're on.
+    severity: 2
+    status: in-force
+    sources:
+      - url: https://searchengineland.com/google-image-search-removes-view-image-button-search-image-feature-292183
+        publisher: Search Engine Land
+        kind: press
+        published: 2018-02-15
+        archive: https://web.archive.org/web/20180215231119/https://searchengineland.com/google-image-search-removes-view-image-button-search-image-feature-292183
+        quote: >-
+          Today we’re launching some changes on Google Images to help connect users and useful
+          websites. This will include removing the View Image button. The Visit button remains, so
+          users can see images in the context of the webpages they’re on.
+      - url: https://searchengineland.com/google-image-search-removes-view-image-button-search-image-feature-292183
+        publisher: Search Engine Land
+        kind: press
+        published: 2018-02-15
+        archive: https://web.archive.org/web/20180215231119/https://searchengineland.com/google-image-search-removes-view-image-button-search-image-feature-292183
+        quote: >-
+          Reverse image search *still works* through the way most people use it, from the search
+          bar of Google Images.
+      - url: https://www.theverge.com/2018/2/15/17017864/google-removes-view-image-button-from-search-results
+        publisher: The Verge
+        kind: press
+        published: 2018-02-15
+        archive: https://web.archive.org/web/20180215235818/https://www.theverge.com/2018/2/15/17017864/google-removes-view-image-button-from-search-results
+        quote: >-
+          it’s removing the “view image” button that appeared when you clicked on a picture, which
+          allowed you to open the image alone.
+      - url: https://www.theverge.com/2018/2/15/17017864/google-removes-view-image-button-from-search-results
+        publisher: The Verge
+        kind: press
+        published: 2018-02-15
+        archive: https://web.archive.org/web/20180215235818/https://www.theverge.com/2018/2/15/17017864/google-removes-view-image-button-from-search-results
+        quote: >-
+          A deal to show copyright information and improve attribution of Getty photos was announced
+          last week and included these changes.
+      - url: https://www.theverge.com/2018/2/15/17017864/google-removes-view-image-button-from-search-results
+        publisher: The Verge
+        kind: press
+        published: 2018-02-15
+        archive: https://web.archive.org/web/20180215235818/https://www.theverge.com/2018/2/15/17017864/google-removes-view-image-button-from-search-results
+        quote: >-
+          Now, you’ll have to take additional steps to save an image.
+      - url: https://www.theverge.com/2018/2/15/17017864/google-removes-view-image-button-from-search-results
+        publisher: The Verge
+        kind: press
+        published: 2018-02-15
+        archive: https://web.archive.org/web/20180215235818/https://www.theverge.com/2018/2/15/17017864/google-removes-view-image-button-from-search-results
+        quote: >-
+          if you right click, you can select “open image in new tab” or “view image”
+      - url: https://www.theverge.com/2018/2/15/17017864/google-removes-view-image-button-from-search-results
+        publisher: The Verge
+        kind: press
+        published: 2018-02-15
+        archive: https://web.archive.org/web/20180215235818/https://www.theverge.com/2018/2/15/17017864/google-removes-view-image-button-from-search-results
+        quote: >-
+          Google has also removed the “search by image” button that appeared when you opened up a
+          photo, too.
+    added: 2026-11-20
+    updated: 2026-11-20
+    sources_checked: 2026-11-20
+    status_checked: 2026-11-20
+
