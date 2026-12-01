@@ -265,3 +265,8 @@
   name: Zoom Communications
   url: https://www.zoom.com
   wikipedia: https://en.wikipedia.org/wiki/Zoom_Communications
+
+- id: withings
+  name: Withings
+  url: https://www.withings.com
+  wikipedia: https://en.wikipedia.org/wiki/Withings

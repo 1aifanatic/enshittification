@@ -1,0 +1,76 @@
+service: withings
+name: Withings
+company: withings
+url: https://www.withings.com
+wikipedia: https://en.wikipedia.org/wiki/Withings
+
+changes:
+  - id: health-sync-paywall
+    date: 2026-10
+    date_kind: effective
+    category: paywall
+    title: Withings puts syncing to Apple Health and Health Connect behind Withings+ for new users
+    what_changed: >-
+      Withings accounts created after 13 October 2026 need Withings+, at $99.50 a year in the US, to
+      sync automatically to Apple Health and Health Connect. Accounts that already existed keep
+      free syncing, even with new devices, and anyone can still export their data by hand as CSV or
+      PDF.
+    before: Free automatic syncing to Apple Health and Health Connect
+    after: $99.50 a year or $9.95 a month for new accounts
+    user_impact: >-
+      People who set up a Withings account after 13 October 2026 have to pay for Withings+ to keep
+      their data syncing to Apple Health or Health Connect, and syncing pauses when the trial ends.
+    company_said: >-
+      Withings said the activation of its Withings AI connector required changes to its API and new
+      privacy measures.
+    severity: 2
+    status: in-force
+    sources:
+      - url: https://support.withings.com/hc/en-us/articles/46746224229777-Partner-Apps-Apple-Health-Exporting-Withings-data-into-Apple-Health
+        publisher: Withings Support
+        kind: primary
+        published: 2026-10-16
+        archive: https://web.archive.org/web/20261016194749/https://support.withings.com/hc/en-us/articles/46746224229777-Partner-Apps-Apple-Health-Exporting-Withings-data-into-Apple-Health
+        quote: >-
+          Any account created after October 13th, 2026 will be asked to sign up for a Withings+
+          subscription in order to export their Withings data to third party apps like Apple Health
+          and Health Connect.
+      - url: https://support.withings.com/hc/en-us/articles/46746224229777-Partner-Apps-Apple-Health-Exporting-Withings-data-into-Apple-Health
+        publisher: Withings Support
+        kind: primary
+        published: 2026-10-16
+        archive: https://web.archive.org/web/20261016194749/https://support.withings.com/hc/en-us/articles/46746224229777-Partner-Apps-Apple-Health-Exporting-Withings-data-into-Apple-Health
+        quote: >-
+          The activation of our Withings AI connector has required changes to our API and new
+          privacy measures.
+      - url: https://www.macrumors.com/2026/10/15/withings-plus-apple-health-syncing/
+        publisher: MacRumors
+        kind: press
+        published: 2026-10-15
+        archive: https://web.archive.org/web/20261016132900/https://www.macrumors.com/2026/10/15/withings-plus-apple-health-syncing/
+        quote: >-
+          In the U.S., Withings+ costs $99.50 per year. If you created your account on or before
+          October 12, 2026, automatic syncing to third-party apps remains free. Since this change is
+          tied to the account creation date, existing customers who buy a new Withings scale or other
+          device are unaffected.
+      - url: https://www.androidauthority.com/withings-apple-health-google-health-connect-sync-paywall-3724240/
+        publisher: Android Authority
+        kind: press
+        published: 2026-10-16
+        archive: https://web.archive.org/web/20261016213533/https://www.androidauthority.com/withings-apple-health-google-health-connect-sync-paywall-3724240/
+        quote: >-
+          Withings has announced that automatic syncing to Apple Health and Google Health Connect now
+          requires a paid Withings Plus subscription ($99.50/year or $9.95/month) for new accounts.
+      - url: https://www.androidauthority.com/withings-apple-health-google-health-connect-sync-paywall-3724240/
+        publisher: Android Authority
+        kind: press
+        published: 2026-10-16
+        archive: https://web.archive.org/web/20261016213533/https://www.androidauthority.com/withings-apple-health-google-health-connect-sync-paywall-3724240/
+        quote: >-
+          However, once the trial lapses, automatic syncing will pause. The silver lining for new and
+          future Withings users is that their data isn’t completely held hostage (yet). All users can
+          still manually export their historical health records as CSV or PDF without a subscription.
+    added: 2026-11-22
+    updated: 2026-12-01
+    sources_checked: 2026-11-22
+    status_checked: 2026-12-01
