@@ -1,0 +1,199 @@
+service: whatsapp
+name: WhatsApp
+company: meta
+url: https://www.whatsapp.com
+crw: https://consumerrights.wiki/w/WhatsApp
+wikipedia: https://en.wikipedia.org/wiki/WhatsApp
+
+changes:
+  - id: facebook-data-sharing
+    date: 2016-08-25
+    date_kind: announced
+    category: tracking
+    title: WhatsApp says it will share phone numbers with Facebook for ads and friend suggestions
+    what_changed: >-
+      WhatsApp said on 25 August 2016 that it would connect phone numbers with Facebook's systems,
+      so Facebook could offer friend suggestions and more relevant ads. It would also
+      coordinate with Facebook to track how often people use its services, and people who'd
+      already accepted the new terms had 30 days to opt out of sharing their account information.
+    user_impact: >-
+      WhatsApp users with a Facebook account could get Facebook ads and friend suggestions based on
+      their WhatsApp phone number.
+    company_said: >-
+      WhatsApp said coordinating more with Facebook would let it track basic metrics and better
+      fight spam, and that it still wouldn't sell, share or give phone numbers to advertisers.
+    severity: 2
+    status: in-force
+    sources:
+      - url: https://blog.whatsapp.com/10000627/Looking-ahead-for-WhatsApp
+        publisher: WhatsApp Blog
+        kind: primary
+        published: 2016-08-25
+        archive: https://web.archive.org/web/20191212110131/https://blog.whatsapp.com/10000627/Looking-ahead-for-WhatsApp
+        quote: >-
+          And by connecting your phone number with Facebook's systems, Facebook can offer better
+          friend suggestions and show you more relevant ads if you have an account with them.
+      - url: https://blog.whatsapp.com/10000627/Looking-ahead-for-WhatsApp
+        publisher: WhatsApp Blog
+        kind: primary
+        published: 2016-08-25
+        archive: https://web.archive.org/web/20191212110131/https://blog.whatsapp.com/10000627/Looking-ahead-for-WhatsApp
+        quote: >-
+          But by coordinating more with Facebook, we'll be able to do things like track basic
+          metrics about how often people use our services and better fight spam on WhatsApp.
+      - url: https://www.theverge.com/2016/8/26/12655518/how-to-stop-whatsapp-sharing-phone-number-facebook
+        publisher: The Verge
+        kind: press
+        published: 2016-08-26
+        archive: https://web.archive.org/web/20260531191612/https://www.theverge.com/2016/8/26/12655518/how-to-stop-whatsapp-sharing-phone-number-facebook
+        quote: >-
+          Don’t worry if you’ve already accepted those new terms, however - you’ve still got 30 days
+          to opt out.
+    added: 2026-11-21
+    updated: 2026-12-01
+    sources_checked: 2026-12-01
+    status_checked: 2026-11-21
+
+  - id: privacy-policy-ultimatum-2021
+    date: 2021-02
+    date_kind: announced
+    effective: 2021-05-15
+    category: lock-out
+    title: WhatsApp says people who don't accept its new privacy policy will lose messaging
+    what_changed: >-
+      WhatsApp said in February 2021 that people who didn't accept its new privacy policy by 15 May
+      would soon be unable to read or send messages in the app. The update, first due on 8
+      February, had been pushed back amid confusion about sharing data with Facebook.
+    user_impact: >-
+      Anyone who didn't accept would have kept calls and notifications for a short time, but lost
+      reading and sending messages from the app.
+    company_said: >-
+      WhatsApp said the update added new ways to message a business and gave more transparency
+      about how it collects and uses data.
+    severity: 2
+    status: reversed
+    reversed:
+      date: 2021-05-28
+      what: >-
+        WhatsApp said it would not limit how the app works for people who hadn't accepted, though
+        the policy itself went into effect on 15 May 2021.
+      sources:
+        - url: https://www.theverge.com/2021/5/28/22458805/whatsapp-privacy-policy-no-plans-limit-functionality
+          publisher: The Verge
+          kind: press
+          published: 2021-05-28
+          archive: https://web.archive.org/web/20260815011612/https://www.theverge.com/2021/5/28/22458805/whatsapp-privacy-policy-no-plans-limit-functionality
+          quote: >-
+            we want to make clear that we will not limit the functionality of how WhatsApp works
+            for those who have not yet accepted the update
+    sources:
+      - url: https://www.theverge.com/2021/5/7/22424769/whatsapp-privacy-policy-deadline-controversy-functionality
+        publisher: The Verge
+        kind: press
+        published: 2021-05-07
+        archive: https://web.archive.org/web/20240912120914/https://www.theverge.com/2021/5/7/22424769/whatsapp-privacy-policy-deadline-controversy-functionality
+        quote: >-
+          For a short time, you’ll be able to receive calls and notifications, but won’t be able to
+          read or send messages from the app
+      - url: https://www.theverge.com/2021/5/7/22424769/whatsapp-privacy-policy-deadline-controversy-functionality
+        publisher: The Verge
+        kind: press
+        published: 2021-05-07
+        archive: https://web.archive.org/web/20240912120914/https://www.theverge.com/2021/5/7/22424769/whatsapp-privacy-policy-deadline-controversy-functionality
+        quote: >-
+          That’s different from what the page originally said when it was posted in February, when
+          it warned that failing to accept the new terms by the May deadline would mean users would
+          lose functionality.
+      - url: https://www.theverge.com/2021/1/15/22233257/whatsapp-privacy-policy-update-delayed-three-months
+        publisher: The Verge
+        kind: press
+        published: 2021-01-15
+        archive: https://web.archive.org/web/20260212052443/https://www.theverge.com/2021/1/15/22233257/whatsapp-privacy-policy-update-delayed-three-months
+        quote: >-
+          WhatsApp will delay a new privacy policy update scheduled for release on February 8th by
+          three months to better address an ongoing controversy over data sharing with Facebook.
+      - url: https://www.theverge.com/2021/1/15/22233257/whatsapp-privacy-policy-update-delayed-three-months
+        publisher: The Verge
+        kind: press
+        published: 2021-01-15
+        archive: https://web.archive.org/web/20260212052443/https://www.theverge.com/2021/1/15/22233257/whatsapp-privacy-policy-update-delayed-three-months
+        quote: >-
+          The update includes new options people will have to message a business on WhatsApp, and
+          provides further transparency about how we collect and use data.
+    added: 2026-11-21
+    updated: 2026-12-01
+    sources_checked: 2026-12-01
+    status_checked: 2026-11-21
+
+  - id: updates-tab-ads
+    date: 2025-06-16
+    date_kind: announced
+    category: ads
+    title: WhatsApp says it will put ads in Status and paid channel promotion in the Updates tab
+    what_changed: >-
+      Meta said on 16 June 2025 that WhatsApp would show ads in Status and let channels pay to be
+      promoted in the Updates tab, rolling out over several months. Ads use info like your country
+      or city, language, the channels you follow and how you interact with ads, plus info from
+      across your Meta accounts if you've added WhatsApp to Accounts Center, but not personal
+      messages, calls or groups.
+    user_impact: >-
+      People using the Updates tab get ads there, in an app WhatsApp had promised in 2016 would stay
+      free of third-party banner ads, while personal chats stay ad-free.
+    company_said: >-
+      Meta said the Updates tab was the right place to build a business on WhatsApp without
+      interrupting personal chats.
+    severity: 2
+    status: in-force
+    sources:
+      - url: https://about.fb.com/news/2025/06/helping-you-find-more-channels-businesses-on-whatsapp/
+        publisher: Meta Newsroom
+        kind: primary
+        published: 2025-06-16
+        archive: https://web.archive.org/web/20260907115830/https://about.fb.com/news/2025/06/helping-you-find-more-channels-businesses-on-whatsapp/
+        quote: >-
+          Ads in Status: You’ll be able to find a new business and easily start a conversation with
+          them about a product or service they’re promoting in Status.
+      - url: https://about.fb.com/news/2025/06/helping-you-find-more-channels-businesses-on-whatsapp/
+        publisher: Meta Newsroom
+        kind: primary
+        published: 2025-06-16
+        archive: https://web.archive.org/web/20260907115830/https://about.fb.com/news/2025/06/helping-you-find-more-channels-businesses-on-whatsapp/
+        quote: >-
+          To show ads in Status or Channels you might care about, we'll use limited info like your
+          country or city, language, the Channels you’re following and how you interact with the ads
+          you see.
+      - url: https://about.fb.com/news/2025/06/helping-you-find-more-channels-businesses-on-whatsapp/
+        publisher: Meta Newsroom
+        kind: primary
+        published: 2025-06-16
+        archive: https://web.archive.org/web/20260907115830/https://about.fb.com/news/2025/06/helping-you-find-more-channels-businesses-on-whatsapp/
+        quote: >-
+          We’ll be rolling this out slowly over the next several months
+      - url: https://about.fb.com/news/2025/06/helping-you-find-more-channels-businesses-on-whatsapp/
+        publisher: Meta Newsroom
+        kind: primary
+        published: 2025-06-16
+        archive: https://web.archive.org/web/20260907115830/https://about.fb.com/news/2025/06/helping-you-find-more-channels-businesses-on-whatsapp/
+        quote: >-
+          We’ve been talking for years about how to build a business on WhatsApp in a way that
+          doesn’t interrupt personal chats, and we believe the Updates tab is the right place to
+          introduce that.
+      - url: https://blog.whatsapp.com/10000627/Looking-ahead-for-WhatsApp
+        publisher: WhatsApp Blog
+        kind: primary
+        published: 2016-08-25
+        archive: https://web.archive.org/web/20191212110131/https://blog.whatsapp.com/10000627/Looking-ahead-for-WhatsApp
+        quote: >-
+          while still giving you an experience without third-party banner ads and spam
+      - url: https://about.fb.com/news/2025/06/helping-you-find-more-channels-businesses-on-whatsapp/
+        publisher: Meta Newsroom
+        kind: primary
+        published: 2025-06-16
+        archive: https://web.archive.org/web/20260907115830/https://about.fb.com/news/2025/06/helping-you-find-more-channels-businesses-on-whatsapp/
+        quote: >-
+          For people that have chosen to add WhatsApp to Accounts Center, we'll also use your ad
+          preferences and info from across your Meta accounts.
+    added: 2026-11-21
+    updated: 2026-12-01
+    sources_checked: 2026-12-01
+    status_checked: 2026-11-21
