@@ -1,0 +1,192 @@
+service: peloton
+name: Peloton
+company: peloton
+url: https://www.onepeloton.com
+wikipedia: https://en.wikipedia.org/wiki/Peloton_Interactive
+
+plans:
+  - id: all-access-us
+    name: All-Access Membership
+    region: US
+    currency: USD
+    billing: month
+    since: 2022-04-14
+    price: 39
+    incomplete: >-
+      The $39 comes from CNBC's report of the 2022 rise, so when the membership launched and what
+      it cost first isn't sourced yet.
+    source:
+      url: https://www.cnbc.com/2022/04/14/peloton-raises-subscription-fees-cuts-prices-for-bikes-treads.html
+      publisher: CNBC
+      kind: press
+      published: 2022-04-14
+      archive: https://web.archive.org/web/20260914225324/https://www.cnbc.com/2022/04/14/peloton-raises-subscription-fees-cuts-prices-for-bikes-treads.html
+      quote: >-
+        Effective June 1, the price of Peloton's all-access subscription plan in the United States
+        will go up to $44 per month, from $39.
+
+  - id: app-one-us
+    name: App One
+    region: US
+    currency: USD
+    billing: month
+    since: 2023-05-23
+    price: 12.99
+    source:
+      url: https://investor.onepeloton.com/news-releases/news-release-details/peloton-reintroduces-itself-anyone-anywhere
+      publisher: Peloton
+      kind: primary
+      published: 2023-05-23
+      archive: https://web.archive.org/web/20241204233837/https://investor.onepeloton.com/news-releases/news-release-details/peloton-reintroduces-itself-anyone-anywhere
+      quote: >-
+        access to Peloton's Challenges, Programs, and Collections. ( $12.99 per month, $129 per
+        year)
+
+  - id: app-plus-us
+    name: App+
+    region: US
+    currency: USD
+    billing: month
+    since: 2023-05-23
+    price: 24
+    source:
+      url: https://investor.onepeloton.com/news-releases/news-release-details/peloton-reintroduces-itself-anyone-anywhere
+      publisher: Peloton
+      kind: primary
+      published: 2023-05-23
+      archive: https://web.archive.org/web/20241204233837/https://investor.onepeloton.com/news-releases/news-release-details/peloton-reintroduces-itself-anyone-anywhere
+      quote: >-
+        This tier also offers exclusive access to classes, featuring the latest specialty content.
+        ( $24 per month, $240 per year)
+
+changes:
+  - id: all-access-price-2022
+    date: 2022-04-14
+    date_kind: announced
+    effective: 2022-06-01
+    category: price-rise
+    title: Peloton All-Access goes from $39 to $44 a month in the US
+    what_changed: >-
+      Peloton said on 14 April 2022 that its US All-Access membership would go from $39 to $44 a
+      month from 1 June, as it cut the prices of its Bike and Tread.
+    before: $39 a month
+    after: $44 a month
+    user_impact: >-
+      US All-Access, the membership for people with Peloton equipment, went up $5 a month, while
+      the digital-only membership stayed at $12.99.
+    severity: 1
+    status: in-force
+    regions: [US]
+    prices: [{ plan: all-access-us, from: 39, to: 44 }]
+    sources:
+      - url: https://www.cnbc.com/2022/04/14/peloton-raises-subscription-fees-cuts-prices-for-bikes-treads.html
+        publisher: CNBC
+        kind: press
+        published: 2022-04-14
+        archive: https://web.archive.org/web/20260914225324/https://www.cnbc.com/2022/04/14/peloton-raises-subscription-fees-cuts-prices-for-bikes-treads.html
+        quote: >-
+          Effective June 1, the price of Peloton's all-access subscription plan in the United States
+          will go up to $44 per month, from $39.
+      - url: https://www.cnbc.com/2022/04/14/peloton-raises-subscription-fees-cuts-prices-for-bikes-treads.html
+        publisher: CNBC
+        kind: press
+        published: 2022-04-14
+        archive: https://web.archive.org/web/20260914225324/https://www.cnbc.com/2022/04/14/peloton-raises-subscription-fees-cuts-prices-for-bikes-treads.html
+        quote: >-
+          The cost of a digital-only membership, for people who don't own any of Peloton's
+          equipment, will still be $12.99 a month.
+    added: 2026-11-23
+    updated: 2026-12-01
+    sources_checked: 2026-11-23
+    status_checked: 2026-11-23
+
+  - id: used-equipment-fee
+    date: 2024-08-22
+    date_kind: announced
+    category: paywall
+    title: Peloton adds a $95 activation fee for secondhand Bikes, Treads and Rows
+    what_changed: >-
+      Peloton said on 22 August 2024 that buyers of its used equipment would pay a one-time $95
+      activation fee in the US. In Canada it's $125, and it covers a Bike, Bike+, Tread, Tread+,
+      Row or Certified Refurbished Bike or Bike+ bought from a previous owner, but not Guides.
+    after: $95 to activate used equipment
+    user_impact: >-
+      People in the US or Canada buying that Peloton equipment from a previous owner, on eBay,
+      Facebook Marketplace or Craigslist, have to pay the fee to activate it.
+    company_said: >-
+      Peloton said it wanted secondhand buyers to get the same high-quality onboarding it's known
+      for.
+    severity: 1
+    status: in-force
+    regions: [US, CA]
+    sources:
+      - url: https://www.onepeloton.com/press/articles/peloton-launches-secondary-market-onboarding-experience
+        publisher: Peloton
+        kind: primary
+        published: 2024-08-22
+        archive: https://web.archive.org/web/20251212181940/https://onepeloton.com/press/articles/peloton-launches-secondary-market-onboarding-experience
+        quote: >-
+          Starting today, we are initiating a new, one-time $95 USD / $125 CAD used equipment
+          activation fee in the US and Canada.
+      - url: https://www.onepeloton.com/press/articles/peloton-launches-secondary-market-onboarding-experience
+        publisher: Peloton
+        kind: primary
+        published: 2024-08-22
+        archive: https://web.archive.org/web/20251212181940/https://onepeloton.com/press/articles/peloton-launches-secondary-market-onboarding-experience
+        quote: >-
+          Applicable pre-owned products include the Peloton Bike, Bike+, Tread, Tread+, Row,
+          Certified Refurbished Bike, and Certified Refurbished Bike+ products purchased from a
+          previous hardware owner.
+      - url: https://www.onepeloton.com/press/articles/peloton-launches-secondary-market-onboarding-experience
+        publisher: Peloton
+        kind: primary
+        published: 2024-08-22
+        archive: https://web.archive.org/web/20251212181940/https://onepeloton.com/press/articles/peloton-launches-secondary-market-onboarding-experience
+        quote: >-
+          we want to ensure these new Members receive the same high-quality onboarding experience
+          for which Peloton is known.
+    added: 2026-11-23
+    updated: 2026-12-01
+    sources_checked: 2026-11-23
+    status_checked: 2026-11-23
+
+  - id: price-2025
+    date: 2025-10-01
+    date_kind: announced
+    category: price-rise
+    title: Peloton All-Access goes from $44 to $49.99, with App rises alongside
+    what_changed: >-
+      Peloton said on 1 October 2025 that All-Access would go from $44 to $49.99 a month, as it
+      launched new equipment. App+ went from $24 to $28.99 and App One from $12.99 to $15.99.
+    before: $44 a month
+    after: $49.99 a month
+    user_impact: >-
+      Peloton's paid memberships all went up, for equipment owners and app-only members alike.
+    severity: 1
+    status: in-force
+    regions: [US]
+    prices:
+      - { plan: all-access-us, from: 44, to: 49.99 }
+      - { plan: app-plus-us, from: 24, to: 28.99 }
+      - { plan: app-one-us, from: 12.99, to: 15.99 }
+    sources:
+      - url: https://www.axios.com/2025/10/01/peloton-cross-training-ai-bike
+        publisher: Axios
+        kind: press
+        published: 2025-10-01
+        archive: https://web.archive.org/web/20260923143141/https://www.axios.com/2025/10/01/peloton-cross-training-ai-bike
+        quote: >-
+          Peloton's All-Access Membership goes from $44 to $49.99, while its App+ Membership goes
+          from $24 to $28.99, and its App One Membership goes $12.99 to $15.99.
+      - url: https://www.retaildive.com/news/peloton-raises-membership-pricing-holidays/761567/
+        publisher: Retail Dive
+        kind: press
+        published: 2025-10-01
+        archive: https://web.archive.org/web/20260518181350/https://www.retaildive.com/news/peloton-raises-membership-pricing-holidays/761567/
+        quote: >-
+          Ahead of the holiday season, athletics company Peloton has increased membership prices
+          across all of its tiers, per a Wednesday press release.
+    added: 2026-11-23
+    updated: 2026-12-01
+    sources_checked: 2026-11-23
+    status_checked: 2026-11-23
