@@ -1,0 +1,370 @@
+service: paramount-plus
+name: Paramount+
+company: skydance
+url: https://www.paramountplus.com
+wikipedia: https://en.wikipedia.org/wiki/Paramount%2B
+
+plans:
+  - id: essential-us
+    name: Essential
+    region: US
+    currency: USD
+    billing: month
+    since: 2021-06-07
+    price: 4.99
+    source:
+      url: https://variety.com/2021/digital/news/paramount-plus-pricing-ad-supported-plan-1234987979/
+      publisher: Variety
+      kind: press
+      published: 2021-06-03
+      archive: https://web.archive.org/web/20210603225533/https://variety.com/2021/digital/news/paramount-plus-pricing-ad-supported-plan-1234987979/
+      quote: >-
+        On Monday, June 7, ViacomCBS will introduce Paramount Plus Essential, lowering the
+        entry-level price to $4.99 per month.
+
+  - id: premium-us
+    name: Premium, was Paramount+ with Showtime
+    region: US
+    currency: USD
+    billing: month
+    since: 2021-03-04
+    price: 9.99
+    source:
+      url: https://variety.com/2021/digital/news/paramount-plus-content-lineup-price-availability-1234914434/
+      publisher: Variety
+      kind: press
+      published: 2021-02-24
+      archive: https://web.archive.org/web/20210225015036/https://variety.com/2021/digital/news/paramount-plus-content-lineup-price-availability-1234914434/
+      quote: >-
+        The full Paramount Plus premium tier with no ads (except in live programming) will be the
+        same, at $9.99 per month.
+
+changes:
+  - id: price-2023
+    date: 2023-02-16
+    date_kind: announced
+    effective: 2023-06-27
+    category: price-rise
+    title: Paramount+ Essential goes from $4.99 to $5.99 a month, and its top plan to $11.99
+    what_changed: >-
+      Paramount said on 16 February 2023 that US Paramount+ Essential would go from $4.99 to $5.99
+      a month and its top plan from $9.99 to $11.99. The new prices started on 27 June 2023, when
+      Paramount+ with Showtime replaced Premium as the top plan and existing Premium subscribers got
+      Showtime.
+    before: $4.99 a month (Essential)
+    after: $5.99 a month (Essential)
+    user_impact: >-
+      The cheapest US plan cost $1 more a month and the top plan $2 more, though the top plan now
+      included Showtime.
+    severity: 1
+    status: in-force
+    regions: [US]
+    prices:
+      - { plan: essential-us, from: 4.99, to: 5.99 }
+      - { plan: premium-us, from: 9.99, to: 11.99 }
+    sources:
+      - url: https://ir.paramount.com/news-releases/news-release-details/paramount-becomes-new-streaming-home-showtime
+        publisher: Paramount
+        kind: primary
+        published: 2023-06-27
+        archive: https://web.archive.org/web/20230930101302/https://ir.paramount.com/news-releases/news-release-details/paramount-becomes-new-streaming-home-showtime
+        quote: >-
+          at a competitive price of $11.99 per month. The Paramount+ Essential Plan (without
+          SHOWTIME) is available for $5.99 per month.
+      - url: https://ir.paramount.com/news-releases/news-release-details/paramount-becomes-new-streaming-home-showtime
+        publisher: Paramount
+        kind: primary
+        published: 2023-06-27
+        archive: https://web.archive.org/web/20230930101302/https://ir.paramount.com/news-releases/news-release-details/paramount-becomes-new-streaming-home-showtime
+        quote: >-
+          Starting today, existing Paramount+ Premium subscribers automatically receive access to
+          SHOWTIME content under the rebranded Paramount+ with SHOWTIME plan.
+      - url: https://variety.com/2023/biz/news/paramount-price-hike-showtime-writedown-1235525076/
+        publisher: Variety
+        kind: press
+        published: 2023-02-16
+        archive: https://web.archive.org/web/20230216224746/https://variety.com/2023/biz/news/paramount-price-hike-showtime-writedown-1235525076/
+        quote: >-
+          The monthly price of the premium Paramount+ tier with Showtime will rise to $11.99, from
+          $9.99 at present. The essential tier without Showtime and with advertising will climb to
+          $5.99 from $4.99.
+      - url: https://variety.com/2023/digital/news/paramount-with-showtime-debut-streaming-1235655303/
+        publisher: Variety
+        kind: press
+        published: 2023-06-27
+        archive: https://web.archive.org/web/20230627141246/https://variety.com/2023/digital/news/paramount-with-showtime-debut-streaming-1235655303/
+        quote: >-
+          Paramount+ will begin offering its new top tier of service that now encompasses
+          Showtime's large library of content for $11.99 per month. That's up $2 from the previous
+          top-end Paramount+ package.
+      - url: https://variety.com/2023/digital/news/paramount-with-showtime-debut-streaming-1235655303/
+        publisher: Variety
+        kind: press
+        published: 2023-06-27
+        archive: https://web.archive.org/web/20230627141246/https://variety.com/2023/digital/news/paramount-with-showtime-debut-streaming-1235655303/
+        quote: >-
+          The company’s ad-supported Paramount+ Essential Plan (without Showtime ) is going up from
+          $4.99 to $5.99 per month.
+      - url: https://variety.com/2023/digital/news/paramount-with-showtime-launch-us-showtime-app-shut-down-1235622045/
+        publisher: Variety
+        kind: press
+        published: 2023-05-22
+        archive: https://web.archive.org/web/20230523001447/https://variety.com/2023/digital/news/paramount-with-showtime-launch-us-showtime-app-shut-down-1235622045/
+        quote: >-
+          At the same time, the price of the Paramount+ Essential Plan (without Showtime) will
+          increase from $4.99 to $5.99 per month.
+      - url: https://www.paramountplus.com/
+        publisher: Paramount+
+        kind: pricing-page
+        published: 2023-07-15
+        archive: https://web.archive.org/web/20230715054053/https://www.paramountplus.com/
+        quote: Paramount+ Essential is $5.99/month.
+    added: 2026-11-25
+    updated: 2026-12-01
+    sources_checked: 2026-11-25
+    status_checked: 2026-11-25
+
+  - id: originals-pulled
+    date: 2023-06-23
+    date_kind: reported
+    category: removed-feature
+    title: 'Paramount+ cancels Star Trek: Prodigy and other originals and sets them for removal'
+    what_changed: >-
+      Paramount+ cancelled 4 of its series in June 2023 and said they'd be removed in the coming
+      days. They were Star Trek: Prodigy, Grease: Rise of the Pink Ladies, Queen of the Universe and
+      The Game.
+      Earlier, in February 2023, it had removed The Twilight Zone, The Real World: Homecoming and
+      other titles.
+    user_impact: >-
+      Subscribers lost The Twilight Zone and other titles in February, were set to lose the 4
+      cancelled series, and Season 2 of Star Trek: Prodigy, which it had renewed in 2021, would be
+      shopped to other outlets instead.
+    company_said: >-
+      A Paramount+ spokesperson said the series had completed their runs on Paramount+ and would not
+      be returning to the service.
+    severity: 1
+    status: in-force
+    sources:
+      - url: https://variety.com/2023/tv/news/the-game-grease-rise-of-the-pink-ladies-star-trek-prodigy-queen-of-the-universe-canceled-paramount-removed-1235653191/
+        publisher: Variety
+        kind: press
+        published: 2023-06-23
+        archive: https://web.archive.org/web/20230623181511/https://variety.com/2023/tv/news/the-game-grease-rise-of-the-pink-ladies-star-trek-prodigy-queen-of-the-universe-canceled-paramount-removed-1235653191/
+        quote: >-
+          have completed their runs on Paramount+ and will not be returning to the service,” a
+          Paramount+ spokesperson said.
+      - url: https://variety.com/2023/tv/news/the-game-grease-rise-of-the-pink-ladies-star-trek-prodigy-queen-of-the-universe-canceled-paramount-removed-1235653191/
+        publisher: Variety
+        kind: press
+        published: 2023-06-23
+        archive: https://web.archive.org/web/20230623181511/https://variety.com/2023/tv/news/the-game-grease-rise-of-the-pink-ladies-star-trek-prodigy-queen-of-the-universe-canceled-paramount-removed-1235653191/
+        quote: >-
+          have all been canceled at Paramount+. In addition, all four shows are set to be removed
+          from the streaming service in the coming days.
+      - url: https://variety.com/2023/tv/news/the-game-grease-rise-of-the-pink-ladies-star-trek-prodigy-queen-of-the-universe-canceled-paramount-removed-1235653191/
+        publisher: Variety
+        kind: press
+        published: 2023-06-23
+        archive: https://web.archive.org/web/20230623181511/https://variety.com/2023/tv/news/the-game-grease-rise-of-the-pink-ladies-star-trek-prodigy-queen-of-the-universe-canceled-paramount-removed-1235653191/
+        quote: >-
+          Those on the show will complete post-production on Season 2 and then CBS Studios will be
+          free to shop it to other outlets.
+      - url: https://variety.com/2023/tv/news/paramount-plus-removes-twilight-zone-real-world-homecoming-1235509521/
+        publisher: Variety
+        kind: press
+        published: 2023-02-01
+        archive: https://web.archive.org/web/20230201184506/https://variety.com/2023/tv/news/paramount-plus-removes-twilight-zone-real-world-homecoming-1235509521/
+        quote: >-
+          has been removed, along with all three seasons of “The Real World: Homecoming.” Other
+          projects no longer available include “Coyote,” “No Activity,” “Guilty Party” and “The
+          Harper House.”
+    added: 2026-11-25
+    updated: 2026-12-01
+    sources_checked: 2026-11-25
+    status_checked: 2026-11-25
+
+  - id: nickelodeon-series-pulled
+    date: 2024-03-28
+    date_kind: reported
+    category: removed-feature
+    title: Paramount+ pulls 10 Nickelodeon series, including its own Rugrats and Big Nate
+    what_changed: >-
+      Deadline reported on 28 March 2024 that Paramount+ had removed 10 Nickelodeon original series.
+      They included Blue’s Clues & You! and the Rugrats and Big Nate series made for it. It followed the
+      removal of other Nickelodeon titles over the previous months.
+    user_impact: >-
+      Subscribers lost kids' series like Rugrats, Blue’s Clues & You! and Santiago of the Seas from
+      Paramount+.
+    company_said: >-
+      Paramount said it was rationalizing original content on Paramount+, especially
+      internationally, and removing select content from its platforms.
+    severity: 1
+    status: in-force
+    sources:
+      - url: https://deadline.com/2024/03/paramount-plus-removes-nickelodeon-titles-blues-clues-and-you-rugrats-1235871181/
+        publisher: Deadline
+        kind: press
+        published: 2024-03-28
+        archive: https://web.archive.org/web/20240328231732/https://deadline.com/2024/03/paramount-plus-removes-nickelodeon-titles-blues-clues-and-you-rugrats-1235871181/
+        quote: >-
+          Paramount+ has purged 10 Nickelodeon original series, following the removal of other Nick
+          titles from the platform over the past several months.
+      - url: https://deadline.com/2024/03/paramount-plus-removes-nickelodeon-titles-blues-clues-and-you-rugrats-1235871181/
+        publisher: Deadline
+        kind: press
+        published: 2024-03-28
+        archive: https://web.archive.org/web/20240328231732/https://deadline.com/2024/03/paramount-plus-removes-nickelodeon-titles-blues-clues-and-you-rugrats-1235871181/
+        quote: >-
+          Santiago of the Seas, That Girl Lay Lay as well as the made-for-Paramount+ Big Nate and
+          Rugrats (2021).
+      - url: https://deadline.com/2024/03/paramount-plus-removes-nickelodeon-titles-blues-clues-and-you-rugrats-1235871181/
+        publisher: Deadline
+        kind: press
+        published: 2024-03-28
+        archive: https://web.archive.org/web/20240328231732/https://deadline.com/2024/03/paramount-plus-removes-nickelodeon-titles-blues-clues-and-you-rugrats-1235871181/
+        quote: >-
+          As part of this, we are rationalizing original content on Paramount+, especially
+          internationally, and improving the efficiency of our linear network programming. As a
+          result, we have reviewed our expansive global content portfolio and are removing select
+          content from our platforms.
+    added: 2026-11-25
+    updated: 2026-12-01
+    sources_checked: 2026-11-25
+    status_checked: 2026-11-25
+
+  - id: price-2024
+    date: 2024-06-24
+    date_kind: announced
+    effective: 2024-08-20
+    category: price-rise
+    title: Paramount+ Essential goes to $7.99 for new subscribers, and with Showtime to $12.99
+    what_changed: >-
+      Paramount said on 24 June 2024 that US Paramount+ Essential would go from $5.99 to $7.99 a
+      month for new subscribers from 20 August. Paramount+ with Showtime went from $11.99 to $12.99
+      for new and existing subscribers, existing ones from their next bill on or after 20 September,
+      while existing Essential subscribers kept $5.99 and yearly prices stayed the same.
+    before: $5.99 a month (Essential)
+    after: $7.99 a month (Essential, new subscribers)
+    user_impact: >-
+      New Essential subscribers paid $2 more a month and Paramount+ with Showtime subscribers $1
+      more, and the legacy Limited Commercial plan went up $1 to $7.99.
+    severity: 2
+    status: in-force
+    regions: [US]
+    prices:
+      - { plan: essential-us, from: 5.99, to: 7.99 }
+      - { plan: premium-us, from: 11.99, to: 12.99 }
+    sources:
+      - url: https://variety.com/2024/tv/news/paramount-plus-price-streaming-increase-1236046774/
+        publisher: Variety
+        kind: press
+        published: 2024-06-24
+        archive: https://web.archive.org/web/20240624195547/https://variety.com/2024/tv/news/paramount-plus-price-streaming-increase-1236046774/
+        quote: >-
+          The price of the ad-free Paramount+ With Showtime plan will increase by $1, to $12.99 per
+          month. The Paramount+ Essential plan (with ads) will increase by $2, to $7.99 per month
+      - url: https://variety.com/2024/tv/news/paramount-plus-price-streaming-increase-1236046774/
+        publisher: Variety
+        kind: press
+        published: 2024-06-24
+        archive: https://web.archive.org/web/20240624195547/https://variety.com/2024/tv/news/paramount-plus-price-streaming-increase-1236046774/
+        quote: >-
+          Existing monthly subscribers to Paramount+ Essential will continue to receive their
+          subscription at the current price of $5.99 — and pricing of annual subscription plans for
+          both tiers will remain unchanged
+      - url: https://variety.com/2024/tv/news/paramount-plus-price-streaming-increase-1236046774/
+        publisher: Variety
+        kind: press
+        published: 2024-06-24
+        archive: https://web.archive.org/web/20240624195547/https://variety.com/2024/tv/news/paramount-plus-price-streaming-increase-1236046774/
+        quote: >-
+          Meanwhile, current subscribers with the legacy Paramount+ Limited Commercial plan will see
+          their price increase by $1, to $7.99 per month.
+      - url: https://deadline.com/2024/06/paramount-price-hikes-in-august-1235981617/
+        publisher: Deadline
+        kind: press
+        published: 2024-06-24
+        archive: https://web.archive.org/web/20240624175400/https://deadline.com/2024/06/paramount-price-hikes-in-august-1235981617/
+        quote: >-
+          The new pricing will be effective for all new Paramount+ customers and for existing
+          Paramount+ with Showtime subscribers with their next billing date on or after September
+          20.
+      - url: https://www.paramountplus.com/
+        publisher: Paramount+
+        kind: pricing-page
+        published: 2023-07-15
+        archive: https://web.archive.org/web/20230715054053/https://www.paramountplus.com/
+        quote: >-
+          for just $11.99/month when you sign up for the Paramount+ with SHOWTIME plan.
+    added: 2026-11-25
+    updated: 2026-12-01
+    sources_checked: 2026-11-25
+    status_checked: 2026-11-25
+
+  - id: price-2026
+    date: 2025-11-10
+    date_kind: announced
+    effective: 2026-01-15
+    category: price-rise
+    title: Paramount+ Essential goes from $7.99 to $8.99 a month, and Premium to $13.99
+    what_changed: >-
+      Paramount said on 10 November 2025 that from 15 January 2026, US Paramount+ Essential would go
+      from $7.99 to $8.99 a month and Premium from $12.99 to $13.99. Yearly plans went up more,
+      Essential from $59.99 to $89.99 and Premium from $119.99 to $139.99.
+    before: $7.99 a month (Essential)
+    after: $8.99 a month (Essential)
+    user_impact: >-
+      Monthly Essential and Premium list prices went up $1, while yearly Essential went to $89.99
+      and yearly Premium to $139.99.
+    company_said: >-
+      Paramount said its investment in Paramount+ was adding value for subscribers, and the rises
+      would support more of it.
+    severity: 2
+    status: in-force
+    regions: [US]
+    prices:
+      - { plan: essential-us, from: 7.99, to: 8.99 }
+      - { plan: premium-us, from: 12.99, to: 13.99 }
+    sources:
+      - url: https://variety.com/2025/tv/news/paramount-to-hike-prices-in-early-2026-1236574467/
+        publisher: Variety
+        kind: press
+        published: 2025-11-10
+        archive: https://web.archive.org/web/20251111030251/https://variety.com/2025/tv/news/paramount-to-hike-prices-in-early-2026-1236574467/
+        quote: >-
+          Paramount+ will raise pricing in the U.S. starting Jan. 15, 2026. The Paramount+ Essential
+          (ad-supported) plan will increase by $1 to $8.99 per month, and the Paramount+ Premium
+          (ad-free) plan will rise by $1 to $13.99 per month. Annual plans will also increase, with
+          the Essential plan moving to $89.99 per year and the Premium plan to $139.99 per year.
+      - url: https://variety.com/2025/tv/news/paramount-to-hike-prices-in-early-2026-1236574467/
+        publisher: Variety
+        kind: press
+        published: 2025-11-10
+        archive: https://web.archive.org/web/20251111030251/https://variety.com/2025/tv/news/paramount-to-hike-prices-in-early-2026-1236574467/
+        quote: >-
+          ongoing investments in Paramount+ are enhancing the value we deliver to consumers. To
+          support this continued investment, we plan to implement price increases in the U.S. early
+          in the first quarter of 2026.
+      - url: https://www.paramountplus.com/
+        publisher: Paramount+
+        kind: pricing-page
+        published: 2026-02-01
+        archive: https://web.archive.org/web/20260201003401/https://www.paramountplus.com/
+        quote: Plans start at $8.99/month
+      - url: https://www.paramountplus.com/
+        publisher: Paramount+
+        kind: pricing-page
+        published: 2026-02-01
+        archive: https://web.archive.org/web/20260201003401/https://www.paramountplus.com/
+        quote: Watch hit originals, movies and all of SHOWTIME® ad free* for $13.99/month.
+      - url: https://variety.com/2025/tv/news/paramount-to-hike-prices-in-early-2026-1236574467/
+        publisher: Variety
+        kind: press
+        published: 2025-11-10
+        archive: https://web.archive.org/web/20260910153914/https://variety.com/2025/tv/news/paramount-to-hike-prices-in-early-2026-1236574467/
+        quote: >-
+          Those are up from $59.99 annually for Essential and $119.99 annually for Premium.
+    added: 2026-11-25
+    updated: 2026-12-01
+    sources_checked: 2026-11-25
+    status_checked: 2026-11-25
