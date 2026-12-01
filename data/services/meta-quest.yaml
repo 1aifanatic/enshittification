@@ -1,0 +1,139 @@
+service: meta-quest
+name: Meta Quest
+company: meta
+url: https://www.meta.com/quest/
+wikipedia: https://en.wikipedia.org/wiki/Meta_Quest
+
+changes:
+  - id: facebook-login-required
+    date: 2020-10
+    date_kind: effective
+    category: lock-out
+    title: Oculus requires a Facebook account for new users and future headsets
+    question: When did Oculus start requiring a Facebook account?
+    what_changed: >-
+      From October 2020, anyone using an Oculus headset for the first time had to log in with a
+      Facebook account, as Oculus said on 18 August 2020. Existing users could keep their Oculus
+      account until 1 January 2023, when Oculus said full functionality would need Facebook and
+      some games and apps might stop working. All then-unreleased Oculus devices would need a
+      Facebook account.
+    before: An Oculus account, with Facebook optional
+    after: A Facebook account for new users and then-unreleased headsets
+    user_impact: >-
+      People using an Oculus headset for the first time had to have a Facebook account, with Facebook
+      using which VR apps they used to show them ads, and existing Oculus account users were told
+      they'd lose full functionality without one from 2023.
+    company_said: >-
+      Oculus said a Facebook account gave a single way to log into its headsets and made it easier
+      to find, connect and play with friends in VR.
+    severity: 2
+    status: reversed
+    reversed:
+      date: 2022-08
+      what: >-
+        Meta began rolling out Meta accounts in August 2022, a way to log into its VR headsets
+        without a Facebook account, having announced them on 7 July 2022. People who'd merged their
+        Oculus account with Facebook had to create a Meta account, and Meta said Oculus account
+        users could keep logging in until 1 January 2023, then would need a Meta account to keep
+        using their headset.
+      sources:
+        - url: https://about.fb.com/news/2022/07/meta-accounts-and-horizon-profiles-for-vr/
+          publisher: Meta Newsroom
+          kind: primary
+          published: 2022-07-07
+          archive: https://web.archive.org/web/20220707175316/https://about.fb.com/news/2022/07/meta-accounts-and-horizon-profiles-for-vr/
+          quote: >-
+            In August 2022, we’ll begin rolling out Meta accounts: a new way for people to log into
+            their VR headsets that doesn’t require a Facebook account.
+        - url: https://about.fb.com/news/2022/07/meta-accounts-and-horizon-profiles-for-vr/
+          publisher: Meta Newsroom
+          kind: primary
+          published: 2022-07-07
+          archive: https://web.archive.org/web/20220707175316/https://about.fb.com/news/2022/07/meta-accounts-and-horizon-profiles-for-vr/
+          quote: >-
+            Starting in August 2022, if you’re new to Meta VR devices or have previously merged your
+            Oculus account with your Facebook account, you’ll need to create a Meta account and Meta
+            Horizon profile. If you’ve been logging into your VR device with your Oculus account, you
+            can continue to do so until January 1, 2023, at which point you’ll need to create a Meta
+            account and Meta Horizon profile to continue using your Meta VR device.
+        - url: https://techcrunch.com/2022/08/23/meta-officially-rolls-out-its-new-metaverse-id-system/
+          publisher: TechCrunch
+          kind: press
+          published: 2022-08-23
+          archive: https://web.archive.org/web/20220823182439/https://techcrunch.com/2022/08/23/meta-officially-rolls-out-its-new-metaverse-id-system/
+          quote: >-
+            has officially rolled out what it’s calling Meta accounts and Meta Horizon Profiles. The
+            global launch will be gradual
+        - url: https://www.theverge.com/2022/7/7/23198208/meta-quest-vr-headset-facebook-login-requirement
+          publisher: The Verge
+          kind: press
+          published: 2022-07-07
+          archive: https://web.archive.org/web/20220707200946/https://www.theverge.com/2022/7/7/23198208/meta-quest-vr-headset-facebook-login-requirement
+          quote: >-
+            The new “Meta accounts” don’t require users to sign up for Facebook, and they come with a
+            slew of other updates to Meta’s VR social interface.
+    sources:
+      - url: https://www.oculus.com/blog/a-single-way-to-log-into-oculus-and-unlock-social-features/
+        publisher: Oculus Blog
+        kind: primary
+        published: 2020-08-18
+        archive: https://web.archive.org/web/20200818184006/https://www.oculus.com/blog/a-single-way-to-log-into-oculus-and-unlock-social-features/
+        quote: >-
+          Today, we’re announcing some important updates to how people log into Oculus devices,
+          while still keeping their VR profile. Starting in October 2020: Everyone using an Oculus
+          device for the first time will need to log in with a Facebook account.
+      - url: https://www.oculus.com/blog/a-single-way-to-log-into-oculus-and-unlock-social-features/
+        publisher: Oculus Blog
+        kind: primary
+        published: 2020-08-18
+        archive: https://web.archive.org/web/20200818184006/https://www.oculus.com/blog/a-single-way-to-log-into-oculus-and-unlock-social-features/
+        quote: >-
+          After January 1, 2023, we will end support for Oculus accounts. If you choose not to merge
+          your accounts at that time, you can continue using your device, but full functionality
+          will require a Facebook account. We will take steps to allow you to keep using content
+          you have purchased, though we expect some games and apps may no longer work.
+      - url: https://www.oculus.com/blog/a-single-way-to-log-into-oculus-and-unlock-social-features/
+        publisher: Oculus Blog
+        kind: primary
+        published: 2020-08-18
+        archive: https://web.archive.org/web/20200818184006/https://www.oculus.com/blog/a-single-way-to-log-into-oculus-and-unlock-social-features/
+        quote: >-
+          All future unreleased Oculus devices will require a Facebook account, even if you already
+          have an Oculus account.
+      - url: https://www.oculus.com/blog/a-single-way-to-log-into-oculus-and-unlock-social-features/
+        publisher: Oculus Blog
+        kind: primary
+        published: 2020-08-18
+        archive: https://web.archive.org/web/20200818184006/https://www.oculus.com/blog/a-single-way-to-log-into-oculus-and-unlock-social-features/
+        quote: >-
+          The majority of our users are already logging into Oculus with a Facebook account to use
+          features like chats, parties, and events
+      - url: https://www.oculus.com/blog/a-single-way-to-log-into-oculus-and-unlock-social-features/
+        publisher: Oculus Blog
+        kind: primary
+        published: 2020-08-18
+        archive: https://web.archive.org/web/20200818184006/https://www.oculus.com/blog/a-single-way-to-log-into-oculus-and-unlock-social-features/
+        quote: >-
+          Information about your VR activity, like which apps you use, to show you ads for other VR
+          apps you may like
+      - url: https://www.oculus.com/blog/a-single-way-to-log-into-oculus-and-unlock-social-features/
+        publisher: Oculus Blog
+        kind: primary
+        published: 2020-08-18
+        archive: https://web.archive.org/web/20200818184006/https://www.oculus.com/blog/a-single-way-to-log-into-oculus-and-unlock-social-features/
+        quote: >-
+          Using a Facebook account provides a single way to log into Oculus devices and makes it
+          easier to find, connect and play with friends in VR.
+      - url: https://techcrunch.com/2020/12/10/facebook-hit-with-antitrust-probe-for-tying-oculus-use-to-facebook-accounts/
+        publisher: TechCrunch
+        kind: press
+        published: 2020-12-10
+        archive: https://web.archive.org/web/20201210131332/https://techcrunch.com/2020/12/10/facebook-hit-with-antitrust-probe-for-tying-oculus-use-to-facebook-accounts/
+        quote: >-
+          New users were immediately required to have a Facebook account in order to log in and
+          access content for the virtual reality kit.
+    added: 2026-11-26
+    updated: 2026-12-01
+    sources_checked: 2026-11-26
+    status_checked: 2026-11-26
+
