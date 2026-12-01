@@ -1,0 +1,155 @@
+service: discord
+name: Discord
+company: discord
+url: https://discord.com
+crw: https://consumerrights.wiki/w/Discord
+wikipedia: https://en.wikipedia.org/wiki/Discord
+
+changes:
+  - id: sponsored-quests
+    date: 2024-04-01
+    date_kind: reported
+    category: ads
+    title: Discord opens its app to ads from game makers with Sponsored Quests
+    what_changed: >-
+      Discord started showing Sponsored Quests in April 2024, ads from game makers that reward
+      players for streaming their game to friends. It had tested Quests over the year before,
+      announced the sponsored ones on 7 March, targets them by age, location and gameplay, and lets
+      you turn them off in settings.
+    before: No ads, with Quests still in testing
+    after: Sponsored Quests, which you can turn off
+    user_impact: >-
+      Discord users started seeing ads in a corner of the app, targeted by their age, location and
+      the games they play, unless they switched Sponsored Quests off.
+    company_said: >-
+      Discord said it was getting really difficult for game developers to break through, and that
+      Quests would show up tastefully where players can opt in to stream a game and win rewards.
+    severity: 1
+    status: in-force
+    sources:
+      - url: https://discord.com/blog/our-quest-to-support-game-developers
+        publisher: Discord Blog
+        kind: primary
+        published: 2024-03-07
+        archive: https://web.archive.org/web/20240308132531/https://discord.com/blog/our-quest-to-support-game-developers
+        quote: >-
+          Now, we’re opening up sponsored Quests to more game developers. Quests will show up
+          tastefully in Discord where you can opt-in to stream your game to friends and win rewards
+          for playing.
+      - url: https://discord.com/blog/our-quest-to-support-game-developers
+        publisher: Discord Blog
+        kind: primary
+        published: 2024-03-07
+        archive: https://web.archive.org/web/20240308132531/https://discord.com/blog/our-quest-to-support-game-developers
+        quote: >-
+          This is all awesome, except it’s becoming really difficult for game developers to break
+          through and bring their ideas to life as a successful business.
+      - url: https://arstechnica.com/gadgets/2024/04/discord-starts-down-the-dangerous-road-of-ads-this-week/
+        publisher: Ars Technica
+        kind: press
+        published: 2024-04-01
+        archive: https://web.archive.org/web/20240401192508/https://arstechnica.com/gadgets/2024/04/discord-starts-down-the-dangerous-road-of-ads-this-week/
+        quote: >-
+          Discord had long been strongly opposed to ads, but starting this week, it's giving video
+          game makers the ability to advertise to its users.
+      - url: https://arstechnica.com/gadgets/2024/04/discord-starts-down-the-dangerous-road-of-ads-this-week/
+        publisher: Ars Technica
+        kind: press
+        published: 2024-04-01
+        archive: https://web.archive.org/web/20240401192508/https://arstechnica.com/gadgets/2024/04/discord-starts-down-the-dangerous-road-of-ads-this-week/
+        quote: >-
+          Sellis told the publication that Discord will target ads depending on users' age,
+          geographic location data, and gameplay. The ads will live on the bottom-left of the
+          screen, but users can disable Sponsored Quests in settings.
+      - url: https://www.theverge.com/news/633166/discord-mobile-video-ads-quests-ipo
+        publisher: The Verge
+        kind: press
+        published: 2025-03-20
+        archive: https://web.archive.org/web/20250320130432/https://www.theverge.com/news/633166/discord-mobile-video-ads-quests-ipo
+        quote: >-
+          Discord had gained a reputation for being an ad-free platform prior to introducing Quests
+      - url: https://discord.com/blog/our-quest-to-support-game-developers
+        publisher: Discord Blog
+        kind: primary
+        published: 2024-03-07
+        archive: https://web.archive.org/web/20240308132531/https://discord.com/blog/our-quest-to-support-game-developers
+        quote: >-
+          We started experimenting with them over the last year, and millions of you opted in and
+          completed them.
+    added: 2026-12-01
+    updated: 2026-12-01
+    sources_checked: 2026-12-01
+    status_checked: 2026-12-01
+
+  - id: free-upload-limit-cut
+    date: 2024-09-04
+    date_kind: reported
+    category: paywall
+    title: Discord cuts free users' file uploads from 25MB to 10MB
+    what_changed: >-
+      Dexerto reported on 4 September 2024 that Discord had cut free users' uploads from 25MB to
+      10MB a file, quoting Discord's support page. Captures of that page kept saying 25MB until
+      February 2025 and said 10MB by June, and by August 2026 it said 20MB while Discord
+      experimented with upload limits.
+    before: 25MB per file
+    after: 10MB per file, then 20MB by August 2026
+    user_impact: >-
+      People on free accounts couldn't send files over 10MB through Discord without paying for
+      Nitro, until the limit went up to 20MB in 2026.
+    company_said: >-
+      Discord said storage is expensive and that 99% of users stick to files smaller than 10MB.
+    severity: 1
+    status: in-force
+    sources:
+      - url: https://www.dexerto.com/tech/discord-lowers-free-upload-limit-to-10mb-storage-management-is-expensive-2887809/
+        publisher: Dexerto
+        kind: press
+        published: 2024-09-04
+        archive: https://web.archive.org/web/20240905123949/https://www.dexerto.com/tech/discord-lowers-free-upload-limit-to-10mb-storage-management-is-expensive-2887809/
+        quote: >-
+          Discord has lowered the upload limit for free users to 10MB per file, citing financial and
+          operational reasons.
+      - url: https://www.dexerto.com/tech/discord-lowers-free-upload-limit-to-10mb-storage-management-is-expensive-2887809/
+        publisher: Dexerto
+        kind: press
+        published: 2024-09-04
+        archive: https://web.archive.org/web/20240905123949/https://www.dexerto.com/tech/discord-lowers-free-upload-limit-to-10mb-storage-management-is-expensive-2887809/
+        quote: >-
+          Storage management is expensive, so we regularly review how people use Discord and their
+          storage needs. In fact, our data shows that 99% of users stick to files smaller than 10MB
+      - url: https://support.discord.com/hc/en-us/articles/25444343291031-File-Attachments-FAQ
+        publisher: Discord Support
+        kind: primary
+        published: 2024-08-06
+        archive: https://web.archive.org/web/20240824070501/https://support.discord.com/hc/en-us/articles/25444343291031-File-Attachments-FAQ
+        quote: For non-Nitro subscribers, the maximum file upload is 25MB.
+      - url: https://support.discord.com/hc/en-us/articles/25444343291031-File-Attachments-FAQ
+        publisher: Discord Support
+        kind: primary
+        published: 2024-08-06
+        archive: https://web.archive.org/web/20250215182359/https://support.discord.com/hc/en-us/articles/25444343291031-File-Attachments-FAQ
+        quote: For non-Nitro subscribers, the maximum file upload is 25MB.
+      - url: https://support.discord.com/hc/en-us/articles/25444343291031-File-Attachments-FAQ
+        publisher: Discord Support
+        kind: primary
+        published: 2025-03-26
+        archive: https://web.archive.org/web/20250602000126/https://support.discord.com/hc/en-us/articles/25444343291031-File-Attachments-FAQ
+        quote: For non-Nitro subscribers, the maximum file upload is 10MB.
+      - url: https://support.discord.com/hc/en-us/articles/25444343291031-File-Attachments-FAQ
+        publisher: Discord Support
+        kind: primary
+        published: 2026-08-13
+        archive: https://web.archive.org/web/20260816150223/https://support.discord.com/hc/en-us/articles/25444343291031-File-Attachments-FAQ
+        quote: >-
+          We’re currently experimenting with various file upload size limits. Select users may have
+          the ability to upload larger file sizes.
+      - url: https://support.discord.com/hc/en-us/articles/25444343291031-File-Attachments-FAQ
+        publisher: Discord Support
+        kind: primary
+        published: 2026-08-13
+        archive: https://web.archive.org/web/20260816150223/https://support.discord.com/hc/en-us/articles/25444343291031-File-Attachments-FAQ
+        quote: For non-Nitro subscribers, the maximum file upload is 20MB.
+    added: 2026-12-01
+    updated: 2026-12-01
+    sources_checked: 2026-12-01
+    status_checked: 2026-12-01

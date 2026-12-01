@@ -255,3 +255,8 @@
   name: Docker
   url: https://www.docker.com
   wikipedia: https://en.wikipedia.org/wiki/Docker,_Inc.
+
+- id: discord
+  name: Discord
+  url: https://discord.com/company
+  wikipedia: https://en.wikipedia.org/wiki/Discord
