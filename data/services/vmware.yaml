@@ -1,0 +1,78 @@
+service: vmware
+name: VMware
+company: broadcom
+url: https://www.vmware.com
+crw: https://consumerrights.wiki/w/VMware
+wikipedia: https://en.wikipedia.org/wiki/VMware
+
+changes:
+  - id: free-esxi-end
+    date: 2024-02-13
+    date_kind: reported
+    category: removed-feature
+    title: Broadcom discontinues the free version of VMware's ESXi hypervisor
+    what_changed: >-
+      Broadcom discontinued the free version of VMware's ESXi hypervisor, The Register reported on
+      13 February 2024, and removed it from VMware.com. Trial versions and VMware User Group
+      licences stayed available.
+    before: Free ESXi hypervisor to download
+    after: Paid subscriptions, trials or VMware User Group licences
+    user_impact: >-
+      Hobbyists and testers who ran the free ESXi hypervisor could no longer download it from
+      VMware.
+    company_said: >-
+      Broadcom's knowledge base article said it was discontinuing the free hypervisor along with the
+      termination of perpetual licensing.
+    severity: 1
+    status: reversed
+    reversed:
+      date: 2025-04-10
+      what: >-
+        Broadcom brought back a free vSphere Hypervisor 8 with ESXi 8.0 Update 3e, downloadable
+        free of charge from the Broadcom Support portal.
+      sources:
+        - url: https://techdocs.broadcom.com/us/en/vmware-cis/vsphere/vsphere/8-0/release-notes/esxi-update-and-patch-release-notes/vsphere-esxi-80u3e-release-notes.html
+          publisher: Broadcom TechDocs
+          kind: primary
+          published: 2025-04-10
+          archive: https://web.archive.org/web/20250411090901/https://techdocs.broadcom.com/us/en/vmware-cis/vsphere/vsphere/8-0/release-notes/esxi-update-and-patch-release-notes/vsphere-esxi-80u3e-release-notes.html
+          quote: >-
+            Broadcom makes available the VMware vSphere Hypervisor version 8, an entry-level
+            hypervisor. You can download it free of charge from the Broadcom Support portal
+        - url: https://www.theregister.com/2025/04/14/vmware_free_esxi_returns/
+          publisher: The Register
+          kind: press
+          published: 2025-04-14
+          archive: https://web.archive.org/web/20250414092441/https://www.theregister.com/2025/04/14/vmware_free_esxi_returns/
+          quote: >-
+            Broadcom makes available the VMware vSphere Hypervisor version 8, an entry-level
+            hypervisor. You can download it free of charge from the Broadcom Support portal.
+    sources:
+      - url: https://www.theregister.com/2024/02/13/broadcom_ends_free_esxi_vsphere/
+        publisher: The Register
+        kind: press
+        published: 2024-02-13
+        archive: https://web.archive.org/web/20240213051826/https://www.theregister.com/2024/02/13/broadcom_ends_free_esxi_vsphere/
+        quote: >-
+          Along with the termination of perpetual licensing, Broadcom has also decided to
+          discontinue the Free ESXi Hypervisor, marking it as EOGA (End of General Availability).
+      - url: https://www.theregister.com/2024/02/13/broadcom_ends_free_esxi_vsphere/
+        publisher: The Register
+        kind: press
+        published: 2024-02-13
+        archive: https://web.archive.org/web/20240213051826/https://www.theregister.com/2024/02/13/broadcom_ends_free_esxi_vsphere/
+        quote: >-
+          News of the change came in a Monday knowledge base article that revealed the tool was
+          removed from VMware.com
+      - url: https://www.theregister.com/2024/02/13/broadcom_ends_free_esxi_vsphere/
+        publisher: The Register
+        kind: press
+        published: 2024-02-13
+        archive: https://web.archive.org/web/20240213051826/https://www.theregister.com/2024/02/13/broadcom_ends_free_esxi_vsphere/
+        quote: >-
+          the VMWare User Group "advantage" licensing persists, as do trialware versions of the
+          product
+    added: 2026-11-22
+    updated: 2026-11-22
+    sources_checked: 2026-11-22
+    status_checked: 2026-11-22

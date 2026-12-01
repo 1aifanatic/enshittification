@@ -225,3 +225,8 @@
   name: Intuit
   url: https://www.intuit.com
   wikipedia: https://en.wikipedia.org/wiki/Intuit
+
+- id: broadcom
+  name: Broadcom
+  url: https://www.broadcom.com
+  wikipedia: https://en.wikipedia.org/wiki/Broadcom
