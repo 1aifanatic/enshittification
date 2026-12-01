@@ -1,0 +1,111 @@
+service: hulu
+name: Hulu
+company: disney
+url: https://www.hulu.com
+wikipedia: https://en.wikipedia.org/wiki/Hulu
+
+changes:
+  - id: no-ads-price-2023
+    date: 2023-08-09
+    date_kind: announced
+    effective: 2023-10-12
+    category: price-rise
+    title: Hulu without ads goes from $14.99 to $17.99 a month in the US
+    what_changed: >-
+      Disney said on 9 August 2023 that US Hulu without ads would go from $14.99 to $17.99 a month on
+      12 October 2023. Hulu with ads stayed at $7.99.
+    before: $14.99 a month
+    after: $17.99 a month
+    user_impact: >-
+      US Hulu without ads went to $17.99 a month for its subscribers, while the plan with ads kept
+      its price.
+    severity: 1
+    status: in-force
+    regions: [US]
+    related: [disney-plus/premium-price-2023]
+    sources:
+      - url: https://press.disneyplus.com/disney-plus-to-launch-ad-supported-supscription-offering-in-europe-and-canada-this-fall
+        publisher: Disney+ Press
+        kind: primary
+        published: 2023-08-09
+        archive: https://web.archive.org/web/20230811051645/https://press.disneyplus.com/disney-plus-to-launch-ad-supported-supscription-offering-in-europe-and-canada-this-fall
+        quote: >-
+          Beginning October 12, the new pricing for Disney+, Hulu and ESPN+ ad-supported and ad-free
+          plans in the U.S. include:
+      - url: https://press.disneyplus.com/disney-plus-to-launch-ad-supported-supscription-offering-in-europe-and-canada-this-fall
+        publisher: Disney+ Press
+        kind: primary
+        published: 2023-08-09
+        archive: https://web.archive.org/web/20230811051645/https://press.disneyplus.com/disney-plus-to-launch-ad-supported-supscription-offering-in-europe-and-canada-this-fall
+        quote: Hulu With Ads (No Change) $7.99 $79.99 No Ads* $17.99
+      - url: https://www.theverge.com/2023/8/9/23826500/disney-plus-hulu-no-ads-plan-price-increases
+        publisher: The Verge
+        kind: press
+        published: 2023-08-09
+        archive: https://web.archive.org/web/20230809213853/https://www.theverge.com/2023/8/9/23826500/disney-plus-hulu-no-ads-plan-price-increases
+        quote: >-
+          Beginning on October 12th, Disney Plus will cost $13.99 per month, while Hulu’s no-ads tier
+          will run $17.99.
+      - url: https://www.theverge.com/2023/8/9/23826500/disney-plus-hulu-no-ads-plan-price-increases
+        publisher: The Verge
+        kind: press
+        published: 2023-08-09
+        archive: https://web.archive.org/web/20230809213853/https://www.theverge.com/2023/8/9/23826500/disney-plus-hulu-no-ads-plan-price-increases
+        quote: At that time, ad-free Hulu jumped up to $14.99.
+    added: 2026-11-22
+    updated: 2026-12-01
+    sources_checked: 2026-11-22
+    status_checked: 2026-11-22
+
+  - id: price-2024
+    date: 2024-08-06
+    date_kind: announced
+    effective: 2024-10-17
+    category: price-rise
+    title: Hulu with ads goes from $7.99 to $9.99 and without ads to $18.99 in the US
+    what_changed: >-
+      Disney said on 6 August 2024 that US Hulu with ads would go from $7.99 to $9.99 a month, and
+      Hulu without ads from $17.99 to $18.99, on 17 October 2024.
+    before: $7.99 a month with ads, $17.99 without
+    after: $9.99 a month with ads, $18.99 without
+    user_impact: >-
+      US Hulu with ads went from $7.99 to $9.99 a month, with its yearly plan going up too, and Hulu
+      without ads from $17.99 to $18.99.
+    severity: 2
+    status: in-force
+    regions: [US]
+    related: [disney-plus/price-2024]
+    sources:
+      - url: https://thewaltdisneycompany.com/disney-streaming-playlists/
+        publisher: The Walt Disney Company
+        kind: primary
+        published: 2024-08-06
+        archive: https://web.archive.org/web/20240806172440/https://thewaltdisneycompany.com/disney-streaming-playlists/
+        quote: >-
+          Beginning October 17, 2024, the new pricing for Disney+, Hulu and ESPN+ ad-supported and
+          ad-free plans in the U.S. will be:
+      - url: https://www.cnbc.com/2024/08/06/disney-raises-streaming-prices.html
+        publisher: CNBC
+        kind: press
+        published: 2024-08-06
+        archive: https://web.archive.org/web/20240806171558/https://www.cnbc.com/2024/08/06/disney-raises-streaming-prices.html
+        quote: >-
+          Hulu with ads will cost $9.99 monthly, while Hulu without adds will cost $18.99 per month.
+      - url: https://www.theverge.com/2024/8/6/24214550/disney-plus-espn-and-hulu-october-price-hike
+        publisher: The Verge
+        kind: press
+        published: 2024-08-06
+        archive: https://web.archive.org/web/20240806170320/https://www.theverge.com/2024/8/6/24214550/disney-plus-espn-and-hulu-october-price-hike
+        quote: >-
+          Hulu’s ad-supported tier will rise from $8/month and $80/year to $10/month and $100/year,
+          and monthly ad-free plans will jump from $18 to $19.
+      - url: https://press.disneyplus.com/disney-plus-to-launch-ad-supported-supscription-offering-in-europe-and-canada-this-fall
+        publisher: Disney+ Press
+        kind: primary
+        published: 2023-08-09
+        archive: https://web.archive.org/web/20230811051645/https://press.disneyplus.com/disney-plus-to-launch-ad-supported-supscription-offering-in-europe-and-canada-this-fall
+        quote: Hulu With Ads (No Change) $7.99 $79.99 No Ads* $17.99
+    added: 2026-11-22
+    updated: 2026-12-01
+    sources_checked: 2026-11-22
+    status_checked: 2026-11-22
