@@ -1,0 +1,250 @@
+service: etsy
+name: Etsy
+company: etsy
+url: https://www.etsy.com
+crw: https://consumerrights.wiki/w/Etsy
+wikipedia: https://en.wikipedia.org/wiki/Etsy
+
+changes:
+  - id: transaction-fee-2018
+    date: 2018-06-14
+    date_kind: announced
+    effective: 2018-07-16
+    category: price-rise
+    title: Etsy raises its transaction fee from 3.5% to 5% and charges it on shipping too
+    what_changed: >-
+      Etsy said on 14 June 2018 that its transaction fee would go from 3.5% to 5% of each sale from
+      16 July 2018, and would also apply to the cost of shipping. Etsy called it its first-ever fee
+      change.
+    before: 3.5% of the item price
+    after: 5% of the item price and shipping
+    user_impact: >-
+      Sellers paid more on each sale, and sellers who charged for shipping paid the fee on that as
+      well.
+    company_said: >-
+      Etsy said the new fee structure would pay for more marketing to bring in buyers, better
+      customer support and product innovation.
+    severity: 2
+    status: in-force
+    related: [etsy/transaction-fee-2022]
+    sources:
+      - url: https://investors.etsy.com/news-events/press-releases/detail/137/etsy-introduces-new-tools-and-packages-for-sellers-revises-transaction-fee-structure
+        publisher: Etsy Investor Relations
+        kind: primary
+        published: 2018-06-14
+        archive: https://web.archive.org/web/20260720194225/https://investors.etsy.com/news-events/press-releases/detail/137/etsy-introduces-new-tools-and-packages-for-sellers-revises-transaction-fee-structure
+        quote: >-
+          Starting July 16, 2018, the transaction fee charged when a seller makes a sale will change
+          from 3.5% to 5%, and it will also apply to the cost of shipping.
+      - url: https://investors.etsy.com/news-events/press-releases/detail/137/etsy-introduces-new-tools-and-packages-for-sellers-revises-transaction-fee-structure
+        publisher: Etsy Investor Relations
+        kind: primary
+        published: 2018-06-14
+        archive: https://web.archive.org/web/20260720194225/https://investors.etsy.com/news-events/press-releases/detail/137/etsy-introduces-new-tools-and-packages-for-sellers-revises-transaction-fee-structure
+        quote: >-
+          This revised fee structure will enable Etsy to make further investments in marketing to
+          attract buyers, enhance customer support, and drive product innovation.
+      - url: https://blog.etsy.com/news/2018/growing-alongside-our-sellers/
+        publisher: Etsy News Blog
+        kind: primary
+        published: 2018-06-14
+        archive: https://web.archive.org/web/20200918170912/https://blog.etsy.com/news/2018/growing-alongside-our-sellers/
+        quote: >-
+          We also announced today that we will be increasing our transaction fee to 5%, our
+          first-ever fee change. This new fee structure, which will now also apply to the cost of
+          shipping, will allow us to further invest in key areas
+    added: 2026-12-01
+    updated: 2026-12-01
+    sources_checked: 2026-12-01
+    status_checked: 2026-12-01
+
+  - id: offsite-ads
+    date: 2020-02-26
+    date_kind: announced
+    effective: 2020-04
+    category: price-rise
+    title: Etsy makes shops with $10,000 in yearly sales pay a 12% Offsite Ads fee, no opt-out
+    what_changed: >-
+      Etsy said on 26 February 2020 that sellers would pay 12% to 15% of an order when an ad it ran
+      off Etsy led to the sale. Etsy places the ads on sites like Google and Facebook, and the fee
+      is capped at $100 per order. Shops with $10,000 or more in sales in any 365-day period pay 12%
+      and can't opt out for the lifetime of the shop, while smaller shops pay 15% but can opt out.
+    user_impact: >-
+      Sellers with $10,000 or more in sales in any 365-day period have to pay the advertising fee on
+      every order Etsy attributes to one of its ads, whether they wanted the ads or not.
+    company_said: >-
+      Etsy said sellers wouldn't pay for advertising unless they made a sale, so there were no
+      upfront costs.
+    severity: 2
+    status: in-force
+    sources:
+      - url: https://blog.etsy.com/news/2020/introducing-offsite-ads-a-new-risk-free-way-to-advertise/
+        publisher: Etsy News Blog
+        kind: primary
+        published: 2020-02-26
+        archive: https://web.archive.org/web/20210724145736/https://blog.etsy.com/news/2020/introducing-offsite-ads-a-new-risk-free-way-to-advertise/
+        quote: >-
+          When an Etsy-funded ad leads to a sale, the featured seller will pay an advertising fee
+          ranging from 12%-15% of the order value — capped at $100 per order — depending on the
+          volume of sales they’ve made on Etsy.
+      - url: https://help.etsy.com/hc/en-us/articles/360000338367-How-Etsy-s-Offsite-Ads-Work
+        publisher: Etsy Help
+        kind: primary
+        published: 2026-11-02
+        archive: https://web.archive.org/web/20261102033626/https://help.etsy.com/hc/en-us/articles/360000338367-How-Etsy-s-Offsite-Ads-Work
+        quote: >-
+          If your shop has made $10,000 USD or more in any consecutive 365-day period,
+          participation in Offsite Ads is required.
+      - url: https://help.etsy.com/hc/en-us/articles/360000338367-How-Etsy-s-Offsite-Ads-Work
+        publisher: Etsy Help
+        kind: primary
+        published: 2026-11-02
+        archive: https://web.archive.org/web/20261102033626/https://help.etsy.com/hc/en-us/articles/360000338367-How-Etsy-s-Offsite-Ads-Work
+        quote: >-
+          Automatically enrolled in Offsite Ads and required to participate for the lifetime of
+          your shop
+      - url: https://www.engadget.com/2020/02/28/etsy-new-offsite-ad-policy/
+        publisher: Engadget
+        kind: press
+        published: 2020-02-28
+        archive: https://web.archive.org/web/20200315145449/https://www.engadget.com/2020/02/28/etsy-new-offsite-ad-policy/
+        quote: >-
+          When the company puts the new policy in place in April, it will automatically enroll
+          merchants who make more than $10,000 in sales annually, charging them a 12 percent
+          advertising fee. Critically, these sellers won't have the option to opt-out of the
+          service.
+      - url: https://blog.etsy.com/news/2020/introducing-offsite-ads-a-new-risk-free-way-to-advertise/
+        publisher: Etsy News Blog
+        kind: primary
+        published: 2020-02-26
+        archive: https://web.archive.org/web/20210724145736/https://blog.etsy.com/news/2020/introducing-offsite-ads-a-new-risk-free-way-to-advertise/
+        quote: >-
+          Sellers won’t pay for advertising unless they make a sale
+    added: 2026-12-01
+    updated: 2026-12-01
+    sources_checked: 2026-12-01
+    status_checked: 2026-12-01
+
+  - id: transaction-fee-2022
+    date: 2022-02-24
+    date_kind: announced
+    effective: 2022-04-11
+    category: price-rise
+    title: Etsy raises its transaction fee from 5% to 6.5%
+    question: When did Etsy raise its transaction fee to 6.5%?
+    what_changed: >-
+      Etsy said on 24 February 2022 that its seller transaction fee would go from 5% to 6.5% on 11
+      April 2022. TechCrunch reported more than 14,000 sellers going on strike the day it took
+      effect.
+    before: 5% of each sale
+    after: 6.5% of each sale
+    user_impact: Sellers paid more on each sale, including on what they charged for shipping.
+    company_said: >-
+      Etsy said it expected to invest most of the extra revenue in marketing, seller tools and
+      customer experiences.
+    severity: 2
+    status: in-force
+    related: [etsy/transaction-fee-2018]
+    sources:
+      - url: https://investors.etsy.com/news-events/press-releases/detail/64/etsy-inc-reports-fourth-quarter-and-full-year-2021-results
+        publisher: Etsy Investor Relations
+        kind: primary
+        published: 2022-02-24
+        archive: https://web.archive.org/web/20260410225715/https://investors.etsy.com/news-events/press-releases/detail/64/etsy-inc-reports-fourth-quarter-and-full-year-2021-results
+        quote: >-
+          Etsy also announced today that its seller transaction fee is increasing from 5% to 6.5%.
+          This fee change will go into effect on April 11, 2022.
+      - url: https://investors.etsy.com/news-events/press-releases/detail/64/etsy-inc-reports-fourth-quarter-and-full-year-2021-results
+        publisher: Etsy Investor Relations
+        kind: primary
+        published: 2022-02-24
+        archive: https://web.archive.org/web/20260410225715/https://investors.etsy.com/news-events/press-releases/detail/64/etsy-inc-reports-fourth-quarter-and-full-year-2021-results
+        quote: >-
+          we expect to invest most of the incremental revenue from this fee increase in marketing,
+          seller tools, and creating world-class customer experiences
+      - url: https://techcrunch.com/2022/04/11/etsy-strike-sellers-transaction-fees/
+        publisher: TechCrunch
+        kind: press
+        published: 2022-04-11
+        archive: https://web.archive.org/web/20241226161928/https://techcrunch.com/2022/04/11/etsy-strike-sellers-transaction-fees/
+        quote: >-
+          Starting today, more than 14,000 Etsy sellers are going on strike as the platform
+          increases its transaction fees from 5% to 6.5%
+      - url: https://www.etsy.com/legal/fees
+        publisher: Etsy Fees & Payments Policy
+        kind: primary
+        published: 2026-11-17
+        archive: https://web.archive.org/web/20261117135042/https://www.etsy.com/legal/fees
+        quote: >-
+          When you make a sale through Etsy.com, you will be charged a transaction fee of 6.5% of
+          the price you display for each listing plus the amount you charge for shipping and gift
+          wrapping.
+    added: 2026-12-01
+    updated: 2026-12-01
+    sources_checked: 2026-12-01
+    status_checked: 2026-12-01
+
+  - id: regulatory-operating-fee-2026
+    date: 2026-04-22
+    date_kind: announced
+    effective: 2026-06-22
+    category: price-rise
+    title: Etsy raises its Regulatory Operating fee in France, Italy, Spain and the UK
+    what_changed: >-
+      Etsy said on 22 April 2026 that it would raise the Regulatory Operating fee it charges sellers
+      in some countries from 22 June. France went from 0.47% to 1.14% of each sale, Italy from 0.32%
+      to 0.80%, Spain from 0.72% to 0.88% and the UK from 0.32% to 0.48%, and Hungary got a new
+      1.97% fee, while India's and Türkiye's went down. Etsy first charged the fee from 1 July 2021.
+    user_impact: >-
+      Sellers in France, Hungary, Italy, Spain and the UK pay more on every sale, including shipping,
+      on top of Etsy's other fees.
+    company_said: >-
+      Etsy said the fees are set by country and reviewed each year to reflect the cost of doing
+      business there, including local laws, taxes and compliance.
+    severity: 2
+    status: in-force
+    regions: [FR, HU, IT, ES, GB]
+    related: [etsy/transaction-fee-2022]
+    sources:
+      - url: https://community.etsy.com/forum/announcements-290/topic/regulatory-operating-fee-updates-for-some-markets-181930/
+        publisher: Etsy Community Announcements
+        kind: primary
+        published: 2026-04-22
+        archive: https://web.archive.org/web/20260424064401/https://community.etsy.com/forum/announcements-290/topic/regulatory-operating-fee-updates-for-some-markets-181930/
+        quote: >-
+          France: The Regulatory Operating Fee will increase from 0.47% to 1.14%.
+      - url: https://community.etsy.com/forum/announcements-290/topic/regulatory-operating-fee-updates-for-some-markets-181930/
+        publisher: Etsy Community Announcements
+        kind: primary
+        published: 2026-04-22
+        archive: https://web.archive.org/web/20260424064401/https://community.etsy.com/forum/announcements-290/topic/regulatory-operating-fee-updates-for-some-markets-181930/
+        quote: >-
+          UK: The Regulatory Operating Fee will increase from 0.32% to 0.48%.
+      - url: https://community.etsy.com/forum/announcements-290/topic/regulatory-operating-fee-updates-for-some-markets-181930/
+        publisher: Etsy Community Announcements
+        kind: primary
+        published: 2026-04-22
+        archive: https://web.archive.org/web/20260424064401/https://community.etsy.com/forum/announcements-290/topic/regulatory-operating-fee-updates-for-some-markets-181930/
+        quote: >-
+          These fees are set by country and reviewed each year to reflect the cost of doing business
+          in each region, including local laws, taxes, and compliance requirements
+      - url: https://help.etsy.com/hc/en-us/articles/1500011073202-What-is-a-Regulatory-Operating-Fee
+        publisher: Etsy Help
+        kind: primary
+        published: 2026-07-05
+        archive: https://web.archive.org/web/20260705101132/https://help.etsy.com/hc/en-us/articles/1500011073202-What-is-a-Regulatory-Operating-Fee
+        quote: >-
+          Sellers in these countries will be charged the following Regulatory Operating fees, which
+          are charged on the item price plus shipping cost and gift wrap
+      - url: https://community.etsy.com/forum/announcements-290/topic/a-new-regulatory-operating-fee-starts-july-1-22554/
+        publisher: Etsy Community Announcements
+        kind: primary
+        published: 2021-05-24
+        archive: https://web.archive.org/web/20260808174710/https://community.etsy.com/forum/announcements-290/topic/a-new-regulatory-operating-fee-starts-july-1-22554/
+        quote: >-
+          sellers in the United Kingdom, France, Italy, Spain, and Turkey will see a Regulatory
+          Operating fee on their Payment Account beginning July 1.
+    added: 2026-12-01
+    updated: 2026-12-01
+    sources_checked: 2026-12-01
+    status_checked: 2026-12-01

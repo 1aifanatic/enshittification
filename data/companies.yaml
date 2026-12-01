@@ -245,3 +245,8 @@
   name: BMW Group
   url: https://www.bmwgroup.com
   wikipedia: https://en.wikipedia.org/wiki/BMW
+
+- id: etsy
+  name: Etsy
+  url: https://investors.etsy.com
+  wikipedia: https://en.wikipedia.org/wiki/Etsy
