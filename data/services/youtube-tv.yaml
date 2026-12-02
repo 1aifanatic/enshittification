@@ -1,0 +1,270 @@
+service: youtube-tv
+name: YouTube TV
+company: google
+url: https://tv.youtube.com
+wikipedia: https://en.wikipedia.org/wiki/YouTube_TV
+
+plans:
+  - id: base-us
+    name: Base Plan
+    region: US
+    currency: USD
+    billing: month
+    since: 2017-04-05
+    price: 35
+    source:
+      url: https://youtube.googleblog.com/2017/04/youtube-tv-is-now-live.html
+      publisher: YouTube Official Blog
+      kind: primary
+      published: 2017-04-05
+      archive: https://web.archive.org/web/20170406051550/https://youtube.googleblog.com/2017/04/youtube-tv-is-now-live.html
+      quote: A YouTube TV membership is only $35 a month, less than half the average cost of cable.
+
+changes:
+  - id: price-2018
+    date: 2018-02-14
+    date_kind: announced
+    effective: 2018-03-13
+    category: price-rise
+    title: YouTube TV goes from $35 to $40 a month for new members
+    what_changed: >-
+      YouTube said on 14 February 2018 that YouTube TV would go from $35 to $40 a month for new
+      members from 13 March. It added Turner's channels, CNN and TNT among them, the same day, and
+      anyone who was already a member or joined before 13 March kept $35.
+    before: $35 a month
+    after: $40 a month for new members
+    user_impact: New US members paid $40 a month, while anyone who joined before 13 March kept $35.
+    severity: 1
+    status: in-force
+    regions: [US]
+    prices:
+      - { plan: base-us, from: 35, to: 40 }
+    sources:
+      - url: https://youtube.googleblog.com/2018/02/youtube-tvs-got-game-on-valentines-day.html
+        publisher: YouTube Official Blog
+        kind: primary
+        published: 2018-02-14
+        archive: https://web.archive.org/web/20180214191236/https://youtube.googleblog.com/2018/02/youtube-tvs-got-game-on-valentines-day.html
+        quote: We will be increasing our price to $40/month on March 13 for new members.
+      - url: https://youtube.googleblog.com/2018/02/youtube-tvs-got-game-on-valentines-day.html
+        publisher: YouTube Official Blog
+        kind: primary
+        published: 2018-02-14
+        archive: https://web.archive.org/web/20180214191236/https://youtube.googleblog.com/2018/02/youtube-tvs-got-game-on-valentines-day.html
+        quote: >-
+          However, if you are already a member or sign up before March 13, we are keeping your
+          original price of $35/month.
+      - url: https://www.theverge.com/2018/2/14/17007636/youtube-tv-turner-channels-announced-tnt-tbs-cnn-adult-swim-price-increase
+        publisher: The Verge
+        kind: press
+        published: 2018-02-14
+        archive: https://web.archive.org/web/20180214171327/https://www.theverge.com/2018/2/14/17007636/youtube-tv-turner-channels-announced-tnt-tbs-cnn-adult-swim-price-increase
+        quote: Starting March 13th, YouTube TV’s monthly subscription cost will rise from $35 to $40.
+    added: 2026-12-02
+    updated: 2026-12-02
+    sources_checked: 2026-12-02
+    status_checked: 2026-12-02
+
+  - id: price-2019
+    date: 2019-04-10
+    date_kind: announced
+    category: price-rise
+    title: YouTube TV goes from $40 to $49.99 a month
+    what_changed: >-
+      YouTube TV went from $40 to $49.99 a month for new members on 10 April 2019, as YouTube said it
+      was adding Discovery's channels. HGTV and Food Network were among them.
+    before: $40 a month
+    after: $49.99 a month
+    user_impact: >-
+      Existing US members paid it from a billing cycle after 13 May, and members billed through Apple
+      paid $54.99.
+    company_said: >-
+      YouTube said it was raising the price to keep bringing members the best service possible.
+    severity: 1
+    status: in-force
+    regions: [US]
+    prices:
+      - { plan: base-us, from: 40, to: 49.99 }
+    sources:
+      - url: https://youtube.googleblog.com/2019/04/updates-to-youtube-tv-more-content-new-price.html
+        publisher: YouTube Official Blog
+        kind: primary
+        published: 2019-04-10
+        archive: https://web.archive.org/web/20190411160233/https://youtube.googleblog.com/2019/04/updates-to-youtube-tv-more-content-new-price.html
+        quote: >-
+          To keep bringing you the best service possible, we’re updating our membership price to
+          $49.99/month.
+      - url: https://youtube.googleblog.com/2019/04/updates-to-youtube-tv-more-content-new-price.html
+        publisher: YouTube Official Blog
+        kind: primary
+        published: 2019-04-10
+        archive: https://web.archive.org/web/20190411160233/https://youtube.googleblog.com/2019/04/updates-to-youtube-tv-more-content-new-price.html
+        quote: >-
+          This new price takes effect today, April 10, for new members. Existing subscribers will
+          see these changes reflected in their subsequent billing cycle after May 13.
+      - url: https://www.theverge.com/2019/4/10/18304871/youtube-tv-april-2019-price-increase-discovery-hgtv
+        publisher: The Verge
+        kind: press
+        published: 2019-04-10
+        archive: https://web.archive.org/web/20190411012034/https://www.theverge.com/2019/4/10/18304871/youtube-tv-april-2019-price-increase-discovery-hgtv
+        quote: >-
+          Unfortunately, adding those popular channels will result in YouTube raising the price of
+          its internet TV service yet again.
+    added: 2026-12-02
+    updated: 2026-12-02
+    sources_checked: 2026-12-02
+    status_checked: 2026-12-02
+
+  - id: price-2020
+    date: 2020-06-30
+    date_kind: announced
+    category: price-rise
+    title: YouTube TV goes from $49.99 to $64.99 a month
+    what_changed: >-
+      YouTube TV went from $49.99 to $64.99 a month for new members on 30 June 2020, as it added
+      ViacomCBS channels. Existing members paid it from their billing cycle on or after 30 July.
+    before: $49.99 a month
+    after: $64.99 a month
+    user_impact: US members paid $15 more a month, the biggest rise YouTube TV had made at the time.
+    company_said: >-
+      YouTube said the new price reflected the rising cost of content and the complete value of
+      YouTube TV.
+    severity: 2
+    status: in-force
+    regions: [US]
+    prices:
+      - { plan: base-us, from: 49.99, to: 64.99 }
+    sources:
+      - url: https://youtube.googleblog.com/2020/06/youtube-tv-update.html
+        publisher: YouTube Official Blog
+        kind: primary
+        published: 2020-06-30
+        archive: https://web.archive.org/web/20200630222928/https://youtube.googleblog.com/2020/06/youtube-tv-update.html
+        quote: >-
+          This new price takes effect today, June 30, for new members. Existing subscribers will see
+          these changes reflected in their subsequent billing cycle on or after July 30.
+      - url: https://youtube.googleblog.com/2020/06/youtube-tv-update.html
+        publisher: YouTube Official Blog
+        kind: primary
+        published: 2020-06-30
+        archive: https://web.archive.org/web/20200630222928/https://youtube.googleblog.com/2020/06/youtube-tv-update.html
+        quote: >-
+          this new price reflects the rising cost of content and we also believe it reflects the
+          complete value of YouTube TV
+      - url: https://www.theverge.com/2020/6/30/21308449/youtube-tv-price-increase-64-99-viacom-hbo-new-channels
+        publisher: The Verge
+        kind: press
+        published: 2020-06-30
+        archive: https://web.archive.org/web/20200701002907/https://www.theverge.com/2020/6/30/21308449/youtube-tv-price-increase-64-99-viacom-hbo-new-channels
+        quote: >-
+          And now, with the addition of the aforementioned ViacomCBS channels, it’s getting its
+          biggest price leap yet, up to $64.99 per month.
+      - url: https://www.theverge.com/2020/6/30/21308449/youtube-tv-price-increase-64-99-viacom-hbo-new-channels
+        publisher: The Verge
+        kind: press
+        published: 2020-06-30
+        archive: https://web.archive.org/web/20200701002907/https://www.theverge.com/2020/6/30/21308449/youtube-tv-price-increase-64-99-viacom-hbo-new-channels
+        quote: The $15 increase in price marks the latest price hike for YouTube TV
+    added: 2026-12-02
+    updated: 2026-12-02
+    sources_checked: 2026-12-02
+    status_checked: 2026-12-02
+
+  - id: price-2023
+    date: 2023-03-16
+    date_kind: announced
+    category: price-rise
+    title: YouTube TV goes from $64.99 to $72.99 a month
+    what_changed: >-
+      YouTube TV went from $64.99 to $72.99 a month for new subscribers on 16 March 2023, and for
+      existing ones from 18 April. The 4K add-on went from $19.99 to $9.99 a month at the same time.
+    before: $64.99 a month
+    after: $72.99 a month
+    user_impact: New and existing US members paid $8 more a month.
+    company_said: >-
+      YouTube TV said it was down to the broader rise in content costs, not its new NFL Sunday
+      Ticket deal.
+    severity: 1
+    status: in-force
+    regions: [US]
+    prices:
+      - { plan: base-us, from: 64.99, to: 72.99 }
+    sources:
+      - url: https://www.theverge.com/2023/3/16/23643448/youtube-tv-price-increase-8-cable-pricing
+        publisher: The Verge
+        kind: press
+        published: 2023-03-16
+        archive: https://web.archive.org/web/20230316231557/https://www.theverge.com/2023/3/16/23643448/youtube-tv-price-increase-8-cable-pricing
+        quote: >-
+          Anyone starting a new subscription today will have to pay the new price, while current
+          subscribers will be subject to it starting April 18th.
+      - url: https://www.theverge.com/2023/3/16/23643448/youtube-tv-price-increase-8-cable-pricing
+        publisher: The Verge
+        kind: press
+        published: 2023-03-16
+        archive: https://web.archive.org/web/20230316231557/https://www.theverge.com/2023/3/16/23643448/youtube-tv-price-increase-8-cable-pricing
+        quote: >-
+          The base subscription will cost $8 a month more, but the 4K add-on is going from $19.99 a
+          month to $9.99 a month.
+      - url: https://www.theverge.com/2023/3/16/23643448/youtube-tv-price-increase-8-cable-pricing
+        publisher: The Verge
+        kind: press
+        published: 2023-03-16
+        archive: https://web.archive.org/web/20230316231557/https://www.theverge.com/2023/3/16/23643448/youtube-tv-price-increase-8-cable-pricing
+        quote: >-
+          this price increase is because of the broader rise of content costs & not specifically
+          due to our new football offerings.
+    added: 2026-12-02
+    updated: 2026-12-02
+    sources_checked: 2026-12-02
+    status_checked: 2026-12-02
+
+  - id: price-2024
+    date: 2024-12-12
+    date_kind: announced
+    category: price-rise
+    title: YouTube TV goes from $72.99 to $82.99 a month
+    what_changed: >-
+      YouTube TV went from $72.99 to $82.99 a month for new customers on 12 December 2024, and for
+      most existing customers from 13 January.
+    before: $72.99 a month
+    after: $82.99 a month
+    user_impact: >-
+      New and most existing members paid $10 more a month, and $82.99 is still the main plan's price.
+    company_said: >-
+      YouTube put it down to the rising cost of content and the investments it makes in the
+      quality of its service.
+    severity: 1
+    status: in-force
+    regions: [US]
+    prices:
+      - { plan: base-us, from: 72.99, to: 82.99 }
+    sources:
+      - url: https://www.theverge.com/2024/12/12/24319585/youtube-tv-2024-subscription-price-increase-82-99
+        publisher: The Verge
+        kind: press
+        published: 2024-12-12
+        archive: https://web.archive.org/web/20241212230416/https://www.theverge.com/2024/12/12/24319585/youtube-tv-2024-subscription-price-increase-82-99
+        quote: >-
+          The change is effective immediately for new customers and will be reflected starting
+          January 13th for “most existing customers.”
+      - url: https://www.theverge.com/2024/12/12/24319585/youtube-tv-2024-subscription-price-increase-82-99
+        publisher: The Verge
+        kind: press
+        published: 2024-12-12
+        archive: https://web.archive.org/web/20241212230416/https://www.theverge.com/2024/12/12/24319585/youtube-tv-2024-subscription-price-increase-82-99
+        quote: >-
+          As usual, the company attributes this increase to “the rising cost of content and the
+          investments we make in the quality of our service.”
+      - url: https://tv.youtube.com/welcome/
+        publisher: YouTube TV
+        kind: pricing-page
+        published: 2026-12-01
+        archive: https://web.archive.org/web/20261201205940/https://tv.youtube.com/welcome/
+        quote: >-
+          Our main plan is YouTube TV ($82.99/mo.), giving you 100+ channels and the widest range of
+          programming.
+    added: 2026-12-02
+    updated: 2026-12-02
+    sources_checked: 2026-12-02
+    status_checked: 2026-12-02
