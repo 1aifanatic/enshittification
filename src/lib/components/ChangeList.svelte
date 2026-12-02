@@ -7,20 +7,23 @@
     changes,
     showService = true,
     showStatus = true,
+    showEffective = false,
     hidden = new Set()
   }: {
     changes: Entry[];
     showService?: boolean;
     showStatus?: boolean;
+    showEffective?: boolean;
     hidden?: Set<string>;
   } = $props();
 </script>
 
 <ol class="changes">
   {#each changes as change (change.key)}
+    {@const when = showEffective ? (change.effective ?? change.date) : change.date}
     <li hidden={hidden.has(change.category)}>
       <Pictogram kind={change.category} severity={change.severity} status={change.status} />
-      <time datetime={change.date}>{shortDate(change.date)}</time>
+      <time datetime={when}>{shortDate(when)}</time>
       <div class="what">
         <a href={change.path}>
           {#if showService && !change.title.startsWith(change.serviceName)}<b>

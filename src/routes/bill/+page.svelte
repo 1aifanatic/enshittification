@@ -149,11 +149,16 @@
         <p class="total">
           <b>{money(Math.round(total.now * 100) / 100, total.currency)} a year now.</b>
           {#if total.then}
+            {@const gap = Math.round((total.nowKnown - total.kept) * 100) / 100}
             The same {total.missing ? "plans, minus the ones that didn't exist yet," : 'plans'} cost
             {money(Math.round(total.then * 100) / 100, total.currency)} a year at the start of {year},
-            or {money(Math.round(total.kept * 100) / 100, total.currency)} in today's money. That's
-            {money(Math.round((total.nowKnown - total.kept) * 100) / 100, total.currency)} a year more
-            than inflation alone.
+            or {money(Math.round(total.kept * 100) / 100, total.currency)} in today's money.
+            {#if gap}
+              That's {money(Math.abs(gap), total.currency)} a year {gap < 0 ? 'less' : 'more'} than inflation
+              alone.
+            {:else}
+              That's exactly in line with inflation.
+            {/if}
           {:else}
             None of these existed at the start of {year}.
           {/if}

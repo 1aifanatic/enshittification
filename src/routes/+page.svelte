@@ -68,7 +68,7 @@
   <section aria-labelledby="coming">
     <h2 id="coming">Coming up</h2>
     {#if data.coming.length}
-      <ChangeList changes={data.coming} showStatus={false} />
+      <ChangeList changes={data.coming} showStatus={false} showEffective />
     {:else}
       <p>Nothing announced and not yet in force. Give it a week.</p>
     {/if}

@@ -143,10 +143,15 @@ function date(value: unknown, path: Path, flag: Flag, full = false) {
     flag(path, full ? 'should be a date like 2026-11-18' : 'should be YYYY, YYYY-MM or YYYY-MM-DD');
 }
 
+function text(value: unknown, path: Path, flag: Flag) {
+  if (value !== undefined && !isText(value)) flag(path, 'should be some words');
+}
+
 function source(value: unknown, path: Path, flag: Flag) {
   if (!isObject(value)) return flag(path, 'should be a source with url, publisher, kind and so on');
   fields(value, keys.source, keys.sourceRequired, path, flag);
   if (value.url !== undefined && !isUrl(value.url)) flag([...path, 'url'], 'should be an https URL');
+  text(value.publisher, [...path, 'publisher'], flag);
   oneOf(value.kind, sourceKinds, [...path, 'kind'], flag);
   date(value.published, [...path, 'published'], flag);
   if (
@@ -186,6 +191,7 @@ function plan(value: unknown, path: Path, flag: Flag, ids: Set<string>) {
   const id = value.id as string;
   if (id !== undefined && !slug.test(String(id)))
     flag([...path, 'id'], 'should be lowercase-with-dashes, like individual-us');
+  text(value.name, [...path, 'name'], flag);
   oneOf(value.region, Object.keys(currencies), [...path, 'region'], flag);
   if (value.region && value.currency !== currencies[value.region as keyof typeof currencies])
     flag([...path, 'currency'], `a ${value.region} plan is priced in ${currencies[value.region as keyof typeof currencies]}`);
@@ -226,8 +232,7 @@ function change(value: unknown, path: Path, flag: Flag, plans: Set<string>) {
   if (value.severity !== undefined && !severityKeys.includes(value.severity as Severity))
     flag(at('severity'), 'should be a whole number from 1 to 5');
 
-  for (const key of ['title', 'what_changed', 'user_impact'])
-    if (value[key] !== undefined && !isText(value[key])) flag(at(key), 'should be some words');
+  for (const key of ['title', 'what_changed', 'user_impact']) text(value[key], at(key), flag);
   for (const key of ['title', 'what_changed', 'before', 'after', 'user_impact'])
     words(value[key], at(key), flag);
   if (isText(value.title) && value.title.length > maxTitle)
@@ -256,6 +261,7 @@ function change(value: unknown, path: Path, flag: Flag, plans: Set<string>) {
     else {
       fields(reversed, ['date', 'what', 'sources'], ['date', 'what', 'sources'], at('reversed'), flag);
       date(reversed.date, [...at('reversed'), 'date'], flag);
+      text(reversed.what, [...at('reversed'), 'what'], flag);
       sources(reversed.sources, [...at('reversed'), 'sources'], flag);
     }
   }
@@ -292,6 +298,7 @@ function change(value: unknown, path: Path, flag: Flag, plans: Set<string>) {
         if (!isObject(fix)) return flag(where, 'should have date and what');
         fields(fix, ['date', 'what'], ['date', 'what'], where, flag);
         date(fix.date, [...where, 'date'], flag, true);
+        text(fix.what, [...where, 'what'], flag);
       });
   }
   for (const key of ['added', 'updated', 'sources_checked', 'status_checked'])
@@ -364,6 +371,7 @@ export function check({ companies, services, redirects }: Files): Problem[] {
         fields(company, keys.company, keys.companyRequired, [index], flag);
         const id = String(company.id);
         if (!slug.test(id)) flag([index, 'id'], 'should be lowercase-with-dashes');
+        text(company.name, [index, 'name'], flag);
         if (companyIds.has(id)) flag([index, 'id'], `"${id}" is already taken`);
         companyIds.add(id);
         for (const key of ['url', 'wikipedia'])
@@ -386,6 +394,7 @@ export function check({ companies, services, redirects }: Files): Problem[] {
     }
     fields(raw, keys.service, keys.serviceRequired, [], flag);
     if (raw.service !== source.id) flag(['service'], `should match the file name, ${source.id}`);
+    text(raw.name, ['name'], flag);
     if (!slug.test(source.id)) flag([], 'the file name should be lowercase-with-dashes');
     if (reserved.includes(source.id)) flag(['service'], `"${source.id}" is a page on the site already`);
     if (raw.company !== undefined && !companyIds.has(String(raw.company)))

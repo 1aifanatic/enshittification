@@ -93,6 +93,11 @@ describe('check', () => {
     expect(found).toEqual([expect.stringContaining('"vibe" isn\'t a field we use')]);
   });
 
+  it('wants a publisher in words, not a number YAML made up', () => {
+    const found = problems((text) => text.replace('publisher: News Example', 'publisher: 2600'));
+    expect(found).toEqual([expect.stringContaining('publisher should be some words')]);
+  });
+
   it('catches a related link to nowhere', () => {
     const found = problems((text) => text.replace('[tubely/dislikes-hidden]', '[tubely/nope]'));
     expect(found).toEqual([expect.stringContaining('"tubely/nope" isn\'t a change')]);
