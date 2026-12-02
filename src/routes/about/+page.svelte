@@ -91,7 +91,7 @@
     <li>
       Every number in an entry has to turn up in one of its sources, and every price rise has to
       start from the price before it. Both are checked by a script on every change and again every
-      week.
+      four weeks.
     </li>
     <li>
       Titles say what happened in plain words. The opinions live on this page, not in the entries.

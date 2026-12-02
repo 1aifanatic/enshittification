@@ -1,4 +1,5 @@
 import { execFileSync } from 'node:child_process';
+import { createHash } from 'node:crypto';
 import { appendFileSync, writeFileSync } from 'node:fs';
 import { parseArgs } from 'node:util';
 import { parse } from 'yaml';
@@ -17,6 +18,7 @@ const { values: args, positionals } = parseArgs({
   allowPositionals: true,
   options: {
     base: { type: 'string' },
+    minutes: { type: 'string' },
     report: { type: 'string' },
     weekly: { type: 'boolean', default: false }
   }
@@ -30,6 +32,19 @@ const note = (level: Level, key: string, message: string) => {
 };
 
 const files = loadServices().map(({ raw }) => raw as ServiceFile);
+const deadline = args.minutes ? Date.now() + Number(args.minutes) * 60_000 : Infinity;
+const week = Math.floor(Date.now() / 6048e5);
+let readInFull = 0;
+
+const hashOf = (text: string) => createHash('sha1').update(text).digest().readUInt32BE(0);
+
+/** The weekly run re-reads a quarter of the entries in full, so each comes round every four weeks */
+const dueThisWeek = (key: string) => !args.weekly || hashOf(key) % 4 === week % 4;
+
+/** Full reads go first, shuffled weekly, so a run that hits the cap never cuts the same ones */
+const rank = (key: string) => (dueThisWeek(key) ? 0 : 2 ** 32) + hashOf(`${week}/${key}`);
+
+const sourcesOf = (change: Change) => [...change.sources, ...(change.reversed?.sources ?? [])];
 
 /** Every change and plan, by service/id, that differs from the same file at a git ref */
 function changedSince(ref: string) {
@@ -61,6 +76,22 @@ const wanted = (file: ServiceFile, { id }: { id: string }) =>
     : !positionals.length ||
       positionals.some((name) => name === file.service || name === `${file.service}/${id}`);
 
+const pages = new Map<string, ReturnType<typeof livePage>>();
+const live = (url: string) => {
+  if (!pages.has(url)) pages.set(url, livePage(url));
+  return pages.get(url)!;
+};
+
+/** Fetches live pages a few at a time ahead of the checks, as only the archive wants one at a time */
+async function prefetch(urls: string[], workers = 8) {
+  const todo = [...new Set(urls)];
+  const worker = async () => {
+    for (let url = todo.shift(); url && Date.now() < deadline; url = todo.shift())
+      await live(url).catch(() => {});
+  };
+  await Promise.all(Array.from({ length: workers }, worker));
+}
+
 const texts = new Map<string, Promise<string>>();
 function textOf(source: Source) {
   const key = isSnapshot(source.archive) ? source.archive : source.url;
@@ -69,7 +100,7 @@ function textOf(source: Source) {
       key,
       isSnapshot(source.archive)
         ? snapshotText(source.archive)
-        : livePage(source.url).then(({ status, text }) => {
+        : live(source.url).then(({ status, text }) => {
             if (!text) throw new Error(`the live page answered ${status}`);
             return text;
           })
@@ -79,7 +110,7 @@ function textOf(source: Source) {
 
 async function checkLive(key: string, source: Source) {
   try {
-    const { status, home } = await livePage(source.url);
+    const { status, home } = await live(source.url);
     if (status === 404 || status === 410)
       note('warn', key, `${source.url} has gone (${status}), the archive covers it`);
     else if (home) note('warn', key, `${source.url} now redirects to its home page`);
@@ -130,9 +161,16 @@ function numbers(
   else note('fail', key, `no source has ${missing.join(', ')}`);
 }
 
+async function checkLiveOnly(key: string, sources: Source[]) {
+  for (const source of sources) await checkLive(key, source);
+  console.log('  live pages only, the rest is due another week');
+}
+
 async function checkChange(file: ServiceFile, change: Change) {
   const key = `${file.service}/${change.id}`;
   console.log(`\n${key}`);
+  if (!dueThisWeek(key)) return checkLiveOnly(key, sourcesOf(change));
+  readInFull++;
   const exempt = new Set<string>();
   for (const move of change.prices ?? []) {
     exempt.add(String(move.from));
@@ -154,19 +192,21 @@ async function checkChange(file: ServiceFile, change: Change) {
 async function checkPlan(file: ServiceFile, plan: Plan) {
   const key = `${file.service}/${plan.id}`;
   console.log(`\n${key} (plan)`);
+  if (!dueThisWeek(key)) return checkLiveOnly(key, [plan.source]);
+  readInFull++;
   numbers(key, [String(plan.price)], await readAll(key, [plan.source]));
 }
 
 async function weeklyExtras() {
   const day = today();
-  const week = new Date(Date.now() - 7 * 864e5).toISOString().slice(0, 10);
+  const weekAgo = new Date(Date.now() - 7 * 864e5).toISOString().slice(0, 10);
   for (const file of files) {
     for (const change of file.changes) {
       const key = `${file.service}/${change.id}`;
       if (change.status === 'scheduled' && effectiveOf(change) <= day)
         note('warn', key, `was scheduled for ${change.effective ?? change.date} - did it happen?`);
-      for (const source of change.sources)
-        if (source.archive === 'pending' && change.updated < week)
+      for (const source of sourcesOf(change))
+        if (source.archive === 'pending' && change.updated < weekAgo)
           note('warn', key, `${source.publisher} has waited over a week for its snapshot`);
     }
     for (const plan of file.plans ?? []) {
@@ -176,7 +216,7 @@ async function weeklyExtras() {
         .at(-1)!;
       const key = `${file.service}/${plan.id}`;
       try {
-        const { status, text } = await livePage(plan.source.url);
+        const { status, text } = await live(plan.source.url);
         if (!text) note('warn', key, `pricing page answered ${status}`);
         else if (!text.includes(String(latest.price)))
           note(
@@ -200,14 +240,38 @@ const queue = files.flatMap((file) =>
 console.log(
   `Checking ${plural(queue.length, 'change')} and ${plural(plans.length, 'plan')}${picked ? ` changed since ${args.base}` : ''}`
 );
-for (const [file, change] of queue) await checkChange(file, change);
-for (const [file, plan] of plans) await checkPlan(file, plan);
+const checks = [
+  ...queue.map(([file, change]) => ({
+    key: `${file.service}/${change.id}`,
+    sources: sourcesOf(change),
+    run: () => checkChange(file, change)
+  })),
+  ...plans.map(([file, plan]) => ({
+    key: `${file.service}/${plan.id}`,
+    sources: [plan.source],
+    run: () => checkPlan(file, plan)
+  }))
+];
+if (args.weekly) checks.sort((a, b) => rank(a.key) - rank(b.key));
+prefetch(checks.flatMap(({ sources }) => sources.map(({ url }) => url)));
+let done = 0;
+for (const { run } of checks) {
+  if (Date.now() > deadline) break;
+  await run();
+  done++;
+}
+if (done < checks.length)
+  note(
+    'warn',
+    'all',
+    `stopped at the ${args.minutes} minute cap with ${plural(checks.length - done, 'entry', 'entries')} still to check`
+  );
 if (args.weekly) await weeklyExtras();
 
 const fails = findings.filter(({ level }) => level === 'fail');
 const verdict = fails.length
   ? `❌ ${plural(fails.length, 'problem')} in the sources`
-  : `✅ ${plural(queue.length, 'change')} and ${plural(plans.length, 'plan')} checked against their sources`;
+  : `✅ ${plural(done, 'entry', 'entries')} checked against their sources${args.weekly ? `, ${readInFull} of them in full this week` : ''}`;
 const warnings = findings.length - fails.length;
 console.log(`\n${verdict}${warnings ? `, plus ${plural(warnings, 'warning')}` : ''}`);
 

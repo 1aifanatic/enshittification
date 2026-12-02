@@ -17,7 +17,7 @@ jobs:
     name: 📅 Re-read every source and refresh inflation
     if: github.repository_owner == 'NotAFlightRisk'
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 75
     permissions:
       contents: write
       issues: write
@@ -52,19 +52,24 @@ jobs:
       - name: Re-read every source
         id: sources
         continue-on-error: true
-        run: npm run check:sources -- --weekly --report "$RUNNER_TEMP/report.md"
+        run: npm run check:sources -- --weekly --minutes 45 --report "$RUNNER_TEMP/report.md"
 
       - name: Keep one issue open for whatever needs a look
         env:
           GH_TOKEN: ${{ steps.bot.outputs.token || github.token }}
           FINDINGS: ${{ steps.sources.outputs.findings }}
+          OUTCOME: ${{ steps.sources.outcome }}
           RUN: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
         run: |
           title='Weekly source check'
           open=$(gh issue list --repo "$GITHUB_REPOSITORY" --state open --search "\"$title\" in:title" --json number --jq '.[0].number // empty')
-          if [ "${FINDINGS:-0}" = "0" ]; then
+          if [ "$OUTCOME" = "success" ] && [ "$FINDINGS" = "0" ]; then
             [ -n "$open" ] && gh issue close "$open" --repo "$GITHUB_REPOSITORY" --comment "All clear on [this week's run]($RUN)."
             exit 0
+          fi
+          if [ -z "$FINDINGS" ]; then
+            echo "::error::The source check fell over before its report, so the issue's left as it was"
+            exit 1
           fi
           { cat "$RUNNER_TEMP/report.md"; echo; echo "From [this run]($RUN)."; } > "$RUNNER_TEMP/body.md"
           if [ -n "$open" ]; then
