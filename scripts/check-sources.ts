@@ -86,8 +86,7 @@ const live = (url: string) => {
 async function prefetch(urls: string[], workers = 8) {
   const todo = [...new Set(urls)];
   const worker = async () => {
-    for (let url = todo.shift(); url && Date.now() < deadline; url = todo.shift())
-      await live(url).catch(() => {});
+    for (let url = todo.shift(); url; url = todo.shift()) await live(url).catch(() => {});
   };
   await Promise.all(Array.from({ length: workers }, worker));
 }
@@ -166,10 +165,10 @@ async function checkLiveOnly(key: string, sources: Source[]) {
   console.log('  live pages only, the rest is due another week');
 }
 
-async function checkChange(file: ServiceFile, change: Change) {
+async function checkChange(file: ServiceFile, change: Change, full: boolean) {
   const key = `${file.service}/${change.id}`;
   console.log(`\n${key}`);
-  if (!dueThisWeek(key)) return checkLiveOnly(key, sourcesOf(change));
+  if (!full) return checkLiveOnly(key, sourcesOf(change));
   readInFull++;
   const exempt = new Set<string>();
   for (const move of change.prices ?? []) {
@@ -189,10 +188,10 @@ async function checkChange(file: ServiceFile, change: Change) {
     numbers(key, [change.reversed.what], await readAll(key, change.reversed.sources));
 }
 
-async function checkPlan(file: ServiceFile, plan: Plan) {
+async function checkPlan(file: ServiceFile, plan: Plan, full: boolean) {
   const key = `${file.service}/${plan.id}`;
   console.log(`\n${key} (plan)`);
-  if (!dueThisWeek(key)) return checkLiveOnly(key, [plan.source]);
+  if (!full) return checkLiveOnly(key, [plan.source]);
   readInFull++;
   numbers(key, [String(plan.price)], await readAll(key, [plan.source]));
 }
@@ -244,34 +243,34 @@ const checks = [
   ...queue.map(([file, change]) => ({
     key: `${file.service}/${change.id}`,
     sources: sourcesOf(change),
-    run: () => checkChange(file, change)
+    run: (full: boolean) => checkChange(file, change, full)
   })),
   ...plans.map(([file, plan]) => ({
     key: `${file.service}/${plan.id}`,
     sources: [plan.source],
-    run: () => checkPlan(file, plan)
+    run: (full: boolean) => checkPlan(file, plan, full)
   }))
 ];
 if (args.weekly) checks.sort((a, b) => rank(a.key) - rank(b.key));
 prefetch(checks.flatMap(({ sources }) => sources.map(({ url }) => url)));
-let done = 0;
-for (const { run } of checks) {
-  if (Date.now() > deadline) break;
-  await run();
-  done++;
+let cut = 0;
+for (const { key, run } of checks) {
+  const full = dueThisWeek(key) && Date.now() < deadline;
+  if (dueThisWeek(key) && !full) cut++;
+  await run(full);
 }
-if (done < checks.length)
+if (cut)
   note(
     'warn',
     'all',
-    `stopped at the ${args.minutes} minute cap with ${plural(checks.length - done, 'entry', 'entries')} still to check`
+    `stopped reading in full at the ${args.minutes} minute cap, so ${plural(cut, 'entry', 'entries')} only had their live pages checked`
   );
 if (args.weekly) await weeklyExtras();
 
 const fails = findings.filter(({ level }) => level === 'fail');
 const verdict = fails.length
   ? `❌ ${plural(fails.length, 'problem')} in the sources`
-  : `✅ ${plural(done, 'entry', 'entries')} checked against their sources${args.weekly ? `, ${readInFull} of them in full this week` : ''}`;
+  : `✅ ${plural(checks.length, 'entry', 'entries')} checked against their sources${args.weekly ? `, ${readInFull} of them in full this week` : ''}`;
 const warnings = findings.length - fails.length;
 console.log(`\n${verdict}${warnings ? `, plus ${plural(warnings, 'warning')}` : ''}`);
 
