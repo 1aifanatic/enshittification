@@ -1,0 +1,78 @@
+service: crowdtangle
+name: CrowdTangle
+company: meta
+url: https://www.crowdtangle.com
+wikipedia: https://en.wikipedia.org/wiki/CrowdTangle
+
+changes:
+  - id: shut-down
+    date: 2024-08-14
+    date_kind: effective
+    category: removed-feature
+    title: Meta shuts down CrowdTangle, and most journalists can't use its replacement
+    question: When did Meta shut down CrowdTangle?
+    what_changed: >-
+      Meta shut down CrowdTangle on 14 August 2024, the tool journalists and researchers used to see
+      what was going viral on Facebook and Instagram. Its replacement, the Meta Content Library and
+      its API, is only for people from qualified academic or nonprofit institutions doing scientific
+      or public interest research, so most journalists can't use it. Nick Clegg had told Axios in
+      March 2024 that Meta planned to shut it.
+    before: A public insights tool for exploring public content on Facebook and Instagram
+    after: The Meta Content Library and its API, for vetted researchers at academic or nonprofit institutions
+    user_impact: >-
+      Journalists and researchers who used CrowdTangle to track viral posts and misinformation lost
+      it. Researchers at qualifying institutions could apply for the replacement, but news publishers, most
+      journalists and anyone with commercial interests couldn't.
+    company_said: >-
+      Meta said the Content Library gives researchers useful, high-quality data and was built to meet
+      new regulatory requirements for data sharing. Nick Clegg called CrowdTangle a degrading tool
+      that doesn't tell you what people are seeing online.
+    severity: 4
+    status: in-force
+    sources:
+      - url: https://transparency.meta.com/researchtools/other-datasets/crowdtangle
+        publisher: Meta
+        kind: primary
+        published: 2024-08-14
+        archive: https://web.archive.org/web/20240815043532/https://transparency.meta.com/researchtools/other-datasets/crowdtangle
+        quote: >-
+          As of August 14, 2024, CrowdTangle is no longer available.
+      - url: https://transparency.meta.com/researchtools/other-datasets/crowdtangle
+        publisher: Meta
+        kind: primary
+        published: 2024-08-14
+        archive: https://web.archive.org/web/20240815043532/https://transparency.meta.com/researchtools/other-datasets/crowdtangle
+        quote: >-
+          Meta Content Library was designed to help us meet new regulatory requirements for data-sharing and transparency while meeting Meta's rigorous privacy and security standards.
+      - url: https://www.axios.com/2024/03/19/meta-shut-off-data-access-to-journalists
+        publisher: Axios
+        kind: press
+        published: 2024-03-19
+        archive: https://web.archive.org/web/20240320033524/https://www.axios.com/2024/03/19/meta-shut-off-data-access-to-journalists
+        quote: >-
+          Meta plans to officially shutter CrowdTangle , the analytics tool widely used by journalists and researchers to see what's going viral on Facebook and Instagram, the company's president of global affairs Nick Clegg told Axios in an interview.
+      - url: https://www.axios.com/2024/03/19/meta-shut-off-data-access-to-journalists
+        publisher: Axios
+        kind: press
+        published: 2024-03-19
+        archive: https://web.archive.org/web/20240320033524/https://www.axios.com/2024/03/19/meta-shut-off-data-access-to-journalists
+        quote: >-
+          The company plans to instead offer select researchers access to a set of new data tools, but news publishers, journalists or anyone with commercial interests will not be granted access to that data.
+      - url: https://techcrunch.com/2024/08/15/meta-shut-down-crowdtangle-a-tool-for-tracking-disinformation-heres-how-its-replacement-compares/
+        publisher: TechCrunch
+        kind: press
+        published: 2024-08-15
+        archive: https://web.archive.org/web/20240815130359/https://techcrunch.com/2024/08/15/meta-shut-down-crowdtangle-a-tool-for-tracking-disinformation-heres-how-its-replacement-compares/
+        quote: >-
+          In CrowdTangle's place, Meta is offering its Content Library - but is limiting usage to people from "qualified academic or nonprofit institutions who are pursuing scientific or public interest research." Many researchers and academics, and most journalists, are barred from accessing the tool.
+      - url: https://techcrunch.com/2024/08/15/meta-shut-down-crowdtangle-a-tool-for-tracking-disinformation-heres-how-its-replacement-compares/
+        publisher: TechCrunch
+        kind: press
+        published: 2024-08-15
+        archive: https://web.archive.org/web/20240815130359/https://techcrunch.com/2024/08/15/meta-shut-down-crowdtangle-a-tool-for-tracking-disinformation-heres-how-its-replacement-compares/
+        quote: >-
+          He called CrowdTangle a "degrading tool" that doesn't provide complete and accurate insights into what's happening on Facebook.
+    added: 2026-12-03
+    updated: 2026-12-03
+    sources_checked: 2026-12-03
+    status_checked: 2026-12-03
