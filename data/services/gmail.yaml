@@ -1,0 +1,159 @@
+service: gmail
+name: Gmail
+company: google
+url: https://mail.google.com
+wikipedia: https://en.wikipedia.org/wiki/Gmail
+
+changes:
+  - id: gmailify-pop-new-users
+    date: 2026-04
+    date_kind: effective
+    category: removed-feature
+    title: Gmail stops new users setting up Gmailify and POP fetching from other accounts
+    what_changed: >-
+      Gmail stopped offering Gmailify and POP fetching of mail from other accounts to new users
+      after the first quarter of 2026, its help page says. Gmailify gave accounts like Yahoo and
+      Outlook Gmail's spam protection, inbox categories and search.
+    before: Gmailify and POP fetching of other accounts for new users
+    after: >-
+      Forwarding from the other provider, or the other account in the Gmail app over IMAP without
+      Gmail's features like spam protection
+    user_impact: >-
+      People who hadn't set up Gmailify or POP fetching before couldn't start, while those already
+      using them could carry on until January 2027.
+    severity: 1
+    status: in-force
+    related: [gmail/gmailify-pop-ending]
+    sources:
+      - url: https://support.google.com/mail/answer/16604719
+        publisher: Gmail Help
+        kind: primary
+        published: 2026-07-12
+        archive: https://web.archive.org/web/20260712195512/https://support.google.com/mail/answer/16604719
+        quote: After the first quarter of 2026, this feature no longer supports new users.
+      - url: https://support.google.com/mail/answer/16604719
+        publisher: Gmail Help
+        kind: primary
+        published: 2026-12-03
+        archive: https://web.archive.org/web/20261203005441/https://support.google.com/mail/answer/16604719
+        quote: Existing users can still use the feature until January 2027.
+      - url: https://support.google.com/mail/answer/16604719
+        publisher: Gmail Help
+        kind: primary
+        published: 2026-12-03
+        archive: https://web.archive.org/web/20261203005441/https://support.google.com/mail/answer/16604719
+        quote: >-
+          You can continue to read and send emails from your other account in the Gmail app for
+          Android, iPhone, and iPad, which uses a standard IMAP connection.
+      - url: https://support.google.com/mail/answer/16604719
+        publisher: Gmail Help
+        kind: primary
+        published: 2026-12-03
+        archive: https://web.archive.org/web/20261203005441/https://support.google.com/mail/answer/16604719
+        quote: >-
+          To have new emails automatically appear in your main Gmail inbox (like with POP fetching),
+          set up automatic forwarding with your other email provider.
+      - url: https://support.google.com/mail/answer/16604719
+        publisher: Gmail Help
+        kind: primary
+        published: 2026-12-03
+        archive: https://web.archive.org/web/20261203005441/https://support.google.com/mail/answer/16604719
+        quote: >-
+          You won’t be able to get specific features in Gmail applied to your third-party account,
+          like: Spam protection
+      - url: https://9to5google.com/2026/01/23/gmail-gmailify-pop-shutting-down/
+        publisher: 9to5Google
+        kind: press
+        published: 2026-01-23
+        archive: https://web.archive.org/web/20261203143728/https://9to5google.com/2026/01/23/gmail-gmailify-pop-shutting-down/
+        quote: >-
+          The aim of Gmailify was to provide Gmail features to people with Yahoo, AOL, or
+          Outlook/Hotmail accounts. You could keep that email address while benefiting from Gmail
+          spam protection, inbox organization (Social/Updates/Promotions), and search.
+    added: 2026-12-03
+    updated: 2026-12-03
+    sources_checked: 2026-12-03
+    status_checked: 2026-12-03
+
+  - id: gmailify-pop-ending
+    date: 2025-09
+    date_kind: announced
+    effective: 2027-01
+    category: removed-feature
+    title: Google sets a date to end Gmailify and POP fetching for the people still using them
+    what_changed: >-
+      Gmail's help page said by September 2025 that Gmail would stop supporting Gmailify and POP
+      fetching from other accounts, starting January 2026. The date has since moved, and the page now
+      says people already using them can carry on until January 2027.
+    before: Check mail from other accounts over POP in Gmail on the web, and Gmailify
+    after: >-
+      Forwarding from the other provider, or the other account in the Gmail app over IMAP without
+      Gmail's features like spam protection
+    user_impact: >-
+      People who pull Yahoo, Outlook or other mail into Gmail will have to forward it or read it
+      separately in the app, though messages synced before the cut-off stay in Gmail.
+    severity: 2
+    status: scheduled
+    related: [gmail/gmailify-pop-new-users]
+    sources:
+      - url: https://support.google.com/mail/answer/16604719
+        publisher: Gmail Help
+        kind: primary
+        published: 2025-09-30
+        archive: https://web.archive.org/web/20250930150334/https://support.google.com/mail/answer/16604719
+        quote: Starting January 2026, Gmail will no longer provide support for the following
+      - url: https://support.google.com/mail/answer/16604719
+        publisher: Gmail Help
+        kind: primary
+        published: 2025-09-30
+        archive: https://web.archive.org/web/20250930150334/https://support.google.com/mail/answer/16604719
+        quote: >-
+          POP: This feature allows you to read your messages from a third-party account in Gmail.
+      - url: https://support.google.com/mail/answer/16604719
+        publisher: Gmail Help
+        kind: primary
+        published: 2026-12-03
+        archive: https://web.archive.org/web/20261203005441/https://support.google.com/mail/answer/16604719
+        quote: >-
+          The option to "Check mail from other accounts" will no longer be available in Gmail on your
+          computer.
+      - url: https://support.google.com/mail/answer/16604719
+        publisher: Gmail Help
+        kind: primary
+        published: 2026-12-03
+        archive: https://web.archive.org/web/20261203005441/https://support.google.com/mail/answer/16604719
+        quote: >-
+          To have new emails automatically appear in your main Gmail inbox (like with POP fetching),
+          set up automatic forwarding with your other email provider.
+      - url: https://support.google.com/mail/answer/16604719
+        publisher: Gmail Help
+        kind: primary
+        published: 2026-12-03
+        archive: https://web.archive.org/web/20261203005441/https://support.google.com/mail/answer/16604719
+        quote: >-
+          You won’t be able to get specific features in Gmail applied to your third-party account,
+          like: Spam protection
+      - url: https://support.google.com/mail/answer/16604719
+        publisher: Gmail Help
+        kind: primary
+        published: 2026-12-03
+        archive: https://web.archive.org/web/20261203005441/https://support.google.com/mail/answer/16604719
+        quote: Existing users can still use the feature until January 2027.
+      - url: https://support.google.com/mail/answer/16604719
+        publisher: Gmail Help
+        kind: primary
+        published: 2026-12-03
+        archive: https://web.archive.org/web/20261203005441/https://support.google.com/mail/answer/16604719
+        quote: All messages synced before the deprecation stay in Gmail.
+      - url: https://9to5google.com/2026/01/23/gmail-gmailify-pop-shutting-down/
+        publisher: 9to5Google
+        kind: press
+        published: 2026-01-23
+        archive: https://web.archive.org/web/20261203143728/https://9to5google.com/2026/01/23/gmail-gmailify-pop-shutting-down/
+        quote: >-
+          You can still use Gmail for Android or iOS to check email from third-party accounts
+          (Outlook, Yahoo, etc.) using IMAP, but without any extra features.
+    added: 2026-12-03
+    updated: 2026-12-03
+    sources_checked: 2026-12-03
+    status_checked: 2026-12-03
