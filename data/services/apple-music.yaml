@@ -1,0 +1,215 @@
+service: apple-music
+name: Apple Music
+company: apple
+url: https://music.apple.com
+crw: https://consumerrights.wiki/w/Apple_Music
+wikipedia: https://en.wikipedia.org/wiki/Apple_Music
+
+plans:
+  - id: individual-us
+    name: Individual
+    region: US
+    currency: USD
+    billing: month
+    since: 2015-06-30
+    price: 9.99
+    source:
+      url: https://www.apple.com/newsroom/2015/06/08Introducing-Apple-Music-All-The-Ways-You-Love-Music-All-in-One-Place-/
+      publisher: Apple Newsroom
+      kind: primary
+      published: 2015-06-08
+      archive: https://web.archive.org/web/20170710054231/https://www.apple.com/newsroom/2015/06/08Introducing-Apple-Music-All-The-Ways-You-Love-Music-All-in-One-Place-/
+      quote: >-
+        Starting on June 30, music fans around the world are invited to a 3-month free membership,
+        after which a $9.99/month subscription fee will apply.
+
+  - id: family-us
+    name: Family
+    region: US
+    currency: USD
+    billing: month
+    since: 2015-06-30
+    price: 14.99
+    source:
+      url: https://www.apple.com/newsroom/2015/06/08Introducing-Apple-Music-All-The-Ways-You-Love-Music-All-in-One-Place-/
+      publisher: Apple Newsroom
+      kind: primary
+      published: 2015-06-08
+      archive: https://web.archive.org/web/20170710054231/https://www.apple.com/newsroom/2015/06/08Introducing-Apple-Music-All-The-Ways-You-Love-Music-All-in-One-Place-/
+      quote: >-
+        There will also be a family plan providing service for up to six family members available
+        for just $14.99/month.
+
+  - id: student-us
+    name: Student
+    region: US
+    currency: USD
+    billing: month
+    since: 2016-05-06
+    price: 4.99
+    source:
+      url: https://9to5mac.com/2016/05/06/apple-music-adding-student-membership-subscription-at-50-discount-4-99-per-month/
+      publisher: 9to5Mac
+      kind: press
+      published: 2016-05-06
+      archive: https://web.archive.org/web/20160506181706/https://9to5mac.com/2016/05/06/apple-music-adding-student-membership-subscription-at-50-discount-4-99-per-month/
+      quote: >-
+        qualifying students can subscribe to Apple Music for $4.99 per month
+
+  - id: individual-annual-us
+    name: Individual (annual)
+    region: US
+    currency: USD
+    billing: year
+    since: 2017-06-19
+    price: 99
+    incomplete: no source yet for the annual price since the July 2026 rise
+    source:
+      url: https://9to5mac.com/2017/06/19/apple-music-annual-subscription-option/
+      publisher: 9to5Mac
+      kind: press
+      published: 2017-06-19
+      archive: https://web.archive.org/web/20170620005853/https://9to5mac.com/2017/06/19/apple-music-annual-subscription-option/
+      quote: >-
+        a new annual subscription option is now available that offers users 12 months of Apple
+        Music for $99
+
+changes:
+  - id: student-price-2022
+    date: 2022-06-23
+    date_kind: reported
+    category: price-rise
+    title: Apple Music's US student plan goes from $4.99 to $5.99 a month
+    what_changed: >-
+      Apple Music's student plan went from $4.99 to $5.99 a month in the US in June 2022. 9to5Mac
+      reported it on 23 June, a month after rises in other countries, and Apple hadn't made a
+      statement by then.
+    before: $4.99 a month
+    after: $5.99 a month
+    user_impact: US students paid $5.99 a month, and the plan went up in Canada and the UK too.
+    severity: 1
+    status: in-force
+    regions: [US]
+    prices:
+      - { plan: student-us, from: 4.99, to: 5.99 }
+    sources:
+      - url: https://9to5mac.com/2022/06/23/apple-music-students-more-expensive/
+        publisher: 9to5Mac
+        kind: press
+        published: 2022-06-23
+        archive: https://web.archive.org/web/20261203141410/https://9to5mac.com/2022/06/23/apple-music-students-more-expensive/
+        quote: >-
+          users are now being charged $5.99 for the Apple Music student plan in the US. Previously,
+          the same plan was available for $4.99 per month.
+      - url: https://9to5mac.com/2022/06/23/apple-music-students-more-expensive/
+        publisher: 9to5Mac
+        kind: press
+        published: 2022-06-23
+        archive: https://web.archive.org/web/20261203141410/https://9to5mac.com/2022/06/23/apple-music-students-more-expensive/
+        quote: Apple is yet to confirm the price increases with a statement.
+    added: 2026-12-03
+    updated: 2026-12-03
+    sources_checked: 2026-12-03
+    status_checked: 2026-12-03
+
+  - id: price-2022
+    date: 2022-10-24
+    date_kind: announced
+    category: price-rise
+    title: Apple Music goes from $9.99 to $10.99 a month in the US, and Family to $16.99
+    what_changed: >-
+      Apple Music went from $9.99 to $10.99 a month in the US on 24 October 2022, the first time
+      Apple had raised it there. Family went from $14.99 to $16.99, and the annual plan from $99 to
+      $109.
+    before: $9.99 a month, $14.99 for a family or $99 a year
+    after: $10.99 a month, $16.99 for a family or $109 a year
+    user_impact: >-
+      The new prices applied from 24 October 2022, and Apple said current subscribers would be told
+      when their subscription renewed.
+    company_said: >-
+      Apple said it was down to higher licensing costs, and that artists and songwriters would earn
+      more for streams of their music.
+    severity: 1
+    status: in-force
+    regions: [US]
+    prices:
+      - { plan: individual-us, from: 9.99, to: 10.99 }
+      - { plan: family-us, from: 14.99, to: 16.99 }
+      - { plan: individual-annual-us, from: 99, to: 109 }
+    sources:
+      - url: https://9to5mac.com/2022/10/24/apple-music-tv-prices-going-up/
+        publisher: 9to5Mac
+        kind: press
+        published: 2022-10-24
+        archive: https://web.archive.org/web/20221024160101/https://9to5mac.com/2022/10/24/apple-music-tv-prices-going-up/
+        quote: >-
+          The change to Apple Music is due to an increase in licensing costs, and in turn, artists
+          and songwriters will earn more for the streaming of their music.
+      - url: https://9to5mac.com/2022/10/24/apple-music-tv-prices-going-up/
+        publisher: 9to5Mac
+        kind: press
+        published: 2022-10-24
+        archive: https://web.archive.org/web/20221024160101/https://9to5mac.com/2022/10/24/apple-music-tv-prices-going-up/
+        quote: >-
+          This represents the first time Apple has raised the subscription price of Music, TV+ and
+          Apple One in the United States.
+      - url: https://9to5mac.com/2022/10/24/apple-music-tv-prices-going-up/
+        publisher: 9to5Mac
+        kind: press
+        published: 2022-10-24
+        archive: https://web.archive.org/web/20221024160101/https://9to5mac.com/2022/10/24/apple-music-tv-prices-going-up/
+        quote: Current subscribers will be notified of the increases when their service renews.
+      - url: https://www.theverge.com/2022/10/24/23420902/apple-tv-plus-music-price-increase
+        publisher: The Verge
+        kind: press
+        published: 2022-10-24
+        archive: https://web.archive.org/web/20221024163010/https://www.theverge.com/2022/10/24/23420902/apple-tv-plus-music-price-increase
+        quote: Apple Music for families is going up by $2 a month to $16.99.
+    added: 2026-12-03
+    updated: 2026-12-03
+    sources_checked: 2026-12-03
+    status_checked: 2026-12-03
+
+  - id: price-2026
+    date: 2026-07-17
+    date_kind: announced
+    category: price-rise
+    title: Apple Music goes from $10.99 to $11.99 a month in the US, and Family to $19.99
+    what_changed: >-
+      Apple Music went from $10.99 to $11.99 a month for individuals in the US on 17 July 2026.
+      Family went from $16.99 to $19.99 and Student from $5.99 to $6.99.
+    before: $10.99 a month, $16.99 for a family or $5.99 for students
+    after: $11.99 a month, $19.99 for a family or $6.99 for students
+    user_impact: The Individual, Family and Student plans all went up in the US.
+    company_said: Apple said it was a result of rising licensing costs.
+    severity: 1
+    status: in-force
+    regions: [US]
+    prices:
+      - { plan: individual-us, from: 10.99, to: 11.99 }
+      - { plan: family-us, from: 16.99, to: 19.99 }
+      - { plan: student-us, from: 5.99, to: 6.99 }
+    sources:
+      - url: https://9to5mac.com/2026/07/17/apple-raises-prices-for-apple-music-and-apple-one-subscriptions/
+        publisher: 9to5Mac
+        kind: press
+        published: 2026-07-17
+        archive: https://web.archive.org/web/20261203141528/https://9to5mac.com/2026/07/17/apple-raises-prices-for-apple-music-and-apple-one-subscriptions/
+        quote: >-
+          Starting today, Apple Music’s Individual plan now costs $11.99 per month, up from $10.99.
+      - url: https://9to5mac.com/2026/07/17/apple-raises-prices-for-apple-music-and-apple-one-subscriptions/
+        publisher: 9to5Mac
+        kind: press
+        published: 2026-07-17
+        archive: https://web.archive.org/web/20261203141528/https://9to5mac.com/2026/07/17/apple-raises-prices-for-apple-music-and-apple-one-subscriptions/
+        quote: As a result of rising licensing costs, Apple Music is increasing its subscription price beginning today.
+      - url: https://www.apple.com/apple-music/
+        publisher: Apple
+        kind: pricing-page
+        published: 2026-12-03
+        archive: https://web.archive.org/web/20261203141647/https://www.apple.com/apple-music/
+        quote: Family $19.99/month, one month free for new subscribers.
+    added: 2026-12-03
+    updated: 2026-12-03
+    sources_checked: 2026-12-03
+    status_checked: 2026-12-03
