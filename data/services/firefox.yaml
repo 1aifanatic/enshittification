@@ -1,0 +1,121 @@
+service: firefox
+name: Firefox
+company: mozilla
+url: https://www.mozilla.org/firefox/
+wikipedia: https://en.wikipedia.org/wiki/Firefox
+
+changes:
+  - id: ppa-on-by-default
+    date: 2024-07
+    date_kind: effective
+    category: tracking
+    title: Firefox 128 turns on an ad measurement setting for websites by default
+    what_changed: >-
+      In July 2024 Firefox 128 shipped privacy-preserving attribution, an ad measurement feature for
+      websites, switched on unless users turned it off. Sites showing ads could ask Firefox to
+      remember them, and if the user later did something the destination site counted, Firefox would
+      send an encrypted report to an aggregation service, with the site getting only a combined
+      summary. Mozilla said a small number of sites would test it, and the opt-out was a box under
+      Website Advertising Preferences in Privacy & Security settings.
+    user_impact: >-
+      Firefox users had the ad measurement setting turned on unless they unticked it in Privacy &
+      Security settings, though Mozilla later said the feature itself was never activated.
+    company_said: >-
+      Mozilla said PPA does not send information about people's browsing to anyone, including
+      Mozilla, and was meant as an alternative to cross-site tracking.
+    severity: 1
+    status: reversed
+    reversed:
+      date: 2025-07-26
+      what: >-
+        Mozilla removed the Website Advertising Preferences setting for Firefox 143, saying the
+        feature never ended up shipping, and its help page later said PPA was never activated.
+      sources:
+        - url: https://bugzilla.mozilla.org/show_bug.cgi?id=1979093
+          publisher: Mozilla Bugzilla
+          kind: primary
+          published: 2025-07-25
+          archive: https://web.archive.org/web/20250924194708/https://bugzilla.mozilla.org/show_bug.cgi?id=1979093
+          quote: >-
+            This feature never ended up shipping. For good measure disable the reporting by pref
+            too
+        - url: https://support.mozilla.org/en-US/kb/privacy-preserving-attribution
+          publisher: Mozilla Support
+          kind: primary
+          published: 2025-11-19
+          archive: https://web.archive.org/web/20251219173618/https://support.mozilla.org/en-US/kb/privacy-preserving-attribution
+          quote: >-
+            Privacy-preserving attribution (PPA) was an experimental feature in Firefox version 128
+            which was never activated and was later removed.
+    sources:
+      - url: https://support.mozilla.org/en-US/kb/privacy-preserving-attribution
+        publisher: Mozilla Support
+        kind: primary
+        published: 2024-07-09
+        archive: https://web.archive.org/web/20240709130424/https://support.mozilla.org/en-US/kb/privacy-preserving-attribution
+        quote: PPA is enabled in Firefox starting in version 128.
+      - url: https://support.mozilla.org/en-US/kb/privacy-preserving-attribution
+        publisher: Mozilla Support
+        kind: primary
+        published: 2024-07-09
+        archive: https://web.archive.org/web/20240709130424/https://support.mozilla.org/en-US/kb/privacy-preserving-attribution
+        quote: >-
+          A small number of sites are going to test this and provide feedback to inform our
+          standardization plans
+      - url: https://support.mozilla.org/en-US/kb/privacy-preserving-attribution
+        publisher: Mozilla Support
+        kind: primary
+        published: 2024-07-09
+        archive: https://web.archive.org/web/20240709130424/https://support.mozilla.org/en-US/kb/privacy-preserving-attribution
+        quote: >-
+          In the Privacy & Security panel, find the Website Advertising Preferences section. Uncheck
+          the box labeled Allow websites to perform privacy-preserving ad measurement
+      - url: https://support.mozilla.org/en-US/kb/privacy-preserving-attribution
+        publisher: Mozilla Support
+        kind: primary
+        published: 2024-07-09
+        archive: https://web.archive.org/web/20240709130424/https://support.mozilla.org/en-US/kb/privacy-preserving-attribution
+        quote: >-
+          Websites that show you ads can ask Firefox to remember these ads.
+      - url: https://support.mozilla.org/en-US/kb/privacy-preserving-attribution
+        publisher: Mozilla Support
+        kind: primary
+        published: 2024-07-09
+        archive: https://web.archive.org/web/20240709130424/https://support.mozilla.org/en-US/kb/privacy-preserving-attribution
+        quote: >-
+          Firefox encrypts the report and anonymously submits it using the Distributed Aggregation
+          Protocol (DAP) to an “aggregation service”.
+      - url: https://support.mozilla.org/en-US/kb/privacy-preserving-attribution
+        publisher: Mozilla Support
+        kind: primary
+        published: 2024-07-09
+        archive: https://web.archive.org/web/20240709130424/https://support.mozilla.org/en-US/kb/privacy-preserving-attribution
+        quote: >-
+          PPA does not involve sending information about your browsing activities to anyone. This
+          includes Mozilla and our DAP partner ( ISRG ).
+      - url: https://support.mozilla.org/en-US/kb/privacy-preserving-attribution
+        publisher: Mozilla Support
+        kind: primary
+        published: 2024-07-09
+        archive: https://web.archive.org/web/20240709130424/https://support.mozilla.org/en-US/kb/privacy-preserving-attribution
+        quote: >-
+          By offering sites a non-invasive alternative to cross-site tracking, we hope to achieve a
+          significant reduction in this harmful practice across the web.
+      - url: https://support.mozilla.org/en-US/kb/privacy-preserving-attribution
+        publisher: Mozilla Support
+        kind: primary
+        published: 2024-07-09
+        archive: https://web.archive.org/web/20240709130424/https://support.mozilla.org/en-US/kb/privacy-preserving-attribution
+        quote: The destination website periodically receives a summary of the reports.
+      - url: https://www.heise.de/en/news/For-advertising-Firefox-now-collects-user-data-by-default-9801345.html
+        publisher: heise online
+        kind: press
+        published: 2024-07-15
+        archive: https://web.archive.org/web/20240716080645/https://www.heise.de/en/news/For-advertising-Firefox-now-collects-user-data-by-default-9801345.html
+        quote: >-
+          Mozilla also activates the feature directly - users must therefore deactivate the PPA
+          manually by opting out.
+    added: 2026-12-03
+    updated: 2026-12-03
+    sources_checked: 2026-12-03
+    status_checked: 2026-12-03
