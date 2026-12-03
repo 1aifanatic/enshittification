@@ -1,0 +1,99 @@
+service: mercedes-benz
+name: Mercedes-Benz
+company: mercedes-benz-group
+url: https://www.mbusa.com
+wikipedia: https://en.wikipedia.org/wiki/Mercedes-Benz
+
+changes:
+  - id: acceleration-increase-subscription
+    date: 2023-04-26
+    date_kind: effective
+    category: paywall
+    title: Mercedes-Benz sells extra acceleration for the EQE and EQS by subscription
+    question: When did Mercedes start charging for faster acceleration?
+    what_changed: >-
+      From 26 April 2023, Mercedes-Benz offered EQE and EQS owners in the US and Canada more power from
+      their motors as an over-the-air upgrade. Acceleration Increase cost $60 a month or $600 a year
+      for the EQE and $90 or $900 for the EQS, or $1,950 and $2,950 for the life of the car, for up to
+      80 hp more. Its US store had listed it at $1,200 a year in November 2022, but a spokesperson
+      told The Drive nobody could buy it then.
+    before: The factory-rated output
+    after: Up to 80 hp more by an over-the-air update, for a subscription or a one-off fee
+    user_impact: >-
+      EQE and EQS owners in the US and Canada who wanted more performance could pay by the month, the
+      year or once for an over-the-air update that fine-tunes the motors they already had.
+    company_said: >-
+      Mercedes-Benz USA said hardwired, standard features like heated seats wouldn't be offered as
+      digital extras, and that customers could buy an On-Demand feature for the life of the car.
+    severity: 1
+    status: in-force
+    regions: [US, CA]
+    related: [bmw/heated-seats-subscription]
+    sources:
+      - url: https://media.mbusa.com/releases/release-1abd31f58af6a0ae7f6711444305a4c7-mercedes-benz-usa-announces-performance-acceleration-on-demand-upgrade-for-eqe-and-eqs-customers
+        publisher: Mercedes-Benz USA
+        kind: primary
+        published: 2023-04-26
+        archive: https://web.archive.org/web/20230504151202/https://media.mbusa.com/releases/release-1abd31f58af6a0ae7f6711444305a4c7-mercedes-benz-usa-announces-performance-acceleration-on-demand-upgrade-for-eqe-and-eqs-customers
+        quote: >-
+          Acceleration Increase is offered exclusively to Mercedes-Benz EQE 350 4MATIC and EQS 450 4MATIC Sedan and SUV customers in the U.S. and Canada.
+      - url: https://media.mbusa.com/releases/release-1abd31f58af6a0ae7f6711444305a4c7-mercedes-benz-usa-announces-performance-acceleration-on-demand-upgrade-for-eqe-and-eqs-customers
+        publisher: Mercedes-Benz USA
+        kind: primary
+        published: 2023-04-26
+        archive: https://web.archive.org/web/20230504151202/https://media.mbusa.com/releases/release-1abd31f58af6a0ae7f6711444305a4c7-mercedes-benz-usa-announces-performance-acceleration-on-demand-upgrade-for-eqe-and-eqs-customers
+        quote: >-
+          Optionally available as an Over-the-Air update, this new feature raises the vehicle's output by up to 80 hp and improves acceleration from 0 to 60 mph by as much as a full second.
+      - url: https://media.mbusa.com/releases/release-1abd31f58af6a0ae7f6711444305a4c7-mercedes-benz-usa-announces-performance-acceleration-on-demand-upgrade-for-eqe-and-eqs-customers
+        publisher: Mercedes-Benz USA
+        kind: primary
+        published: 2023-04-26
+        archive: https://web.archive.org/web/20230504151202/https://media.mbusa.com/releases/release-1abd31f58af6a0ae7f6711444305a4c7-mercedes-benz-usa-announces-performance-acceleration-on-demand-upgrade-for-eqe-and-eqs-customers
+        quote: >-
+          Hardwired, standard features, such as heated seats, will not be offered as digital extras.
+      - url: https://media.mbusa.com/releases/release-1abd31f58af6a0ae7f6711444305a4c7-mercedes-benz-usa-announces-performance-acceleration-on-demand-upgrade-for-eqe-and-eqs-customers
+        publisher: Mercedes-Benz USA
+        kind: primary
+        published: 2023-04-26
+        archive: https://web.archive.org/web/20230504151202/https://media.mbusa.com/releases/release-1abd31f58af6a0ae7f6711444305a4c7-mercedes-benz-usa-announces-performance-acceleration-on-demand-upgrade-for-eqe-and-eqs-customers
+        quote: >-
+          While Mercedes-Benz offers total flexibility with monthly and yearly subscription options, customers can also choose to purchase an On-Demand feature for the life of their vehicle.
+      - url: https://www.thedrive.com/news/mercedes-updates-performance-subscriptions-with-monthly-yearly-and-lifetime-options
+        publisher: The Drive
+        kind: press
+        published: 2023-04-27
+        archive: https://web.archive.org/web/20230514203342/https://www.thedrive.com/news/mercedes-updates-performance-subscriptions-with-monthly-yearly-and-lifetime-options
+        quote: >-
+          Mercedes announced Wednesday that its EQE sedan and SUV, and its EQS sedan and SUV could receive the update for a yearly fee of $600 or $900, respectively.
+      - url: https://www.thedrive.com/news/mercedes-updates-performance-subscriptions-with-monthly-yearly-and-lifetime-options
+        publisher: The Drive
+        kind: press
+        published: 2023-04-27
+        archive: https://web.archive.org/web/20230514203342/https://www.thedrive.com/news/mercedes-updates-performance-subscriptions-with-monthly-yearly-and-lifetime-options
+        quote: >-
+          Additionally, owners could pay $60 or $90 monthly for the EQE or EQS, or pay a lifetime upgrade fee of $1,950 or $2,950.
+      - url: https://www.thedrive.com/news/mercedes-updates-performance-subscriptions-with-monthly-yearly-and-lifetime-options
+        publisher: The Drive
+        kind: press
+        published: 2023-04-27
+        archive: https://web.archive.org/web/20230514203342/https://www.thedrive.com/news/mercedes-updates-performance-subscriptions-with-monthly-yearly-and-lifetime-options
+        quote: >-
+          A Mercedes spokesperson told us that despite the availability of the acceleration increase appearing in November, no one was allowed to purchase the upgrade.
+      - url: https://insideevs.com/news/622871/mercedes-benz-offer-more-power-as-1200-usd-subscription-in-its-evs/
+        publisher: InsideEVs
+        kind: press
+        published: 2022-11-21
+        archive: https://web.archive.org/web/20221121205007/https://insideevs.com/news/622871/mercedes-benz-offer-more-power-as-1200-usd-subscription-in-its-evs/
+        quote: >-
+          The automaker's US online store lists the "Acceleration Increase" service as an option soon to be offered to customers of Mercedes-Benz EQE and EQS sedans and SUVs as a $1,200 annual subscription (plus tax).
+      - url: https://insideevs.com/news/622871/mercedes-benz-offer-more-power-as-1200-usd-subscription-in-its-evs/
+        publisher: InsideEVs
+        kind: press
+        published: 2022-11-21
+        archive: https://web.archive.org/web/20221121205007/https://insideevs.com/news/622871/mercedes-benz-offer-more-power-as-1200-usd-subscription-in-its-evs/
+        quote: >-
+          Fine tuning of the electric motors increases the maximum motor output of the Mercedes-Benz EQE/EQE SUV and EQS/EQS SUV by 20 percent to 24 percent, depending on the original factory output.
+    added: 2026-12-03
+    updated: 2026-12-03
+    sources_checked: 2026-12-03
+    status_checked: 2026-12-03

@@ -256,6 +256,11 @@
   url: https://www.bmwgroup.com
   wikipedia: https://en.wikipedia.org/wiki/BMW
 
+- id: mercedes-benz-group
+  name: Mercedes-Benz Group
+  url: https://group.mercedes-benz.com
+  wikipedia: https://en.wikipedia.org/wiki/Mercedes-Benz_Group
+
 - id: etsy
   name: Etsy
   url: https://investors.etsy.com
