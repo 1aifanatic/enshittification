@@ -1,0 +1,109 @@
+service: google-maps
+name: Google Maps
+company: google
+url: https://www.google.com/maps
+wikipedia: https://en.wikipedia.org/wiki/Google_Maps
+
+changes:
+  - id: timeline-moved-to-device
+    date: '2024'
+    date_kind: effective
+    category: removed-feature
+    title: Google Maps moves Timeline onto devices and off the web, with a deadline to keep it
+    question: When did Google Maps Timeline stop working on the web?
+    what_changed: >-
+      Google Maps moved Timeline off Google's servers onto people's devices from 2024, and it left
+      the web for each account once its data moved. Google announced it in December 2023. Each
+      account got about 6 months from its notice to move its data in the app or risk losing some or
+      all of it, and people notified on 11 December 2024 had until 9 June.
+    before: Timeline in the app and on the web, stored by Google
+    after: Timeline on each device, with an optional encrypted backup
+    user_impact: >-
+      People who used Timeline lost it on the web and could no longer have one Timeline covering all
+      their devices, and anyone who didn't move their data by the deadline in their notice could lose
+      some or all of it.
+    company_said: >-
+      Google said saving Timeline on the device would give people even more control over their data.
+    severity: 2
+    status: in-force
+    related: [fitbit/web-dashboard-shut, google-url-shortener/links-shutdown]
+    sources:
+      - url: https://support.google.com/maps/answer/14169818
+        publisher: Google Maps Help
+        kind: primary
+        published: 2025-07-29
+        archive: https://web.archive.org/web/20250729114725/https://support.google.com/maps/answer/14169818
+        quote: >-
+          After you move your Timeline data to your device, you won't be able to access your
+          Timeline from a desktop computer, and your data will only exist on the device you moved it
+          to.
+      - url: https://support.google.com/maps/answer/14169818
+        publisher: Google Maps Help
+        kind: primary
+        published: 2025-07-29
+        archive: https://web.archive.org/web/20250729114725/https://support.google.com/maps/answer/14169818
+        quote: >-
+          If you don’t update your settings by the deadline in the emails and notifications you
+          receive, you may lose some or all of your Timeline data, like your visits and routes.
+      - url: https://support.google.com/maps/answer/14169818
+        publisher: Google Maps Help
+        kind: primary
+        published: 2025-07-29
+        archive: https://web.archive.org/web/20250729114725/https://support.google.com/maps/answer/14169818
+        quote: >-
+          Since Timeline is specific to each device, you are not able to create one Timeline that
+          reflects the location of multiple devices.
+      - url: https://blog.google/products/maps/updates-to-location-history-and-new-controls-coming-soon-to-maps/
+        publisher: The Keyword (Google)
+        kind: primary
+        published: 2023-12-12
+        archive: https://web.archive.org/web/20250107121141/https://blog.google/products/maps/updates-to-location-history-and-new-controls-coming-soon-to-maps/
+        quote: >-
+          soon your Timeline will be saved right on your device — giving you even more control over
+          your data.
+      - url: https://blog.google/products/maps/updates-to-location-history-and-new-controls-coming-soon-to-maps/
+        publisher: The Keyword (Google)
+        kind: primary
+        published: 2023-12-12
+        archive: https://web.archive.org/web/20250107121141/https://blog.google/products/maps/updates-to-location-history-and-new-controls-coming-soon-to-maps/
+        quote: >-
+          These changes will gradually roll out through the next year on Android and iOS, and you’ll
+          receive a notification when this update comes to your account.
+      - url: https://support.google.com/maps/answer/6258979
+        publisher: Google Maps Help
+        kind: primary
+        published: 2026-11-22
+        archive: https://web.archive.org/web/20261122052319/https://support.google.com/maps/answer/6258979
+        quote: >-
+          Since the data shown on your Google Maps Timeline comes directly from your device,
+          Timeline is not available for Maps on your computer.
+      - url: https://9to5google.com/2024/06/05/google-maps-timeline-web/
+        publisher: 9to5Google
+        kind: press
+        published: 2024-06-05
+        archive: https://web.archive.org/web/20241205015507/https://9to5google.com/2024/06/05/google-maps-timeline-web/
+        quote: However, this new on-device storage model means “Timeline for Web Maps will be going away.”
+      - url: https://9to5google.com/2024/11/20/google-maps-location-history-timeline/
+        publisher: 9to5Google
+        kind: press
+        published: 2024-11-20
+        archive: https://web.archive.org/web/20241226061139/https://9to5google.com/2024/11/20/google-maps-location-history-timeline/
+        quote: >-
+          This means people will see different deletion deadlines, approximately six months from
+          when they were first notified about this change to their account.
+      - url: https://9to5google.com/2024/11/20/google-maps-location-history-timeline/
+        publisher: 9to5Google
+        kind: press
+        published: 2024-11-20
+        archive: https://web.archive.org/web/20241226061139/https://9to5google.com/2024/11/20/google-maps-location-history-timeline/
+        quote: It will be deleted if users do not take action inside Google Maps for Android or iOS.
+      - url: https://9to5google.com/2024/12/11/google-maps-on-device-timeline/
+        publisher: 9to5Google
+        kind: press
+        published: 2024-12-11
+        archive: https://web.archive.org/web/20241228155119/https://9to5google.com/2024/12/11/google-maps-on-device-timeline/
+        quote: People receiving this notice today have until June 9 to follow the new set-up process.
+    added: 2026-12-03
+    updated: 2026-12-03
+    sources_checked: 2026-12-03
+    status_checked: 2026-12-03
