@@ -22,6 +22,100 @@ plans:
         listen as much as they want to thousands of Audible audiobooks, all for only $9.99 a month
 
 changes:
+  - id: orwell-books-deleted
+    date: 2009-07
+    date_kind: effective
+    category: bricked
+    title: Amazon deletes some bought Kindle copies of Orwell's 1984 and Animal Farm
+    question: When did Amazon delete 1984 from Kindles?
+    what_changed: >-
+      Amazon remotely deleted bought copies of George Orwell's 1984 and Animal Farm from Kindles in
+      July 2009, as Ars Technica reported on 17 July. Buyers got emails saying they'd been refunded,
+      and Amazon said a third party without the rights had added the books to its catalogue.
+    before: Bought copies of 1984 and Animal Farm on people's Kindles
+    after: Copies deleted, purchase refunded
+    user_impact: >-
+      People who'd bought those editions had them taken off their Kindles without warning, including
+      some they'd started reading, and got a refund instead.
+    company_said: >-
+      Amazon said the books had been added to its catalogue by a third party that didn't have the
+      rights to them, and that it was changing its systems so it wouldn't remove books from
+      customers' devices in these circumstances again.
+    severity: 4
+    status: reversed
+    reversed:
+      date: 2009-09
+      what: >-
+        After Jeff Bezos apologised on 23 July 2009, calling the deletion stupid and thoughtless,
+        Amazon emailed customers who'd lost 1984 offering to re-deliver it free with any annotations
+        they'd made, or a $30 gift certificate or cheque instead.
+      sources:
+        - url: https://techcrunch.com/2009/09/04/big-amazon-will-give-you-back-your-copies-if-1984-annotations-wont-be-sent-into-the-chute/
+          publisher: TechCrunch
+          kind: press
+          published: 2009-09-04
+          archive: https://web.archive.org/web/20120309051821/http://techcrunch.com/2009/09/04/big-amazon-will-give-you-back-your-copies-if-1984-annotations-wont-be-sent-into-the-chute/
+          quote: >-
+            As you were one of the customers impacted by the removal of “Nineteen Eighty-Four” from
+            your Kindle device in July of this year, we would like to offer you the option to have us
+            re-deliver this book to your Kindle along with any annotations you made.
+        - url: https://techcrunch.com/2009/09/04/big-amazon-will-give-you-back-your-copies-if-1984-annotations-wont-be-sent-into-the-chute/
+          publisher: TechCrunch
+          kind: press
+          published: 2009-09-04
+          archive: https://web.archive.org/web/20120309051821/http://techcrunch.com/2009/09/04/big-amazon-will-give-you-back-your-copies-if-1984-annotations-wont-be-sent-into-the-chute/
+          quote: >-
+            If you do not wish to have us re-deliver the book to your Kindle, you can instead choose
+            to receive an Amazon.com electronic gift certificate or check for $30.
+        - url: https://techcrunch.com/2009/07/23/amazons-bezos-apologizes-for-the-stupid-and-thoughtless-kindle-incident/
+          publisher: TechCrunch
+          kind: press
+          published: 2009-07-23
+          archive: https://web.archive.org/web/20090924082611/http://www.techcrunch.com/2009/07/23/amazons-bezos-apologizes-for-the-stupid-and-thoughtless-kindle-incident/
+          quote: >-
+            This is an apology for the way we previously handled illegally sold copies of 1984 and
+            other novels on Kindle. Our “solution” to the problem was stupid, thoughtless, and
+            painfully out of line with our principles.
+    related: [kindle/download-transfer-removed, playstation/studiocanal-removal-2022]
+    sources:
+      - url: https://arstechnica.com/tech-policy/news/2009/07/amazon-sold-pirated-books-raided-some-kindles.ars
+        publisher: Ars Technica
+        kind: press
+        published: 2009-07-17
+        archive: https://web.archive.org/web/20090720060850/http://arstechnica.com/tech-policy/news/2009/07/amazon-sold-pirated-books-raided-some-kindles.ars
+        quote: >-
+          Amazon.com shocked customers yesterday when it reached out to hundreds, if not thousands
+          of Kindles and simply deleted texts that users had not only purchased, but had started to
+          read.
+      - url: https://arstechnica.com/tech-policy/news/2009/07/amazon-sold-pirated-books-raided-some-kindles.ars
+        publisher: Ars Technica
+        kind: press
+        published: 2009-07-17
+        archive: https://web.archive.org/web/20090720060850/http://arstechnica.com/tech-policy/news/2009/07/amazon-sold-pirated-books-raided-some-kindles.ars
+        quote: >-
+          Sometime on Thursday, users had an eerie feeling that they were being watched, receiving
+          emails stating that their purchases were being refunded.
+      - url: https://arstechnica.com/tech-policy/news/2009/07/amazon-sold-pirated-books-raided-some-kindles.ars
+        publisher: Ars Technica
+        kind: press
+        published: 2009-07-17
+        archive: https://web.archive.org/web/20090720060850/http://arstechnica.com/tech-policy/news/2009/07/amazon-sold-pirated-books-raided-some-kindles.ars
+        quote: >-
+          These books were added to our catalog using our self-service platform by a third-party who
+          did not have the rights to the books.
+      - url: https://arstechnica.com/tech-policy/news/2009/07/amazon-sold-pirated-books-raided-some-kindles.ars
+        publisher: Ars Technica
+        kind: press
+        published: 2009-07-17
+        archive: https://web.archive.org/web/20090720060850/http://arstechnica.com/tech-policy/news/2009/07/amazon-sold-pirated-books-raided-some-kindles.ars
+        quote: >-
+          changing [Amazon's] systems so that in the future we will not remove books from customers'
+          devices in these circumstances.
+    added: 2026-12-03
+    updated: 2026-12-03
+    sources_checked: 2026-12-03
+    status_checked: 2026-12-03
+
   - id: unlimited-price-2023
     date: 2023-05-11
     date_kind: announced
