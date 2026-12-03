@@ -63,6 +63,11 @@
   url: https://news.adobe.com
   wikipedia: https://en.wikipedia.org/wiki/Adobe_Inc.
 
+- id: autodesk
+  name: Autodesk
+  url: https://www.autodesk.com
+  wikipedia: https://en.wikipedia.org/wiki/Autodesk
+
 - id: bungie
   name: Bungie
   url: https://www.bungie.net

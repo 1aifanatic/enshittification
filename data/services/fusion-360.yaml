@@ -1,0 +1,139 @@
+service: fusion-360
+name: Fusion 360
+company: autodesk
+url: https://www.autodesk.com/products/fusion-360/overview
+wikipedia: https://en.wikipedia.org/wiki/Autodesk_Fusion
+
+changes:
+  - id: personal-use-cuts
+    date: 2020-09-16
+    date_kind: announced
+    effective: 2020-10-01
+    category: paywall
+    title: Fusion 360's personal-use plan caps active documents at 10 and limits CAM and exports
+    what_changed: >-
+      On 16 September 2020 Autodesk said most cuts to Fusion 360 for personal use would start on 1
+      October, with 10 active documents at a time from January 2021. Other documents were kept
+      inactive until swapped in. Simulation, generative design, cloud rendering and extensions were
+      left out of the free plan, CAM lost automatic tool changes and 3+2, 4 and 5 axis milling,
+      rapid moves were limited to cutting feedrate, and drawings became single-sheet and print-only.
+      DWG and PDF exports were dropped, and IGES and SAT could only be downloaded from Fusion Team
+      until 19 January 2021. Autodesk dropped its plan to remove STEP export on 25 September, before
+      it took effect.
+    before: All documents active, with simulation, generative design and more export formats
+    after: 10 active documents at a time, no simulation or generative design, fewer export formats
+    user_impact: >-
+      Hobbyists on the free plan could edit only 10 documents at a time, swapping others in and out,
+      and lost simulation, 4 and 5 axis milling and automatic tool changes unless they paid for a
+      subscription.
+    company_said: >-
+      Autodesk said the changes would curb misuse of the free plan by commercial users and draw
+      clearer lines between personal and commercial use, and that it had aimed for as little
+      disruption as possible to most hobbyists.
+    severity: 3
+    status: in-force
+    sources:
+      - url: https://www.autodesk.com/products/fusion-360/blog/changes-to-fusion-360-for-personal-use/
+        publisher: Autodesk Fusion 360 Blog
+        kind: primary
+        published: 2020-09-16
+        archive: https://web.archive.org/web/20200916171017/https://www.autodesk.com/products/fusion-360/blog/changes-to-fusion-360-for-personal-use/
+        quote: >-
+          The 10 active document allowance will be in effect on January 19, 2021.
+      - url: https://www.autodesk.com/products/fusion-360/blog/changes-to-fusion-360-for-personal-use/
+        publisher: Autodesk Fusion 360 Blog
+        kind: primary
+        published: 2020-09-16
+        archive: https://web.archive.org/web/20200916171017/https://www.autodesk.com/products/fusion-360/blog/changes-to-fusion-360-for-personal-use/
+        quote: >-
+          We spent considerable time studying usage patterns and doing interviews with a wide
+          variety of hobbyists, with an end goal to have as little disruption as possible to the
+          vast majority of the hobbyist community.
+      - url: https://www.autodesk.com/products/fusion-360/blog/changes-to-fusion-360-for-personal-use/
+        publisher: Autodesk Fusion 360 Blog
+        kind: primary
+        published: 2020-09-16
+        archive: https://web.archive.org/web/20200916171017/https://www.autodesk.com/products/fusion-360/blog/changes-to-fusion-360-for-personal-use/
+        quote: >-
+          we will be defining clearer lines between what is available for Fusion 360 for personal
+          use versus the other offerings.
+      - url: https://www.autodesk.com/products/fusion-360/blog/changes-to-fusion-360-for-personal-use/
+        publisher: Autodesk Fusion 360 Blog
+        kind: primary
+        published: 2020-09-16
+        archive: https://web.archive.org/web/20200929172028/https://www.autodesk.com/products/fusion-360/blog/changes-to-fusion-360-for-personal-use/
+        quote: >-
+          Automatic tool change capability will not be available, and rapid feedrate are limited to
+          cutting feedrate.
+      - url: https://www.autodesk.com/products/fusion-360/blog/changes-to-fusion-360-for-personal-use/
+        publisher: Autodesk Fusion 360 Blog
+        kind: primary
+        published: 2020-09-16
+        archive: https://web.archive.org/web/20200929172028/https://www.autodesk.com/products/fusion-360/blog/changes-to-fusion-360-for-personal-use/
+        quote: >-
+          More advanced manufacturing functionality such as 3+2 axis, 4 axis, and 5 axis milling
+          will only be available in the paid subscription.
+      - url: https://www.autodesk.com/products/fusion-360/blog/changes-to-fusion-360-for-personal-use/
+        publisher: Autodesk Fusion 360 Blog
+        kind: primary
+        published: 2020-09-16
+        archive: https://web.archive.org/web/20200929172028/https://www.autodesk.com/products/fusion-360/blog/changes-to-fusion-360-for-personal-use/
+        quote: >-
+          When you reach your 10 document capacity, and you want to revisit an older design and open
+          it up, you can do so by deactivating an active document and activating the inactive one to
+          swap places with.
+      - url: https://www.autodesk.com/products/fusion-360/blog/changes-to-fusion-360-for-personal-use/
+        publisher: Autodesk Fusion 360 Blog
+        kind: primary
+        published: 2020-09-16
+        archive: https://web.archive.org/web/20200929172028/https://www.autodesk.com/products/fusion-360/blog/changes-to-fusion-360-for-personal-use/
+        quote: >-
+          This removal of STEP export was previously announced as part of the changes to curb misuse
+          of Fusion 360 for personal use by commercial users.
+      - url: https://www.autodesk.com/products/fusion-360/blog/changes-to-fusion-360-for-personal-use/
+        publisher: Autodesk Fusion 360 Blog
+        kind: primary
+        published: 2020-09-16
+        archive: https://web.archive.org/web/20200929172028/https://www.autodesk.com/products/fusion-360/blog/changes-to-fusion-360-for-personal-use/
+        quote: >-
+          UPDATE Sept. 25, 2020: STEP Export stays in Fusion 360 for personal use
+      - url: https://knowledge.autodesk.com/support/fusion-360/troubleshooting/caas/sfdcarticles/sfdcarticles/Fusion-360-Free-License-Changes.html
+        publisher: Autodesk Knowledge Network
+        kind: primary
+        published: 2020-09-28
+        archive: https://web.archive.org/web/20201112033748/https://knowledge.autodesk.com/support/fusion-360/troubleshooting/caas/sfdcarticles/sfdcarticles/Fusion-360-Free-License-Changes.html
+        quote: Simulation, Generative Design, Extensions, and cloud rendering are not included.
+      - url: https://knowledge.autodesk.com/support/fusion-360/troubleshooting/caas/sfdcarticles/sfdcarticles/Fusion-360-Free-License-Changes.html
+        publisher: Autodesk Knowledge Network
+        kind: primary
+        published: 2020-09-28
+        archive: https://web.archive.org/web/20201112033748/https://knowledge.autodesk.com/support/fusion-360/troubleshooting/caas/sfdcarticles/sfdcarticles/Fusion-360-Free-License-Changes.html
+        quote: >-
+          Export (download) of IGES and SAT from Fusion Team will be available until January 19th,
+          2021
+      - url: https://hackaday.com/2020/09/16/autodesk-announces-major-changes-to-fusion-360-personal-use-license-terms/
+        publisher: Hackaday
+        kind: press
+        published: 2020-09-16
+        archive: https://web.archive.org/web/20200918030412/https://hackaday.com/2020/09/16/autodesk-announces-major-changes-to-fusion-360-personal-use-license-terms/
+        quote: >-
+          Thankfully this still includes STL files but alas, DXF, DWG, PDF exports are all gone
+      - url: https://hackaday.com/2020/09/16/autodesk-announces-major-changes-to-fusion-360-personal-use-license-terms/
+        publisher: Hackaday
+        kind: press
+        published: 2020-09-16
+        archive: https://web.archive.org/web/20200918030412/https://hackaday.com/2020/09/16/autodesk-announces-major-changes-to-fusion-360-personal-use-license-terms/
+        quote: >-
+          2D drawings can now only be single sheet, and can only be printed or plotted
+      - url: https://hackaday.com/2020/09/16/autodesk-announces-major-changes-to-fusion-360-personal-use-license-terms/
+        publisher: Hackaday
+        kind: press
+        published: 2020-09-16
+        archive: https://web.archive.org/web/20200918030412/https://hackaday.com/2020/09/16/autodesk-announces-major-changes-to-fusion-360-personal-use-license-terms/
+        quote: >-
+          CAM support has been drastically cut back: no more multi-axis milling, probing, automatic
+          tool changes, or rapid feeds, but support for 2, 2.5, and 3 axis remains
+    added: 2026-12-03
+    updated: 2026-12-03
+    sources_checked: 2026-12-03
+    status_checked: 2026-12-03
