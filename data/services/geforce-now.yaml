@@ -1,0 +1,166 @@
+service: geforce-now
+name: GeForce Now
+company: nvidia
+url: https://www.nvidia.com/en-us/geforce-now/
+wikipedia: https://en.wikipedia.org/wiki/GeForce_Now
+
+changes:
+  - id: playtime-cap-new-members
+    date: 2025-01
+    date_kind: effective
+    category: paywall
+    title: GeForce Now caps new Performance and Ultimate members at 100 hours of play a month
+    question: When did GeForce Now add a 100-hour playtime limit?
+    what_changed: >-
+      GeForce Now started capping new Performance and Ultimate members at 100 hours of play a month
+      in January 2025, after Nvidia announced it in November 2024. Up to 15 unused hours roll over,
+      and extra 15-hour blocks cost $2.99 on Performance or $5.99 on Ultimate.
+    before: Unlimited playtime for paid members
+    after: 100 hours a month, then $2.99 or $5.99 for each extra 15 hours
+    user_impact: >-
+      People who joined Performance or Ultimate after 1 January 2025 and played more than 100 hours
+      a month had to buy more hours or drop to basic rigs without their premium benefits until their
+      playtime reset. Paid members as of 31 December 2024 kept unlimited playtime through 2025 as
+      long as their membership stayed uninterrupted and in good standing.
+    company_said: >-
+      Nvidia said the limit was there to keep providing exceptional quality and speed, and shorter
+      queue times, for Performance and Ultimate members, and that it comfortably accommodates 94% of
+      members.
+    severity: 1
+    status: in-force
+    related: [geforce-now/playtime-cap-everyone, xbox-game-pass/cloud-gaming-hour-limits]
+    sources:
+      - url: https://blogs.nvidia.com/blog/geforce-now-thursday-performance-membership/
+        publisher: NVIDIA Blog
+        kind: primary
+        published: 2024-11-07
+        archive: https://web.archive.org/web/20251228032346/https://blogs.nvidia.com/blog/geforce-now-thursday-performance-membership/
+        quote: >-
+          At the start of next year, GeForce NOW will roll out a 100-hour monthly playtime allowance
+          to continue providing exceptional quality and speed — as well as shorter queue times — for
+          Performance and Ultimate members.
+      - url: https://blogs.nvidia.com/blog/geforce-now-thursday-performance-membership/
+        publisher: NVIDIA Blog
+        kind: primary
+        published: 2024-11-07
+        archive: https://web.archive.org/web/20251228032346/https://blogs.nvidia.com/blog/geforce-now-thursday-performance-membership/
+        quote: >-
+          Up to 15 hours of unused playtime will automatically roll over to the next month for
+          members, and additional hours can be purchased at $2.99 for 15 additional hours of
+          Performance, or $5.99 for 15 additional Ultimate hours.
+      - url: https://blogs.nvidia.com/blog/geforce-now-thursday-performance-membership/
+        publisher: NVIDIA Blog
+        kind: primary
+        published: 2024-11-07
+        archive: https://web.archive.org/web/20251228032346/https://blogs.nvidia.com/blog/geforce-now-thursday-performance-membership/
+        quote: >-
+          GeForce NOW is offering active paid members as of Dec. 31, 2024, the ability to continue
+          with unlimited playtime for a full year until January 2026.
+      - url: https://blogs.nvidia.com/blog/geforce-now-thursday-performance-membership/
+        publisher: NVIDIA Blog
+        kind: primary
+        published: 2024-11-07
+        archive: https://web.archive.org/web/20251228032346/https://blogs.nvidia.com/blog/geforce-now-thursday-performance-membership/
+        quote: This ample limit comfortably accommodates 94% of members
+      - url: https://9to5google.com/2024/11/07/geforce-now-performance-tier/
+        publisher: 9to5Google
+        kind: press
+        published: 2024-11-07
+        archive: https://web.archive.org/web/20241107152234/https://9to5google.com/2024/11/07/geforce-now-performance-tier/
+        quote: >-
+          GeForce Now also noted that new users who sign up after January 1 for any tier, including
+          the new Performance membership, will see a monthly playtime max set at 100 hours.
+      - url: https://www.nvidia.com/en-us/geforce-now/faq/
+        publisher: NVIDIA
+        kind: primary
+        published: 2026-11-27
+        archive: https://web.archive.org/web/20261127035932/https://www.nvidia.com/en-us/geforce-now/faq/
+        quote: >-
+          Or continue playing with access to basic rigs and no access to other premium member
+          benefits until your playtime resets.
+    added: 2026-12-03
+    updated: 2026-12-03
+    sources_checked: 2026-12-03
+    status_checked: 2026-12-03
+
+  - id: playtime-cap-everyone
+    date: 2026-01
+    date_kind: effective
+    category: paywall
+    title: GeForce Now's 100-hour monthly cap reaches paid members who'd kept unlimited play
+    what_changed: >-
+      GeForce Now's 100-hour monthly cap reached its longer-standing Performance and Ultimate
+      members from their first billing date in 2026. Nvidia had said paid members as of 31 December
+      2024 would keep unlimited playtime until their first billing cycle on or after 1 January 2026,
+      and its FAQ later put the end at the first billing date after 15 January 2026 for unlimited
+      playtime from a subscription bought before then.
+    before: Unlimited playtime for paid members from before 2025
+    after: 100 hours a month, then $2.99 or $5.99 for each extra 15 hours
+    user_impact: >-
+      Paid members who'd kept unlimited playtime through 2025 and play more than 100 hours a month
+      have to buy more hours or drop to basic rigs without their premium benefits until their
+      playtime resets, though Nvidia said the cap would affect less than 6% of users. Founders
+      members keep unlimited playtime as long as their membership doesn't lapse.
+    company_said: >-
+      Nvidia said the limit was there to keep low to no queue times and a high-quality experience
+      every session, and that it would affect less than 6% of users.
+    severity: 2
+    status: in-force
+    related: [geforce-now/playtime-cap-new-members, xbox-game-pass/cloud-gaming-hour-limits]
+    sources:
+      - url: https://9to5google.com/2025/12/23/nvidia-geforce-now-100-hour-limit-2026/
+        publisher: 9to5Google
+        kind: press
+        published: 2025-12-23
+        archive: https://web.archive.org/web/20260101225434/https://9to5google.com/2025/12/23/nvidia-geforce-now-100-hour-limit-2026/
+        quote: >-
+          existing GeForce NOW paid members, as of December 31, 2024, will continue to
+          enjoy unlimited playtime until their first billing cycle on or after January 1,
+          2026
+      - url: https://9to5google.com/2025/12/23/nvidia-geforce-now-100-hour-limit-2026/
+        publisher: 9to5Google
+        kind: press
+        published: 2025-12-23
+        archive: https://web.archive.org/web/20260101225434/https://9to5google.com/2025/12/23/nvidia-geforce-now-100-hour-limit-2026/
+        quote: >-
+          To ensure customers continue to receive low to no queue times and a high-quality
+          experience every session, we have added a high monthly playtime max of 100 hours. This
+          change will impact less than 6% of users
+      - url: https://www.nvidia.com/en-us/geforce-now/faq/
+        publisher: NVIDIA
+        kind: primary
+        published: 2026-11-27
+        archive: https://web.archive.org/web/20261127035932/https://www.nvidia.com/en-us/geforce-now/faq/
+        quote: >-
+          If you are grandfathered into unlimited playtime from a subscription purchase prior to
+          January 15, 2026, unlimited playtime will continue until the first billing date after
+          January 15, 2026.
+      - url: https://www.nvidia.com/en-us/geforce-now/faq/
+        publisher: NVIDIA
+        kind: primary
+        published: 2026-11-27
+        archive: https://web.archive.org/web/20261127035932/https://www.nvidia.com/en-us/geforce-now/faq/
+        quote: >-
+          Performance and Ultimate members get 100 hours of monthly playtime. Up to 15
+          hours of unused playtime can be rolled over to the next month.
+      - url: https://9to5google.com/2025/12/23/nvidia-geforce-now-100-hour-limit-2026/
+        publisher: 9to5Google
+        kind: press
+        published: 2025-12-23
+        archive: https://web.archive.org/web/20260101225434/https://9to5google.com/2025/12/23/nvidia-geforce-now-100-hour-limit-2026/
+        quote: >-
+          Founders memberships have unlimited playtime hours for life, as long as there is
+          no lapse in their membership.
+      - url: https://blogs.nvidia.com/blog/geforce-now-thursday-performance-membership/
+        publisher: NVIDIA Blog
+        kind: primary
+        published: 2024-11-07
+        archive: https://web.archive.org/web/20251228032346/https://blogs.nvidia.com/blog/geforce-now-thursday-performance-membership/
+        quote: >-
+          Up to 15 hours of unused playtime will automatically roll over to the next month for
+          members, and additional hours can be purchased at $2.99 for 15 additional hours of
+          Performance, or $5.99 for 15 additional Ultimate hours.
+    added: 2026-12-03
+    updated: 2026-12-03
+    sources_checked: 2026-12-03
+    status_checked: 2026-12-03

@@ -143,6 +143,11 @@
   url: https://www.sony.com
   wikipedia: https://en.wikipedia.org/wiki/Sony
 
+- id: nvidia
+  name: Nvidia
+  url: https://www.nvidia.com
+  wikipedia: https://en.wikipedia.org/wiki/Nvidia
+
 - id: samsung
   name: Samsung
   url: https://www.samsung.com
