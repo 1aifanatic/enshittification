@@ -1,0 +1,131 @@
+service: geforce-experience
+name: GeForce Experience
+company: nvidia
+url: https://www.nvidia.com/en-us/geforce/geforce-experience/
+wikipedia: https://en.wikipedia.org/wiki/GeForce_Experience
+
+changes:
+  - id: login-required
+    date: 2016-09-07
+    date_kind: effective
+    category: lock-out
+    title: GeForce Experience 3.0 won't do anything until you log in with an account
+    question: When did GeForce Experience start requiring a login?
+    what_changed: >-
+      From GeForce Experience 3.0, rolled out to everyone on 7 September 2016, Nvidia's app wouldn't
+      do anything until you logged in. You could use an Nvidia, Google or Facebook account, and that
+      covered its game settings, recording and automatic driver updates. The drivers themselves never
+      needed an account: Nvidia kept them on its website, having backed off an earlier plan to make
+      the app the only route to them.
+    before: GeForce Experience didn't require an account
+    after: An Nvidia, Google or Facebook login before the app does anything
+    user_impact: >-
+      Anyone who installed the update had to make or link an account to keep using the app, or skip
+      it and download driver updates by hand. Nvidia said the data the app collected, including
+      installed games and game usage, was identifiable once you were signed into an Nvidia account.
+    company_said: >-
+      Nvidia told PCWorld "You can still get the drivers outside of GFE", and planned to give game
+      codes, beta access and hardware to members at random.
+    severity: 2
+    status: reversed
+    reversed:
+      date: 2024-11-12
+      what: >-
+        Nvidia released the Nvidia app on 12 November 2024 to replace GeForce Experience, saying the
+        move of its features was complete, with a login only needed to redeem bundles and rewards.
+        Its beta, out from 22 February 2024, had already dropped the login, with Nvidia saying "your
+        identity isn't essential to this experience". The login went away in the new app, not in
+        GeForce Experience.
+      sources:
+        - url: https://www.nvidia.com/en-us/geforce/news/nvidia-app-download-and-features/
+          publisher: NVIDIA
+          kind: primary
+          published: 2024-11-12
+          archive: https://web.archive.org/web/20241115093812/https://www.nvidia.com/en-us/geforce/news/nvidia-app-download-and-features/
+          quote: >-
+            The NVIDIA app incorporates many of the top features from GeForce Experience and RTX
+            Experience, includes an optional login to redeem bundles and rewards
+        - url: https://www.nvidia.com/en-us/geforce/news/nvidia-app-download-and-features/
+          publisher: NVIDIA
+          kind: primary
+          published: 2024-11-12
+          archive: https://web.archive.org/web/20241115093812/https://www.nvidia.com/en-us/geforce/news/nvidia-app-download-and-features/
+          quote: >-
+            With the official launch of NVIDIA app today, migration of GeForce Experience and NVIDIA
+            RTX Experience features is complete
+        - url: https://www.nvidia.com/en-us/geforce/news/nvidia-app-beta-download/
+          publisher: NVIDIA
+          kind: primary
+          published: 2024-02-22
+          archive: https://web.archive.org/web/20240301100928/https://www.nvidia.com/en-us/geforce/news/nvidia-app-beta-download/
+          quote: >-
+            This initial beta release incorporates many of the top features from our existing apps,
+            optimizes the user experience, includes an optional login to redeem bundles and rewards
+        - url: https://www.pcgamer.com/nvidias-new-desktop-app-doesnt-require-you-to-login-your-identity-isnt-essential-to-this-experience/
+          publisher: PC Gamer
+          kind: press
+          published: 2024-02-22
+          archive: https://web.archive.org/web/20240307010418/https://www.pcgamer.com/nvidias-new-desktop-app-doesnt-require-you-to-login-your-identity-isnt-essential-to-this-experience/
+          quote: >-
+            "Your identity isn't essential to this experience," an Nvidia spokesperson said of the
+            decision. Nvidia first introduced a mandatory login for the GeForce Experience app in 2016
+    related: [meta-quest/facebook-login-required, windows/windows-11-home-account]
+    sources:
+      - url: https://www.tomshardware.com/news/geforce-experience-3-beta-finished,32655.html
+        publisher: Tom's Hardware
+        kind: press
+        published: 2016-09-07
+        archive: https://web.archive.org/web/20160923074503/http://www.tomshardware.com/news/geforce-experience-3-beta-finished,32655.html
+        quote: >-
+          Once you install the update, a login prompt is the first thing you’ll notice. Nvidia has
+          moved to a user account model for GeForce Experience. The software won’t allow you to do
+          anything until you provide credentials.
+      - url: https://www.tomshardware.com/news/geforce-experience-3-beta-finished,32655.html
+        publisher: Tom's Hardware
+        kind: press
+        published: 2016-09-07
+        archive: https://web.archive.org/web/20160923074503/http://www.tomshardware.com/news/geforce-experience-3-beta-finished,32655.html
+        quote: >-
+          If you don’t want to log in, you can skip GeForce Experience, but you’ll have to download
+          your driver updates manually, and you’ll miss out on the giveaways--Nvidia plans to give out
+          beta access to games, final release game codes, and hardware out to members at random.
+      - url: https://www.pcworld.com/article/416353/nvidias-faster-better-geforce-experience-30-launches-with-mandatory-registration.html
+        publisher: PCWorld
+        kind: press
+        published: 2016-09-08
+        archive: https://web.archive.org/web/20221001140940/https://www.pcworld.com/article/416353/nvidias-faster-better-geforce-experience-30-launches-with-mandatory-registration.html
+        quote: >-
+          Nvidia’s now forcing you to log in to use GeForce Experience, via Facebook, Google, or an
+          Nvidia account tied to your email address.
+      - url: https://www.pcworld.com/article/416353/nvidias-faster-better-geforce-experience-30-launches-with-mandatory-registration.html
+        publisher: PCWorld
+        kind: press
+        published: 2016-09-08
+        archive: https://web.archive.org/web/20221001140940/https://www.pcworld.com/article/416353/nvidias-faster-better-geforce-experience-30-launches-with-mandatory-registration.html
+        quote: >-
+          When asked if there are plans to do so in the future, an Nvidia spokesperson said, “You can
+          still get the drivers outside of GFE.”
+      - url: https://www.anandtech.com/show/10661/nvidia-geforce-experience-30
+        publisher: AnandTech
+        kind: press
+        published: 2016-09-08
+        archive: https://web.archive.org/web/20161001141527/http://www.anandtech.com:80/show/10661/nvidia-geforce-experience-30
+        quote: >-
+          In their original plan, NVIDIA intended to make GeForce Experience the one true portal to
+          driver releases, making registeration a de facto requirement to get NVIDIA's frequent driver
+          releases. Instead, NVIDIA has still opted to require a sign on for GeForce Experience, but
+          has backed off on the driver portal aspect.
+      - url: https://www.nvidia.com/en-us/geforce/geforce-experience/faq/
+        publisher: NVIDIA
+        kind: primary
+        published: 2017-07-12
+        archive: https://web.archive.org/web/20170712222210/https://www.nvidia.com/en-us/geforce/geforce-experience/faq/
+        quote: >-
+          The application collects data needed to recommend the correct driver update and optimal
+          settings, including hardware configuration, operating system, language, installed games,
+          game settings, game usage, game performance, and current driver version. If a user is
+          signed into an NVIDIA account, the data is identifiable.
+    added: 2026-12-03
+    updated: 2026-12-03
+    sources_checked: 2026-12-03
+    status_checked: 2026-12-03
