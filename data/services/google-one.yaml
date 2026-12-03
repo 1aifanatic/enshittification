@@ -1,0 +1,96 @@
+service: google-one
+name: Google One
+company: google
+url: https://one.google.com
+wikipedia: https://en.wikipedia.org/wiki/Google_One
+
+changes:
+  - id: vpn-discontinued
+    date: 2024-06-20
+    date_kind: effective
+    category: removed-feature
+    title: Google shuts down the VPN that came with Google One
+    question: When did Google One's VPN shut down?
+    what_changed: >-
+      Google discontinued VPN by Google One from 20 June 2024, after announcing it in April, and
+      9to5Google found it had stopped connecting by 21 June. It had been available on all Google One
+      plans since March 2023, in the Android and iOS apps and on Mac and Windows. Google pointed
+      people to Google Fi's VPN, the built-in VPN on Pixel 7 and newer, and other VPNs.
+    before: A VPN available on all Google One plans
+    after: No Google One VPN, though Google Fi's and the Pixel's built-in VPN carried on
+    user_impact: >-
+      Google One subscribers who used the VPN needed another one, unless they had a Pixel 7 or newer
+      or Google Fi.
+    company_said: >-
+      Google told 9to5Google it was discontinuing the VPN because people simply weren't using it, so
+      it could support more in-demand features.
+    severity: 1
+    status: in-force
+    sources:
+      - url: https://support.google.com/googleone/answer/14806901
+        publisher: Google One Help
+        kind: primary
+        published: 2024-04-16
+        archive: https://web.archive.org/web/20240826074137/https://support.google.com/googleone/answer/14806901
+        quote: >-
+          Starting June 20, 2024, VPN by Google One will be discontinued.
+      - url: https://support.google.com/googleone/answer/14806901
+        publisher: Google One Help
+        kind: primary
+        published: 2024-04-16
+        archive: https://web.archive.org/web/20240826074137/https://support.google.com/googleone/answer/14806901
+        quote: >-
+          As part of their system settings, Pixel 8 and newer devices offer a built-in VPN.
+      - url: https://support.google.com/googleone/answer/14806901
+        publisher: Google One Help
+        kind: primary
+        published: 2024-04-16
+        archive: https://web.archive.org/web/20240826074137/https://support.google.com/googleone/answer/14806901
+        quote: >-
+          As part of its phone plans, Google Fi Wireless offers a VPN.
+      - url: https://support.google.com/googleone/answer/14806901
+        publisher: Google One Help
+        kind: primary
+        published: 2024-04-16
+        archive: https://web.archive.org/web/20240826074137/https://support.google.com/googleone/answer/14806901
+        quote: >-
+          Through a system update in June 2024, Pixel enables VPN by Google, a built-in VPN, for Pixel 7, 7 Pro, 7a, and Fold.
+      - url: https://9to5google.com/2024/04/11/google-one-vpn-discontinued/
+        publisher: 9to5Google
+        kind: press
+        published: 2024-04-11
+        archive: https://web.archive.org/web/20240412001401/https://9to5google.com/2024/04/11/google-one-vpn-discontinued/
+        quote: >-
+          It originally required a $9.99 per month Premium plan, but was brought down to the $1.99/mo offering in March of 2023 .
+      - url: https://9to5google.com/2024/04/11/google-one-vpn-discontinued/
+        publisher: 9to5Google
+        kind: press
+        published: 2024-04-11
+        archive: https://web.archive.org/web/20240412001401/https://9to5google.com/2024/04/11/google-one-vpn-discontinued/
+        quote: >-
+          At the moment, this VPN is available in the Google One apps for Android and iOS, while Mac and Windows clients are also available.
+      - url: https://9to5google.com/2024/04/11/google-one-vpn-discontinued/
+        publisher: 9to5Google
+        kind: press
+        published: 2024-04-11
+        archive: https://web.archive.org/web/20240412001401/https://9to5google.com/2024/04/11/google-one-vpn-discontinued/
+        quote: >-
+          Google is now "discontinuing the VPN feature as [they] found people simply weren't using it." The company tells 9to5Google that the deprecation will let the team "refocus" and "support more in-demand features with Google One."
+      - url: https://9to5google.com/2024/06/21/vpn-by-google-one-shutdown/
+        publisher: 9to5Google
+        kind: press
+        published: 2024-06-21
+        archive: https://web.archive.org/web/20240621204423/https://9to5google.com/2024/06/21/vpn-by-google-one-shutdown/
+        quote: >-
+          As announced in April , users no longer have access to VPN by Google One today.
+      - url: https://9to5google.com/2024/06/21/vpn-by-google-one-shutdown/
+        publisher: 9to5Google
+        kind: press
+        published: 2024-06-21
+        archive: https://web.archive.org/web/20240621204423/https://9to5google.com/2024/06/21/vpn-by-google-one-shutdown/
+        quote: >-
+          As of 12 p.m. PT on June 21, VPN by Google One no longer connects.
+    added: 2026-12-03
+    updated: 2026-12-03
+    sources_checked: 2026-12-03
+    status_checked: 2026-12-03
