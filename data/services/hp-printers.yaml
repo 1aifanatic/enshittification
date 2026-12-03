@@ -5,6 +5,191 @@ url: https://www.hp.com/us-en/printers.html
 crw: https://consumerrights.wiki/w/HP
 
 changes:
+  - id: dynamic-security-2016
+    date: 2016-09
+    date_kind: effective
+    category: lock-out
+    title: Some HP OfficeJet printers start rejecting third-party ink cartridges after an update
+    what_changed: >-
+      In September 2016 some HP OfficeJet printers started rejecting third-party cartridges with
+      cloned chips after an update, even ones that had worked before. HP said the firmware update
+      included a dynamic security feature, and The Register listed affected models including the
+      OfficeJet Pro 8610 and 8620.
+    before: Third-party cartridges with cloned chips worked
+    after: Rejected after the firmware update
+    user_impact: >-
+      Owners using some third-party cartridges were told they were damaged and found themselves
+      unable to print with them.
+    company_said: >-
+      HP said the authentication was there to protect customers from counterfeit and third-party
+      cartridges without an original HP security chip that infringe on its IP.
+    severity: 3
+    status: reversed
+    reversed:
+      date: 2016-09-28
+      what: >-
+        HP apologised on 28 September 2016 and said it would issue an optional firmware update that
+        removes the dynamic security feature, and its post, updated on 12 October, said the update
+        was out. It said it would keep using authentication methods that may stop some third-party
+        supplies working.
+      sources:
+        - url: https://www.hp.com/us-en/newsroom/blogs/2016/dedicated-to-the-best-printing-experience.html
+          publisher: HP Newsroom
+          kind: primary
+          published: 2016-09-28
+          archive: https://web.archive.org/web/20261113161752/https://www.hp.com/us-en/newsroom/blogs/2016/dedicated-to-the-best-printing-experience.html
+          quote: >-
+            As a remedy for the small number of affected customers, we have issued an optional
+            firmware update that removes the dynamic security feature.
+        - url: https://www.hp.com/us-en/newsroom/blogs/2016/dedicated-to-the-best-printing-experience.html
+          publisher: HP Newsroom
+          kind: primary
+          published: 2016-09-28
+          archive: https://web.archive.org/web/20261113161752/https://www.hp.com/us-en/newsroom/blogs/2016/dedicated-to-the-best-printing-experience.html
+          quote: >-
+            This post was updated Oct. 12, 2016 to include information about the availability of the
+            firmware update.
+        - url: https://www.hp.com/us-en/newsroom/blogs/2016/dedicated-to-the-best-printing-experience.html
+          publisher: HP Newsroom
+          kind: primary
+          published: 2016-09-28
+          archive: https://web.archive.org/web/20261113161752/https://www.hp.com/us-en/newsroom/blogs/2016/dedicated-to-the-best-printing-experience.html
+          quote: >-
+            including authentication methods that may prevent some third-party supplies from working
+        - url: https://www.pcworld.com/article/3125645/printers/hp-rethinks-its-ink-policy-allowing-third-party-ink-again.html
+          publisher: PCWorld
+          kind: press
+          published: 2016-09-28
+          archive: https://web.archive.org/web/20160930093617/http://www.pcworld.com/article/3125645/printers/hp-rethinks-its-ink-policy-allowing-third-party-ink-again.html
+          quote: >-
+            HP said Thursday it will issue an optional firmware update that will allow customers
+            with certain inkjet printers to use third-party cartridges again
+    sources:
+      - url: https://www.hp.com/us-en/newsroom/blogs/2016/dedicated-to-the-best-printing-experience.html
+        publisher: HP Newsroom
+        kind: primary
+        published: 2016-09-28
+        archive: https://web.archive.org/web/20261113161752/https://www.hp.com/us-en/newsroom/blogs/2016/dedicated-to-the-best-printing-experience.html
+        quote: >-
+          The most recent firmware update included a dynamic security feature that prevented some
+          untested third-party cartridges that use cloned security chips from working, even if they
+          had previously functioned.
+      - url: https://www.hp.com/us-en/newsroom/blogs/2016/dedicated-to-the-best-printing-experience.html
+        publisher: HP Newsroom
+        kind: primary
+        published: 2016-09-28
+        archive: https://web.archive.org/web/20261113161752/https://www.hp.com/us-en/newsroom/blogs/2016/dedicated-to-the-best-printing-experience.html
+        quote: >-
+          We updated a cartridge authentication procedure in select models of HP office inkjet
+          printers to ensure the best consumer experience and protect them from counterfeit and
+          third-party ink cartridges that do not contain an original HP security chip and that
+          infringe on our IP.
+      - url: https://www.theregister.co.uk/2016/09/19/hp_ink_stink/
+        publisher: The Register
+        kind: press
+        published: 2016-09-19
+        archive: https://web.archive.org/web/20160921184125/http://www.theregister.co.uk/2016/09/19/hp_ink_stink/
+        quote: >-
+          the Officejet Pro 6830, 8610, 8615, 8620, 8625, 8630, 8640, 8660, x451dn, x451dw,
+          x476dn, x476dw, x551dw, and x576dw
+      - url: https://www.theregister.co.uk/2016/09/19/hp_ink_stink/
+        publisher: The Register
+        kind: press
+        published: 2016-09-19
+        archive: https://web.archive.org/web/20160921184125/http://www.theregister.co.uk/2016/09/19/hp_ink_stink/
+        quote: >-
+          which had previously been working fine – is "damaged" and needs to be replaced with a new,
+          HP-branded unit
+      - url: https://fortune.com/2016/09/29/hp-printer-ink/
+        publisher: Fortune
+        kind: press
+        published: 2016-09-29
+        archive: https://web.archive.org/web/20160930165938/http://fortune.com/2016/09/29/hp-printer-ink/
+        quote: Customers suddenly found themselves unable to print
+    added: 2026-12-03
+    updated: 2026-12-03
+    sources_checked: 2026-12-03
+    status_checked: 2026-12-03
+
+  - id: instant-ink-free-plan-end
+    date: 2020-12-03
+    date_kind: reported
+    category: paywall
+    title: HP ends Instant Ink's free plan and charges 99 cents for the first 15 pages
+    what_changed: >-
+      Consumer Reports reported on 3 December 2020 that HP was ending the Instant Ink plan that gave
+      subscribers their first 15 pages free every month. HP was charging 99 cents for those 15
+      pages, a benefit it had advertised as "free for life".
+    before: 15 pages a month free
+    after: 99 cents for the first 15 pages
+    user_impact: >-
+      Subscribers on the free plan were to start paying 99 cents for the 15 pages a month that had
+      been free.
+    company_said: >-
+      HP said it regularly reviews pricing, and that its new plans ended the free option while
+      allowing more roll-over flexibility, options and benefits.
+    severity: 3
+    status: reversed
+    reversed:
+      date: 2020-12-15
+      what: >-
+        HP said on 15 December 2020 that after listening to customers' feedback it had reinstated
+        the no-monthly-fee plan for eligible customers.
+      sources:
+        - url: https://www.hp.com/us-en/newsroom/blogs/2020/hp-update-on-instant-ink-pricing.html
+          publisher: HP Newsroom
+          kind: primary
+          published: 2020-12-15
+          archive: https://web.archive.org/web/20260113224328/https://www.hp.com/us-en/newsroom/blogs/2020/hp-update-on-instant-ink-pricing.html
+          quote: >-
+            After listening to their feedback we have reinstated the no-monthly-fee plan for
+            eligible customers.
+    regions: [US]
+    sources:
+      - url: https://www.hp.com/us-en/newsroom/blogs/2020/hp-update-on-instant-ink-pricing.html
+        publisher: HP Newsroom
+        kind: primary
+        published: 2020-12-15
+        archive: https://web.archive.org/web/20260113224328/https://www.hp.com/us-en/newsroom/blogs/2020/hp-update-on-instant-ink-pricing.html
+        quote: >-
+          We previously notified Instant Ink customers their plans would be changing, including no
+          longer offering the 15-page free plan.
+      - url: https://www.consumerreports.org/printers/hp-ends-free-ink-for-life/
+        publisher: Consumer Reports
+        kind: press
+        published: 2020-12-03
+        archive: https://web.archive.org/web/20201204182938/https://www.consumerreports.org/printers/hp-ends-free-ink-for-life/
+        quote: >-
+          HP is ending its 3-year-old policy of giving Instant Ink subscribers the first 15 pages
+          free every month, a benefit that was previously advertised as "free for life."
+      - url: https://www.consumerreports.org/printers/hp-ends-free-ink-for-life/
+        publisher: Consumer Reports
+        kind: press
+        published: 2020-12-03
+        archive: https://web.archive.org/web/20201204182938/https://www.consumerreports.org/printers/hp-ends-free-ink-for-life/
+        quote: >-
+          As of Friday, the company is charging 99 cents for the first 15 pages printed on HP
+          printers
+      - url: https://www.consumerreports.org/printers/hp-ends-free-ink-for-life/
+        publisher: Consumer Reports
+        kind: press
+        published: 2020-12-03
+        archive: https://web.archive.org/web/20201204182938/https://www.consumerreports.org/printers/hp-ends-free-ink-for-life/
+        quote: I bought this printer because of the free printing feature.
+      - url: https://www.consumerreports.org/printers/hp-ends-free-ink-for-life/
+        publisher: Consumer Reports
+        kind: press
+        published: 2020-12-03
+        archive: https://web.archive.org/web/20201204182938/https://www.consumerreports.org/printers/hp-ends-free-ink-for-life/
+        quote: >-
+          HP regularly reviews pricing and makes adjustments based on a variety of factors. Our
+          updated Instant Ink subscription pricing plans include ending the free printing plan
+          option while allowing for more roll-over flexibility, options, and benefits.
+    added: 2026-12-03
+    updated: 2026-12-03
+    sources_checked: 2026-12-03
+    status_checked: 2026-12-03
+
   - id: dynamic-security-2023
     date: 2023-03-09
     date_kind: reported
