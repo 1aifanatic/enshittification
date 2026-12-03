@@ -131,6 +131,115 @@ changes:
     sources_checked: 2026-11-19
     status_checked: 2026-11-19
 
+  - id: upgrade-prompt-red-x
+    date: 2016-05
+    date_kind: reported
+    category: ads
+    title: Closing the Get Windows 10 pop-up with the red X leaves the upgrade scheduled
+    what_changed: >-
+      By May 2016 closing the Get Windows 10 pop-up on Windows 7 and 8.1 PCs with the red X left the
+      upgrade to Windows 10 scheduled. Microsoft's support page said that after clicking OK or the
+      red X, the PC would upgrade at the scheduled time unless people cancelled it.
+    before: The red X closed the pop-up
+    after: The red X left the upgrade scheduled
+    user_impact: >-
+      People on Windows 7 and 8.1 who closed the pop-up with the red X still had their PC scheduled
+      to upgrade to Windows 10, unless they cancelled it.
+    company_said: >-
+      Microsoft said it wanted to help people upgrade to the best version of Windows before the free
+      offer ended on 29 July, and that customers could choose to accept or decline it.
+    severity: 2
+    status: reversed
+    reversed:
+      date: 2016-06-28
+      what: >-
+        Microsoft said on 28 June 2016 that it would roll out a new prompt that week with options to
+        upgrade now, choose a time or decline the free offer, and that the red X would dismiss it. By
+        8 July its support page said clicking the red X on the new prompt closes the screen with no
+        further action needed, though some people might still get the old one until it reached them.
+      sources:
+        - url: https://www.theregister.co.uk/2016/06/29/microsoft_removes_updatebydismissal_win10_policy/
+          publisher: The Register
+          kind: press
+          published: 2016-06-29
+          archive: https://web.archive.org/web/20160630202306/http://www.theregister.co.uk/2016/06/29/microsoft_removes_updatebydismissal_win10_policy/
+          quote: >-
+            If the red-X is selected on this new dialog, it will dismiss the dialog box and we will
+            notify the device again in a few days.
+        - url: https://www.engadget.com/2016/06/28/microsoft-revamps-pushy-windows-10-upgrade-process/
+          publisher: Engadget
+          kind: press
+          published: 2016-06-28
+          archive: https://web.archive.org/web/20160629040700/https://www.engadget.com/2016/06/28/microsoft-revamps-pushy-windows-10-upgrade-process/
+          quote: >-
+            this week, we'll roll out a new upgrade experience with clear options to upgrade now,
+            schedule a time, or decline the free offer.
+        - url: https://support.microsoft.com/en-us/kb/3095675
+          publisher: Microsoft Support
+          kind: primary
+          published: 2016-07-08
+          archive: https://web.archive.org/web/20160708142736/https://support.microsoft.com/en-us/kb/3095675
+          quote: >-
+            If you click on the red "X", the screen will close and no further action is needed.
+        - url: https://support.microsoft.com/en-us/kb/3095675
+          publisher: Microsoft Support
+          kind: primary
+          published: 2016-07-08
+          archive: https://web.archive.org/web/20160708142736/https://support.microsoft.com/en-us/kb/3095675
+          quote: >-
+            some customers may instead receive a notification that shows that your PC is already
+            scheduled to upgrade to Windows 10
+    sources:
+      - url: https://support.microsoft.com/en-us/kb/3095675
+        publisher: Microsoft Support
+        kind: primary
+        published: 2016-05-16
+        archive: https://web.archive.org/web/20160516232615/https://support.microsoft.com/en-us/kb/3095675
+        quote: >-
+          If you click on OK or on the red "X", you're all set for the upgrade and there is nothing
+          further to do. When you close this pop up, your PC will upgrade at the scheduled time.
+      - url: https://support.microsoft.com/en-us/kb/3095675
+        publisher: Microsoft Support
+        kind: primary
+        published: 2016-05-16
+        archive: https://web.archive.org/web/20160516232615/https://support.microsoft.com/en-us/kb/3095675
+        quote: >-
+          This notification means your Windows 10 upgrade will occur at the time indicated, unless
+          you select either Upgrade now or "Click here to change upgrade schedule or cancel scheduled
+          upgrade".
+      - url: https://www.bbc.co.uk/news/technology-36367221
+        publisher: BBC News
+        kind: press
+        published: 2016-05-24
+        archive: https://web.archive.org/web/20160524222011/http://www.bbc.co.uk/news/technology-36367221
+        quote: >-
+          Clicking the red cross on the right hand corner of the pop-up box now activates the upgrade
+          instead of closing the box.
+      - url: https://www.bbc.co.uk/news/technology-36367221
+        publisher: BBC News
+        kind: press
+        published: 2016-05-24
+        archive: https://web.archive.org/web/20160524222011/http://www.bbc.co.uk/news/technology-36367221
+        quote: This means dismissing the box does not dismiss the update.
+      - url: https://www.bbc.co.uk/news/technology-36367221
+        publisher: BBC News
+        kind: press
+        published: 2016-05-24
+        archive: https://web.archive.org/web/20160524222011/http://www.bbc.co.uk/news/technology-36367221
+        quote: >-
+          With the free Windows 10 upgrade offer ending on 29 July, we want to help people upgrade to
+          the best version of Windows.
+      - url: https://www.bbc.co.uk/news/technology-36367221
+        publisher: BBC News
+        kind: press
+        published: 2016-05-24
+        archive: https://web.archive.org/web/20160524222011/http://www.bbc.co.uk/news/technology-36367221
+        quote: Customers can choose to accept or decline the Windows 10 upgrade.
+    added: 2026-12-03
+    updated: 2026-12-03
+    sources_checked: 2026-12-03
+    status_checked: 2026-12-03
+
   - id: file-explorer-onedrive-ads
     date: 2017-03-09
     date_kind: reported
