@@ -1,0 +1,102 @@
+service: family-hub
+name: Samsung Family Hub
+company: samsung
+url: https://www.samsung.com/us/explore/family-hub-refrigerator/overview/
+
+changes:
+  - id: cover-screen-ads
+    date: 2025-09-18
+    date_kind: announced
+    category: ads
+    title: Samsung puts ads on the screens of Family Hub fridges in the US
+    what_changed: >-
+      Samsung confirmed on 18 September 2025 that it was piloting ads on the door screens of some
+      Family Hub fridges in the US. They came in an update with Terms of Service and a Privacy
+      Notice, and Samsung's October post said they sit in a widget on some Cover screen themes, with
+      a setting to turn them off.
+    before: No ads on the fridge's screen
+    after: Ads on some Cover screen themes unless turned off
+    user_impact: >-
+      Owners of some Family Hub fridges, which Samsung sells from $1,800 in the US, can get ads on the
+      door screen when it's idle, unless they turn them off or switch to the Art or Album themes.
+    company_said: >-
+      Samsung said the pilot was part of its efforts to strengthen the value of its appliances, and
+      that the ads are contextual or non-personal with no personal information collected.
+    severity: 1
+    status: test
+    regions: [US]
+    sources:
+      - url: https://news.samsung.com/us/samsung-family-hub-2025-update-elevates-smart-home-ecosystem/
+        publisher: Samsung Newsroom
+        kind: primary
+        published: 2025-10-27
+        archive: https://web.archive.org/web/20251029014513/https://news.samsung.com/us/samsung-family-hub-2025-update-elevates-smart-home-ecosystem
+        quote: >-
+          The widget will display useful day-to-day information such as news, calendar and weather
+          forecasts, along with curated advertisements.
+      - url: https://news.samsung.com/us/samsung-family-hub-2025-update-elevates-smart-home-ecosystem/
+        publisher: Samsung Newsroom
+        kind: primary
+        published: 2025-10-27
+        archive: https://web.archive.org/web/20251029014513/https://news.samsung.com/us/samsung-family-hub-2025-update-elevates-smart-home-ecosystem
+        quote: >-
+          owners will have the option to turn off Cover screen ads in the Advertisements tab of the
+          Settings menu.
+      - url: https://news.samsung.com/us/samsung-family-hub-2025-update-elevates-smart-home-ecosystem/
+        publisher: Samsung Newsroom
+        kind: primary
+        published: 2025-10-27
+        archive: https://web.archive.org/web/20251029014513/https://news.samsung.com/us/samsung-family-hub-2025-update-elevates-smart-home-ecosystem
+        quote: Advertising will not appear when Cover screen displays Art or Album themes.
+      - url: https://news.samsung.com/us/samsung-family-hub-2025-update-elevates-smart-home-ecosystem/
+        publisher: Samsung Newsroom
+        kind: primary
+        published: 2025-10-27
+        archive: https://web.archive.org/web/20251029014513/https://news.samsung.com/us/samsung-family-hub-2025-update-elevates-smart-home-ecosystem
+        quote: >-
+          Ads on Family Hub Cover screens will serve contextual or non-personal ads. Family Hub
+          devices are not collectiong personal information or tracking consumers.
+      - url: https://www.androidauthority.com/samsung-confirms-smart-refrigerator-ads-are-coming-3598848/
+        publisher: Android Authority
+        kind: press
+        published: 2025-09-18
+        archive: https://web.archive.org/web/20250918163531/https://www.androidauthority.com/samsung-confirms-smart-refrigerator-ads-are-coming-3598848/
+        quote: >-
+          As part of our ongoing efforts to strengthen that value, we are conducting a pilot program
+          to offer promotions and curated advertisements on certain Samsung Family Hub refrigerator
+          models in the U.S. market.
+      - url: https://www.androidauthority.com/samsung-confirms-smart-refrigerator-ads-are-coming-3598848/
+        publisher: Android Authority
+        kind: press
+        published: 2025-09-18
+        archive: https://web.archive.org/web/20250918163531/https://www.androidauthority.com/samsung-confirms-smart-refrigerator-ads-are-coming-3598848/
+        quote: >-
+          Family Hub refrigerators in the U.S. will receive an over-the-network (OTN) software update
+          with Terms of Service (T&C) and Privacy Notice (PN).
+      - url: https://www.androidauthority.com/samsung-confirms-smart-refrigerator-ads-are-coming-3598848/
+        publisher: Android Authority
+        kind: press
+        published: 2025-09-18
+        archive: https://web.archive.org/web/20250918163531/https://www.androidauthority.com/samsung-confirms-smart-refrigerator-ads-are-coming-3598848/
+        quote: >-
+          Samsung's current Family Hub-equipped lineup in the US starts at $1,800 and goes all the
+          way up to $3,500.
+      - url: https://www.androidauthority.com/samsung-confirms-smart-refrigerator-ads-are-coming-3598848/
+        publisher: Android Authority
+        kind: press
+        published: 2025-09-18
+        archive: https://web.archive.org/web/20250918163531/https://www.androidauthority.com/samsung-confirms-smart-refrigerator-ads-are-coming-3598848/
+        quote: >-
+          on certain Cover Screens when the Family Hub screen (i.e., the door display) is idle
+      - url: https://www.samsung.com/us/support/answer/ANS10007562/
+        publisher: Samsung Support
+        kind: primary
+        published: 2025-11-06
+        archive: https://web.archive.org/web/20251106105529/https://www.samsung.com/us/support/answer/ANS10007562/
+        quote: >-
+          The most recent Family Hub software is capable of displaying ads on the Family Hub panel,
+          specifically on the cover screen.
+    added: 2026-12-03
+    updated: 2026-12-03
+    sources_checked: 2026-12-03
+    status_checked: 2026-12-03
