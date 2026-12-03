@@ -1,0 +1,261 @@
+service: apple-tv
+name: Apple TV
+company: apple
+url: https://tv.apple.com
+crw: https://consumerrights.wiki/w/Apple_TV%2B
+wikipedia: https://en.wikipedia.org/wiki/Apple_TV_(streaming_service)
+
+plans:
+  - id: monthly-us
+    name: Apple TV (monthly), was Apple TV+
+    region: US
+    currency: USD
+    billing: month
+    since: 2019-11-01
+    price: 4.99
+    source:
+      url: https://www.apple.com/newsroom/2019/09/apple-tv-launches-november-1-featuring-originals-from-the-worlds-greatest-storytellers/
+      publisher: Apple Newsroom
+      kind: primary
+      published: 2019-09-10
+      archive: https://web.archive.org/web/20190910180804/https://www.apple.com/newsroom/2019/09/apple-tv-launches-november-1-featuring-originals-from-the-worlds-greatest-storytellers/
+      quote: >-
+        Apple TV+ will be available on the Apple TV app for $4.99 (US) per month with a seven-day
+        free trial starting November 1
+
+  - id: annual-us
+    name: Apple TV (annual), was Apple TV+
+    region: US
+    currency: USD
+    billing: year
+    since: 2019-11-01
+    price: 49.99
+    source:
+      url: https://9to5mac.com/2019/10/31/apple-tv-plus-now-live/
+      publisher: 9to5Mac
+      kind: press
+      published: 2019-10-31
+      archive: https://web.archive.org/web/20191102154352/https://9to5mac.com/2019/10/31/apple-tv-plus-now-live/
+      quote: >-
+        One surprise of the launch today is that you can get Apple TV+ on a yearly plan for $49.99,
+        and get 12 months for the price of 10.
+
+changes:
+  - id: price-2022
+    date: 2022-10-24
+    date_kind: announced
+    category: price-rise
+    title: Apple TV+ goes from $4.99 to $6.99 a month in the US, its first rise
+    what_changed: >-
+      Apple TV+ went from $4.99 to $6.99 a month and from $49.99 to $69 a year in the US on 24
+      October 2022, its first rise since it launched in 2019. Apple Music and Apple One went up the
+      same day.
+    before: $4.99 a month or $49.99 a year
+    after: $6.99 a month or $69 a year
+    user_impact: >-
+      New US subscribers paid it from 24 October 2022, and Apple told existing ones when their
+      subscription renewed.
+    company_said: >-
+      Apple said it launched Apple TV+ at a very low price because it started with just a few shows
+      and movies, and that it now had an extensive selection.
+    severity: 2
+    status: in-force
+    regions: [US]
+    prices:
+      - { plan: monthly-us, from: 4.99, to: 6.99 }
+      - { plan: annual-us, from: 49.99, to: 69 }
+    sources:
+      - url: https://9to5mac.com/2022/10/24/apple-music-tv-prices-going-up/
+        publisher: 9to5Mac
+        kind: press
+        published: 2022-10-24
+        archive: https://web.archive.org/web/20221024160101/https://9to5mac.com/2022/10/24/apple-music-tv-prices-going-up/
+        quote: >-
+          We introduced Apple TV+ at a very low price because we started with just a few shows and
+          movies. Three years later, Apple TV+ is home to an extensive selection
+      - url: https://9to5mac.com/2022/10/24/apple-music-tv-prices-going-up/
+        publisher: 9to5Mac
+        kind: press
+        published: 2022-10-24
+        archive: https://web.archive.org/web/20221024160101/https://9to5mac.com/2022/10/24/apple-music-tv-prices-going-up/
+        quote: >-
+          This represents the first time Apple has raised the subscription price of Music, TV+ and
+          Apple One in the United States.
+      - url: https://9to5mac.com/2022/10/24/apple-music-tv-prices-going-up/
+        publisher: 9to5Mac
+        kind: press
+        published: 2022-10-24
+        archive: https://web.archive.org/web/20221024160101/https://9to5mac.com/2022/10/24/apple-music-tv-prices-going-up/
+        quote: Current subscribers will be notified of the increases when their service renews.
+      - url: https://www.theverge.com/2022/10/24/23420902/apple-tv-plus-music-price-increase
+        publisher: The Verge
+        kind: press
+        published: 2022-10-24
+        archive: https://web.archive.org/web/20221024163010/https://www.theverge.com/2022/10/24/23420902/apple-tv-plus-music-price-increase
+        quote: Apple TV is going up by $2 a month to $6.99 or $20 annually to $69.
+    added: 2026-12-03
+    updated: 2026-12-03
+    sources_checked: 2026-12-03
+    status_checked: 2026-12-03
+
+  - id: price-2023
+    date: 2023-10-25
+    date_kind: announced
+    category: price-rise
+    title: Apple TV+ goes from $6.99 to $9.99 a month in the US
+    what_changed: >-
+      Apple TV+ went from $6.99 to $9.99 a month and from $69 to $99 a year in the US on 25 October
+      2023. Apple Arcade, Apple News+ and Apple One went up the same day.
+    before: $6.99 a month or $69 a year
+    after: $9.99 a month or $99 a year
+    user_impact: >-
+      New US subscribers paid it from 25 October 2023, and existing ones from their next renewal 30
+      days later.
+    company_said: >-
+      Apple said it was consistently adding high-quality entertainment, content and features to its
+      services.
+    severity: 2
+    status: in-force
+    regions: [US]
+    prices:
+      - { plan: monthly-us, from: 6.99, to: 9.99 }
+      - { plan: annual-us, from: 69, to: 99 }
+    sources:
+      - url: https://9to5mac.com/2023/10/25/apple-one-bundle-tv-arcade-news-price-increases/
+        publisher: 9to5Mac
+        kind: press
+        published: 2023-10-25
+        archive: https://web.archive.org/web/20231025145842/https://9to5mac.com/2023/10/25/apple-one-bundle-tv-arcade-news-price-increases/
+        quote: >-
+          Apple has today increased the price of Apple TV+ to $9.99 per month, up from the previous
+          $6.99 price.
+      - url: https://9to5mac.com/2023/10/25/apple-one-bundle-tv-arcade-news-price-increases/
+        publisher: 9to5Mac
+        kind: press
+        published: 2023-10-25
+        archive: https://web.archive.org/web/20231025145842/https://9to5mac.com/2023/10/25/apple-one-bundle-tv-arcade-news-price-increases/
+        quote: >-
+          the annual subscription option for Apple TV+ has increased from $69 per year to $99 per
+          year
+      - url: https://9to5mac.com/2023/10/25/apple-one-bundle-tv-arcade-news-price-increases/
+        publisher: 9to5Mac
+        kind: press
+        published: 2023-10-25
+        archive: https://web.archive.org/web/20231025145842/https://9to5mac.com/2023/10/25/apple-one-bundle-tv-arcade-news-price-increases/
+        quote: >-
+          Existing subscribers will see these price increases 30 days later, on their next renewal
+          date.
+      - url: https://www.apple.com/apple-tv-plus/
+        publisher: Apple
+        kind: pricing-page
+        published: 2023-10-26
+        archive: https://web.archive.org/web/20231026072041/https://www.apple.com/apple-tv-plus/
+        quote: A monthly subscription is just $9.99 per month after a free seven-day trial.
+    added: 2026-12-03
+    updated: 2026-12-03
+    sources_checked: 2026-12-03
+    status_checked: 2026-12-03
+
+  - id: price-2025
+    date: 2025-08-21
+    date_kind: announced
+    category: price-rise
+    title: Apple TV+ goes from $9.99 to $12.99 a month in the US
+    what_changed: >-
+      Apple TV+ went from $9.99 to $12.99 a month in the US on 21 August 2025, while the annual plan
+      stayed the same.
+    before: $9.99 a month
+    after: $12.99 a month
+    user_impact: >-
+      New US subscribers on the monthly plan paid it from 21 August 2025, and existing ones 30 days
+      after their next renewal date.
+    company_said: Apple said Apple TV+ had expanded its deep library of originals since launch.
+    severity: 2
+    status: in-force
+    regions: [US]
+    prices:
+      - { plan: monthly-us, from: 9.99, to: 12.99 }
+    sources:
+      - url: https://9to5mac.com/2025/08/21/apple-tv-subscription-price-increase/
+        publisher: 9to5Mac
+        kind: press
+        published: 2025-08-21
+        archive: https://web.archive.org/web/20261203140130/https://9to5mac.com/2025/08/21/apple-tv-subscription-price-increase/
+        quote: >-
+          From today, the monthly subscription will cost $12.99, up from $9.99. Existing subscribers
+          will see the price change 30 days after the next renewal date.
+      - url: https://9to5mac.com/2025/08/21/apple-tv-subscription-price-increase/
+        publisher: 9to5Mac
+        kind: press
+        published: 2025-08-21
+        archive: https://web.archive.org/web/20261203140130/https://9to5mac.com/2025/08/21/apple-tv-subscription-price-increase/
+        quote: The pricing for yearly TV+ subscriptions and the Apple One services bundle remains unchanged.
+      - url: https://9to5mac.com/2025/08/21/apple-tv-subscription-price-increase/
+        publisher: 9to5Mac
+        kind: press
+        published: 2025-08-21
+        archive: https://web.archive.org/web/20261203140130/https://9to5mac.com/2025/08/21/apple-tv-subscription-price-increase/
+        quote: Apple said that Apple TV+ has expanded its deep library of originals since launch
+      - url: https://www.apple.com/apple-tv-plus/
+        publisher: Apple
+        kind: pricing-page
+        published: 2025-08-23
+        archive: https://web.archive.org/web/20250823174606/https://www.apple.com/apple-tv-plus/
+        quote: A monthly subscription is just $12.99 per month after a free 7-day trial.
+    added: 2026-12-03
+    updated: 2026-12-03
+    sources_checked: 2026-12-03
+    status_checked: 2026-12-03
+
+  - id: price-2026
+    date: 2026-08-28
+    date_kind: announced
+    category: price-rise
+    title: Apple TV goes from $12.99 to $14.99 a month in the US, and $99 to $119 a year
+    what_changed: >-
+      Apple TV went from $12.99 to $14.99 a month and from $99 to $119 a year in the US on 28 August
+      2026, about a year after its last rise. Apple had renamed Apple TV+ to Apple TV in October 2025.
+    before: $12.99 a month or $99 a year
+    after: $14.99 a month or $119 a year
+    user_impact: >-
+      New US subscribers paid it from 28 August 2026, and Apple said existing ones would be told
+      about a month before they were charged it.
+    severity: 1
+    status: in-force
+    regions: [US]
+    prices:
+      - { plan: monthly-us, from: 12.99, to: 14.99 }
+      - { plan: annual-us, from: 99, to: 119 }
+    sources:
+      - url: https://9to5mac.com/2026/08/28/apple-announces-price-increase-for-apple-tv-and-apple-one-subscriptions/
+        publisher: 9to5Mac
+        kind: press
+        published: 2026-08-28
+        archive: https://web.archive.org/web/20260828141916/https://9to5mac.com/2026/08/28/apple-announces-price-increase-for-apple-tv-and-apple-one-subscriptions/
+        quote: >-
+          The company confirmed to 9to5Mac that the price of Apple TV is increasing from $12.99 to
+          $14.99 per month.
+      - url: https://9to5mac.com/2026/08/28/apple-announces-price-increase-for-apple-tv-and-apple-one-subscriptions/
+        publisher: 9to5Mac
+        kind: press
+        published: 2026-08-28
+        archive: https://web.archive.org/web/20260828141916/https://9to5mac.com/2026/08/28/apple-announces-price-increase-for-apple-tv-and-apple-one-subscriptions/
+        quote: >-
+          Apple says existing subscribers will be notified of the price increase about a month
+          before they are charged the new price.
+      - url: https://9to5mac.com/2025/10/13/apple-tv-rebranded-as-just-apple-tv/
+        publisher: 9to5Mac
+        kind: press
+        published: 2025-10-13
+        archive: https://web.archive.org/web/20251016212233/https://9to5mac.com/2025/10/13/apple-tv-rebranded-as-just-apple-tv/
+        quote: Apple TV+ is now simply Apple TV, with a vibrant new identity.
+      - url: https://www.apple.com/apple-tv/
+        publisher: Apple
+        kind: pricing-page
+        published: 2026-12-02
+        archive: https://web.archive.org/web/20261202172402/https://www.apple.com/apple-tv/
+        quote: A monthly subscription is just $14.99 per month after a free 7-day trial.
+    added: 2026-12-03
+    updated: 2026-12-03
+    sources_checked: 2026-12-03
+    status_checked: 2026-12-03
