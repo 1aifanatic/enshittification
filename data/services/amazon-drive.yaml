@@ -1,0 +1,107 @@
+service: amazon-drive
+name: Amazon Drive
+company: amazon
+url: https://www.amazon.com/clouddrive
+wikipedia: https://en.wikipedia.org/wiki/Amazon_Drive
+
+changes:
+  - id: shutdown
+    date: 2023-12-31
+    date_kind: effective
+    category: removed-feature
+    title: Amazon shuts down Amazon Drive, its cloud storage for files, to focus on Amazon Photos
+    question: When did Amazon Drive shut down?
+    what_changed: >-
+      Amazon told customers in July 2022 that Amazon Drive, its cloud storage for most common file
+      types since 2011, would close after 31 December 2023. Its apps left the iOS and Android stores on
+      31 October 2022 and uploads stopped on 31 January 2023. Photos and videos were already saved
+      in Amazon Photos, and Amazon told customers to download every other file before the end.
+    before: Cloud storage for most common file types, with 5GB free
+    after: >-
+      Amazon Photos, which stores photos and videos, and which AppleInsider reported would show files
+      already in Drive
+    user_impact: >-
+      Amazon Drive users worldwide could no longer upload to Drive after 31 January 2023, and Amazon
+      told them to download any files that weren't photos or videos, though AppleInsider reported in
+      November 2023 that files already in Drive would stay reachable on the Amazon Photos website.
+    company_said: >-
+      Amazon said it was focusing on Amazon Photos, to give customers a dedicated home for photos
+      and videos.
+    severity: 3
+    status: in-force
+    sources:
+      - url: https://www.amazon.com/b?node=23943055011
+        publisher: Amazon
+        kind: primary
+        published: 2022-07-29
+        archive: https://web.archive.org/web/20220729150146/https://www.amazon.com/b?node=23943055011
+        quote: >-
+          After December 31, 2023, customers will no longer have access to their files in Amazon
+          Drive.
+      - url: https://www.amazon.com/b?node=23943055011
+        publisher: Amazon
+        kind: primary
+        published: 2022-07-29
+        archive: https://web.archive.org/web/20220729150146/https://www.amazon.com/b?node=23943055011
+        quote: >-
+          the Amazon Drive app will be removed from the iOS and Android app stores. On January 31,
+          2023 , Amazon will no longer support uploading files on the Amazon Drive website.
+      - url: https://www.amazon.com/b?node=23943055011
+        publisher: Amazon
+        kind: primary
+        published: 2022-07-29
+        archive: https://web.archive.org/web/20220729150146/https://www.amazon.com/b?node=23943055011
+        quote: >-
+          Customers are encouraged to use Amazon Photos to access photo and video files and download
+          all other files locally (or with another service) before December 31, 2023.
+      - url: https://www.amazon.com/b?node=23943055011
+        publisher: Amazon
+        kind: primary
+        published: 2022-07-29
+        archive: https://web.archive.org/web/20220729150146/https://www.amazon.com/b?node=23943055011
+        quote: >-
+          Amazon Photos offers cloud storage for photos and videos, while Amazon Drive provides for
+          most common file types.
+      - url: https://www.amazon.com/b?node=23943055011
+        publisher: Amazon
+        kind: primary
+        published: 2022-07-29
+        archive: https://web.archive.org/web/20220729150146/https://www.amazon.com/b?node=23943055011
+        quote: This impacts all Amazon Drive customers worldwide.
+      - url: https://www.amazon.com/b?node=23943055011
+        publisher: Amazon
+        kind: primary
+        published: 2022-07-29
+        archive: https://web.archive.org/web/20220729150146/https://www.amazon.com/b?node=23943055011
+        quote: >-
+          We are taking the opportunity to more fully focus our efforts on Amazon Photos to provide
+          customers a dedicated solution for photos and video storage.
+      - url: https://9to5google.com/2022/07/29/amazon-drive-shutting-down/
+        publisher: 9to5Google
+        kind: press
+        published: 2022-07-29
+        archive: https://web.archive.org/web/20220729161052/https://9to5google.com/2022/07/29/amazon-drive-shutting-down/
+        quote: >-
+          The service launched in March of 2011 as a “secure cloud storage service for Amazon
+          customers to back up their files.” Customers were given 5GB of free storage
+      - url: https://appleinsider.com/articles/23/11/16/amazon-drive-is-shutting-down-but-user-files-are-now-in-amazon-photos
+        publisher: AppleInsider
+        kind: press
+        published: 2023-11-16
+        archive: https://web.archive.org/web/20231117000714/https://appleinsider.com/articles/23/11/16/amazon-drive-is-shutting-down-but-user-files-are-now-in-amazon-photos
+        quote: >-
+          Access to all the files in Amazon Drive will continue via the Amazon Photos website, as the
+          services' contents are now merged.
+      - url: https://appleinsider.com/articles/23/11/16/amazon-drive-is-shutting-down-but-user-files-are-now-in-amazon-photos
+        publisher: AppleInsider
+        kind: press
+        published: 2023-11-16
+        archive: https://web.archive.org/web/20231117000714/https://appleinsider.com/articles/23/11/16/amazon-drive-is-shutting-down-but-user-files-are-now-in-amazon-photos
+        quote: >-
+          The Amazon Drive app will no longer receive updates and has been removed from the iOS and
+          Android app stores as of October 31, 2022. Amazon hasn't supported uploading files to
+          Amazon Drive since January 31, 2023.
+    added: 2026-12-03
+    updated: 2026-12-03
+    sources_checked: 2026-12-03
+    status_checked: 2026-12-03
