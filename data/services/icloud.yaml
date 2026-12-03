@@ -1,0 +1,97 @@
+service: icloud
+name: iCloud
+company: apple
+url: https://www.icloud.com
+wikipedia: https://en.wikipedia.org/wiki/ICloud
+
+changes:
+  - id: my-photo-stream-shutdown
+    date: 2023-07-26
+    date_kind: effective
+    category: removed-feature
+    title: Apple shuts down My Photo Stream and recommends iCloud Photos instead
+    question: When did My Photo Stream shut down?
+    what_changed: >-
+      Apple shut down My Photo Stream on 26 July 2023, after stopping new uploads on 26 June. The
+      free service, around since 2011, kept the last 30 days of photos (up to 1,000) in iCloud so
+      other Apple devices could show and import them, not at full resolution and without counting
+      against iCloud storage. Apple recommended iCloud Photos instead.
+    before: Free, temporary sharing of recent photos that didn't count against iCloud storage
+    after: iCloud Photos, which uses iCloud storage
+    user_impact: >-
+      People who used My Photo Stream to get new photos onto their other Apple devices had to turn
+      on iCloud Photos, which counts against their iCloud storage, or move photos by hand. The
+      originals stayed on at least one of their devices, and anyone already on iCloud Photos
+      everywhere had nothing to do.
+    severity: 2
+    status: in-force
+    related: [google-photos/unlimited-storage-end]
+    sources:
+      - url: https://support.apple.com/en-us/HT210705
+        publisher: Apple Support
+        kind: primary
+        published: 2023-08-05
+        archive: https://web.archive.org/web/20230805211840/https://support.apple.com/en-us/HT210705
+        quote: >-
+          My Photo Stream shut down on July 26, 2023. If you already have iCloud Photos enabled on all
+          of your devices, you don't need to do anything else
+      - url: https://support.apple.com/en-us/HT210705
+        publisher: Apple Support
+        kind: primary
+        published: 2023-08-05
+        archive: https://web.archive.org/web/20230805211840/https://support.apple.com/en-us/HT210705
+        quote: >-
+          new photo uploads to My Photo Stream from your devices will stop one month before, on June
+          26, 2023.
+      - url: https://support.apple.com/en-us/HT210705
+        publisher: Apple Support
+        kind: primary
+        published: 2023-08-05
+        archive: https://web.archive.org/web/20230805211840/https://support.apple.com/en-us/HT210705
+        quote: >-
+          My Photo Stream is an iCloud service that originally launched in 2011.
+      - url: https://support.apple.com/en-us/HT210705
+        publisher: Apple Support
+        kind: primary
+        published: 2023-08-05
+        archive: https://web.archive.org/web/20230805211840/https://support.apple.com/en-us/HT210705
+        quote: >-
+          Moving forward, iCloud Photos is the best way to keep the photos and videos you take up to
+          date across all your devices and safely stored in iCloud.
+      - url: https://www.engadget.com/apples-free-my-photo-stream-service-will-shut-down-on-july-26th-211650923.html
+        publisher: Engadget
+        kind: press
+        published: 2023-05-27
+        archive: https://web.archive.org/web/20230529210724/https://www.engadget.com/apples-free-my-photo-stream-service-will-shut-down-on-july-26th-211650923.html
+        quote: >-
+          You can use My Photo Stream to upload the last 30 days of images and videos – up to a limit
+          of 1,000 – from your Apple devices to iCloud.
+      - url: https://www.engadget.com/apples-free-my-photo-stream-service-will-shut-down-on-july-26th-211650923.html
+        publisher: Engadget
+        kind: press
+        published: 2023-05-27
+        archive: https://web.archive.org/web/20230529210724/https://www.engadget.com/apples-free-my-photo-stream-service-will-shut-down-on-july-26th-211650923.html
+        quote: >-
+          Notably, content uploaded to iCloud through My Photo Stream do not count against your iCloud
+          storage cap, though they’re not saved at full resolution.
+      - url: https://www.engadget.com/apples-free-my-photo-stream-service-will-shut-down-on-july-26th-211650923.html
+        publisher: Engadget
+        kind: press
+        published: 2023-05-27
+        archive: https://web.archive.org/web/20230529210724/https://www.engadget.com/apples-free-my-photo-stream-service-will-shut-down-on-july-26th-211650923.html
+        quote: >-
+          Since every image and video uploaded to iCloud through My Photo Stream is stored in its
+          original format and resolution on at least one of your Apple devices, you won’t lose any
+          cherished memories as part of the shutdown process
+      - url: https://support.apple.com/en-us/HT204264
+        publisher: Apple Support
+        kind: primary
+        published: 2023-06-30
+        archive: https://web.archive.org/web/20230630143420/https://support.apple.com/en-us/HT204264
+        quote: >-
+          The photos and videos that you keep in iCloud Photos use your iCloud storage and your device
+          storage.
+    added: 2026-12-03
+    updated: 2026-12-03
+    sources_checked: 2026-12-03
+    status_checked: 2026-12-03
