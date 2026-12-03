@@ -196,6 +196,11 @@
   url: https://www.mozilla.org
   wikipedia: https://en.wikipedia.org/wiki/Mozilla_Corporation
 
+- id: gen-digital
+  name: Gen Digital
+  url: https://www.gendigital.com
+  wikipedia: https://en.wikipedia.org/wiki/Gen_Digital
+
 - id: bambu-lab
   name: Bambu Lab
   url: https://bambulab.com

@@ -1,0 +1,105 @@
+service: avast-antivirus
+name: Avast Antivirus
+company: gen-digital
+url: https://www.avast.com
+wikipedia: https://en.wikipedia.org/wiki/Avast_Antivirus
+
+changes:
+  - id: jumpshot-browsing-data
+    date: 2020-01-27
+    date_kind: reported
+    category: tracking
+    title: Avast sells browsing data from Avast and AVG antivirus users through Jumpshot
+    what_changed: >-
+      PCMag and Motherboard reported on 27 January 2020 that Avast's Jumpshot subsidiary was selling
+      browsing data from Avast and AVG antivirus users. Avast had started Jumpshot in 2015, and after
+      it stopped using its browser extensions for the data, the antivirus apps' Web Shield could
+      still collect it. The reporters said the data could be linked back to real people.
+    user_impact: >-
+      Avast and AVG antivirus users who left data sharing on had their browsing histories, down to
+      clicks and searches, sold to third parties. Avast said sharing was optional, and had only
+      begun asking new downloads to opt in from July 2019, with existing free users to follow by
+      February 2020.
+    company_said: >-
+      Avast said the data was fully de-identified and aggregated, and its CEO said Avast and
+      Jumpshot had acted fully within legal bounds.
+    severity: 2
+    status: reversed
+    reversed:
+      date: 2020-01-29
+      what: >-
+        Avast's CEO apologised and said Avast would end the Jumpshot data collection and wind down
+        Jumpshot's operations with immediate effect.
+      sources:
+        - url: https://blog.avast.com/a-message-from-ceo-ondrej-vlcek
+          publisher: Avast Blog
+          kind: primary
+          published: 2020-01-29
+          archive: https://web.archive.org/web/20200130152821/https://blog.avast.com/a-message-from-ceo-ondrej-vlcek
+          quote: >-
+            I – together with our board of directors – have decided to terminate the Jumpshot data
+            collection and wind down Jumpshot’s operations, with immediate effect.
+    related: [gm/smart-driver-data-sharing]
+    sources:
+      - url: https://blog.avast.com/a-message-from-ceo-ondrej-vlcek
+        publisher: Avast Blog
+        kind: primary
+        published: 2020-01-29
+        archive: https://web.archive.org/web/20200130152821/https://blog.avast.com/a-message-from-ceo-ondrej-vlcek
+        quote: >-
+          We started Jumpshot in 2015 with the idea of extending our data analytics capabilities
+          beyond core security.
+      - url: https://blog.avast.com/a-message-from-ceo-ondrej-vlcek
+        publisher: Avast Blog
+        kind: primary
+        published: 2020-01-29
+        archive: https://web.archive.org/web/20200130152821/https://blog.avast.com/a-message-from-ceo-ondrej-vlcek
+        quote: >-
+          building their products and services via the data feed coming from the Avast antivirus
+          products. During all those years, both Avast and Jumpshot acted fully within legal bounds
+      - url: https://www.pcmag.com/news/the-cost-of-avasts-free-antivirus-companies-can-spy-on-your-clicks
+        publisher: PCMag
+        kind: press
+        published: 2020-01-27
+        archive: https://web.archive.org/web/20200127194458/https://www.pcmag.com/news/the-cost-of-avasts-free-antivirus-companies-can-spy-on-your-clicks
+        quote: >-
+          The Avast division charged with selling the data is Jumpshot, a company subsidiary that's
+          been offering access to user traffic from 100 million devices, including PCs and phones.
+      - url: https://www.pcmag.com/news/the-cost-of-avasts-free-antivirus-companies-can-spy-on-your-clicks
+        publisher: PCMag
+        kind: press
+        published: 2020-01-27
+        archive: https://web.archive.org/web/20200127194458/https://www.pcmag.com/news/the-cost-of-avasts-free-antivirus-companies-can-spy-on-your-clicks
+        quote: >-
+          But the data, which is being sold to third parties, can be linked back to people's real
+          identities, exposing every click and search they've made.
+      - url: https://www.pcmag.com/news/the-cost-of-avasts-free-antivirus-companies-can-spy-on-your-clicks
+        publisher: PCMag
+        kind: press
+        published: 2020-01-27
+        archive: https://web.archive.org/web/20200127194458/https://www.pcmag.com/news/the-cost-of-avasts-free-antivirus-companies-can-spy-on-your-clicks
+        quote: >-
+          As of July 2019, we had already begun implementing an explicit opt-in choice for all new
+          downloads of our AV (antivirus), and we are now also prompting our existing free users to
+          make an explicit choice, a process which will be completed in February 2020
+      - url: https://www.pcmag.com/news/the-cost-of-avasts-free-antivirus-companies-can-spy-on-your-clicks
+        publisher: PCMag
+        kind: press
+        published: 2020-01-27
+        archive: https://web.archive.org/web/20200127194458/https://www.pcmag.com/news/the-cost-of-avasts-free-antivirus-companies-can-spy-on-your-clicks
+        quote: >-
+          Nevertheless, Avast's Jumpshot division can still collect your browser histories through
+          Avast's main antivirus applications on desktop and mobile. This include AVG antivirus, which
+          Avast also owns. The data harvesting occurs through the software's Web Shield component
+      - url: https://www.pcmag.com/news/the-cost-of-avasts-free-antivirus-companies-can-spy-on-your-clicks
+        publisher: PCMag
+        kind: press
+        published: 2020-01-27
+        archive: https://web.archive.org/web/20200127194458/https://www.pcmag.com/news/the-cost-of-avasts-free-antivirus-companies-can-spy-on-your-clicks
+        quote: >-
+          The data is fully de-identified and aggregated and cannot be used to personally identify or
+          target you
+    added: 2026-12-03
+    updated: 2026-12-03
+    sources_checked: 2026-12-03
+    status_checked: 2026-12-03
