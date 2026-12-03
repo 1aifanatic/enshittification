@@ -1,0 +1,85 @@
+service: imdb
+name: IMDb
+company: amazon
+url: https://www.imdb.com
+wikipedia: https://en.wikipedia.org/wiki/IMDb
+
+changes:
+  - id: message-boards-shut
+    date: 2017-02-20
+    date_kind: effective
+    category: removed-feature
+    title: IMDb shuts its message boards and private messages
+    question: When did IMDb shut down its message boards?
+    what_changed: >-
+      IMDb disabled its message boards on 20 February 2017, along with the private messages between
+      board users. It announced the closure on 3 February and left the boards open until 19 February
+      so people could save their posts and swap contact details.
+    before: Message boards, with private messages between users
+    after: Boards and private messages disabled
+    user_impact: >-
+      People who used the boards lost them, and could no longer send each other private messages on
+      IMDb.
+    company_said: >-
+      IMDb said the boards were no longer a positive, useful experience for the vast majority of its
+      more than 250 million monthly users, and that people increasingly used its social media
+      accounts to comment and talk to each other instead.
+    severity: 1
+    status: in-force
+    related: [duolingo/forums-shut]
+    sources:
+      - url: https://www.imdb.com/board/announcement
+        publisher: IMDb
+        kind: primary
+        published: 2017-02-03
+        archive: https://web.archive.org/web/20170213123713/http://www.imdb.com/board/announcement
+        quote: >-
+          As part of our ongoing effort to continually evaluate and enhance the customer experience on
+          IMDb, we have decided to disable IMDb's message boards on February 20, 2017. This includes
+          the Private Message system.
+      - url: https://www.imdb.com/board/announcement
+        publisher: IMDb
+        kind: primary
+        published: 2017-02-03
+        archive: https://web.archive.org/web/20170213123713/http://www.imdb.com/board/announcement
+        quote: >-
+          we announced our decision to disable our message boards on February 3, 2017 but will leave
+          them open for two additional weeks so that users will have ample time to archive any
+          message board content they'd like to keep for personal use.
+      - url: https://www.imdb.com/board/announcement
+        publisher: IMDb
+        kind: primary
+        published: 2017-02-03
+        archive: https://web.archive.org/web/20170213123713/http://www.imdb.com/board/announcement
+        quote: >-
+          During this two-week transition period, which concludes on February 19, 2017, IMDb message
+          board users can exchange contact information with any other board users they would like to
+          remain in communication with
+      - url: https://www.imdb.com/board/announcement
+        publisher: IMDb
+        kind: primary
+        published: 2017-02-03
+        archive: https://web.archive.org/web/20170213123713/http://www.imdb.com/board/announcement
+        quote: >-
+          we have concluded that IMDb's message boards are no longer providing a positive, useful
+          experience for the vast majority of our more than 250 million monthly users worldwide.
+      - url: https://www.imdb.com/board/announcement
+        publisher: IMDb
+        kind: primary
+        published: 2017-02-03
+        archive: https://web.archive.org/web/20170213123713/http://www.imdb.com/board/announcement
+        quote: >-
+          Increasingly, IMDb customers have migrated to IMDb's social media accounts as the primary
+          place they choose to post comments and communicate with IMDb's editors and one another.
+      - url: https://techcrunch.com/2017/02/03/one-of-the-worst-comments-sections-on-the-internet-is-shutting-down/
+        publisher: TechCrunch
+        kind: press
+        published: 2017-02-03
+        archive: https://web.archive.org/web/20170203200241/https://techcrunch.com/2017/02/03/one-of-the-worst-comments-sections-on-the-internet-is-shutting-down/
+        quote: >-
+          Amazon-owned IMDb announced today it will be closing down its discussion board later this
+          month, and turning off the ability for users to private message each other.
+    added: 2026-12-03
+    updated: 2026-12-03
+    sources_checked: 2026-12-03
+    status_checked: 2026-12-03
