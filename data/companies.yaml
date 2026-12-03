@@ -300,3 +300,8 @@
   name: Snap
   url: https://www.snap.com
   wikipedia: https://en.wikipedia.org/wiki/Snap_Inc.
+
+- id: openai
+  name: OpenAI
+  url: https://openai.com
+  wikipedia: https://en.wikipedia.org/wiki/OpenAI
