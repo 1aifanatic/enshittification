@@ -162,6 +162,77 @@ plans:
       quote: United Kingdom £13.49 monthly / £39.99 quarterly / £99.99 yearly
 
 changes:
+  - id: ps3-other-os-removed
+    date: 2010-04-01
+    date_kind: effective
+    category: removed-feature
+    title: PS3 update 3.21 removes Install Other OS, which let owners run Linux
+    question: When did Sony remove Other OS from the PS3?
+    what_changed: >-
+      PS3 system software 3.21, due on 1 April 2010 (Japan time), disabled Install Other OS on PS3s
+      from before the slim models. Sony announced it on 28 March, citing security concerns, and
+      owners who skipped the update couldn't sign in to PlayStation Network or play games and Blu-ray
+      Discs that needed 3.21.
+    before: Install Other OS on PS3s from before the slim models
+    after: Other OS gone after update 3.21
+    user_impact: >-
+      Owners of PS3s from before the slim models who used Other OS had to choose between updating,
+      which removed it and made the data in its partition inaccessible, and skipping 3.21, which cut
+      them off from signing in to PlayStation Network and from games or Blu-ray Discs that needed it.
+    company_said: >-
+      Sony said it was removing the feature due to security concerns, and that disabling it would
+      help keep PS3 owners' access to games and entertainment content on a more secure system.
+    severity: 2
+    status: in-force
+    sources:
+      - url: https://blog.us.playstation.com/2010/03/28/ps3-firmware-v3-21-update/
+        publisher: PlayStation Blog
+        kind: primary
+        published: 2010-03-28
+        archive: https://web.archive.org/web/20100330164532/http://blog.us.playstation.com/2010/03/28/ps3-firmware-v3-21-update/
+        quote: >-
+          The next system software update for the PlayStation 3 (PS3) system will be released on
+          April 1, 2010 (JST), and will disable the “Install Other OS” feature that was available on
+          the PS3 systems prior to the current slimmer models, launched in September 2009.
+      - url: https://blog.us.playstation.com/2010/03/28/ps3-firmware-v3-21-update/
+        publisher: PlayStation Blog
+        kind: primary
+        published: 2010-03-28
+        archive: https://web.archive.org/web/20100330164532/http://blog.us.playstation.com/2010/03/28/ps3-firmware-v3-21-update/
+        quote: >-
+          Consumers and organizations that currently use the “Other OS” feature can choose not to
+          upgrade their PS3 systems, although the following features will no longer be available;
+          Ability to sign in to PlayStation Network
+      - url: https://blog.us.playstation.com/2010/03/28/ps3-firmware-v3-21-update/
+        publisher: PlayStation Blog
+        kind: primary
+        published: 2010-03-28
+        archive: https://web.archive.org/web/20100330164532/http://blog.us.playstation.com/2010/03/28/ps3-firmware-v3-21-update/
+        quote: >-
+          This feature enabled users to install an operating system, but due to security concerns,
+          Sony Computer Entertainment will remove the functionality through the 3.21 system software
+          update.
+      - url: https://arstechnica.com/gaming/news/2010/03/it-no-longer-does-everything-no-more-linux-on-playstation-3.ars
+        publisher: Ars Technica
+        kind: press
+        published: 2010-03-29
+        archive: https://web.archive.org/web/20100401094958/http://arstechnica.com/gaming/news/2010/03/it-no-longer-does-everything-no-more-linux-on-playstation-3.ars
+        quote: >-
+          Now, to continue using their system as a gaming machine, they need to give up a feature
+          that was advertised as part of the hardware they bought.
+      - url: https://arstechnica.com/gaming/news/2010/04/ps3-linux-support-removal-begets-class-actin-lawsuit.ars
+        publisher: Ars Technica
+        kind: press
+        published: 2010-04-29
+        archive: https://web.archive.org/web/20100501122723/http://arstechnica.com/gaming/news/2010/04/ps3-linux-support-removal-begets-class-actin-lawsuit.ars
+        quote: >-
+          When a new firmware update to the PS3 removed support for Linux over "security concerns,"
+          it was only a matter of time before this happened
+    added: 2026-12-03
+    updated: 2026-12-03
+    sources_checked: 2026-12-03
+    status_checked: 2026-12-03
+
   - id: ps-plus-price-2016
     date: 2016-09-22
     date_kind: effective
