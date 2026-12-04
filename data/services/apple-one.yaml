@@ -1,0 +1,282 @@
+service: apple-one
+name: Apple One
+company: apple
+url: https://www.apple.com/apple-one/
+wikipedia: https://en.wikipedia.org/wiki/Apple_One
+
+plans:
+  - id: individual-us
+    name: Individual
+    region: US
+    currency: USD
+    billing: month
+    since: 2020-10-30
+    price: 14.95
+    source:
+      url: https://www.apple.com/newsroom/2020/09/apple-one-makes-enjoying-apple-subscription-services-easier-than-ever/
+      publisher: Apple Newsroom
+      kind: primary
+      published: 2020-09-15
+      archive: https://web.archive.org/web/20200915175314/https://www.apple.com/newsroom/2020/09/apple-one-makes-enjoying-apple-subscription-services-easier-than-ever/
+      quote: >-
+        Individual includes Apple Music, Apple TV+, Apple Arcade, and 50GB of iCloud storage for
+        $14.95 per month.
+
+  - id: family-us
+    name: Family
+    region: US
+    currency: USD
+    billing: month
+    since: 2020-10-30
+    price: 19.95
+    source:
+      url: https://www.apple.com/newsroom/2020/09/apple-one-makes-enjoying-apple-subscription-services-easier-than-ever/
+      publisher: Apple Newsroom
+      kind: primary
+      published: 2020-09-15
+      archive: https://web.archive.org/web/20200915175314/https://www.apple.com/newsroom/2020/09/apple-one-makes-enjoying-apple-subscription-services-easier-than-ever/
+      quote: >-
+        Family includes Apple Music, Apple TV+, Apple Arcade, and 200GB of iCloud storage for
+        $19.95 per month, and can be shared among up to six family members.
+
+  - id: premier-us
+    name: Premier
+    region: US
+    currency: USD
+    billing: month
+    since: 2020-10-30
+    price: 29.95
+    source:
+      url: https://www.apple.com/newsroom/2020/09/apple-one-makes-enjoying-apple-subscription-services-easier-than-ever/
+      publisher: Apple Newsroom
+      kind: primary
+      published: 2020-09-15
+      archive: https://web.archive.org/web/20200915175314/https://www.apple.com/newsroom/2020/09/apple-one-makes-enjoying-apple-subscription-services-easier-than-ever/
+      quote: >-
+        Apple Fitness+, and 2TB of iCloud storage for $29.95 per month, and can be shared among up
+        to six family members.
+
+changes:
+  - id: price-2022
+    date: 2022-10-24
+    date_kind: announced
+    category: price-rise
+    title: Apple One goes from $14.95 to $16.95 a month in the US, and Premier to $32.95
+    what_changed: >-
+      Apple One went from $14.95 to $16.95 a month for Individual, $19.95 to $22.95 for Family and
+      $29.95 to $32.95 for Premier in the US on 24 October 2022. Apple Music and Apple TV+ went up
+      the same day, the first US rise for each of them.
+    before: $14.95, $19.95 or $29.95 a month
+    after: $16.95, $22.95 or $32.95 a month
+    user_impact: >-
+      New US subscribers paid it from 24 October 2022, and Apple told existing ones when their
+      subscription renewed.
+    company_said: >-
+      Apple put the Apple Music part down to higher licensing costs, and said Apple TV+ had grown
+      from a few shows and movies to an extensive selection.
+    severity: 1
+    status: in-force
+    regions: [US]
+    prices:
+      - { plan: individual-us, from: 14.95, to: 16.95 }
+      - { plan: family-us, from: 19.95, to: 22.95 }
+      - { plan: premier-us, from: 29.95, to: 32.95 }
+    sources:
+      - url: https://9to5mac.com/2022/10/24/apple-music-tv-prices-going-up/
+        publisher: 9to5Mac
+        kind: press
+        published: 2022-10-24
+        archive: https://web.archive.org/web/20221024160101/https://9to5mac.com/2022/10/24/apple-music-tv-prices-going-up/
+        quote: >-
+          Apple One Individual: $16.95 per month (from $14.95) Family: $22.95 per month (from
+          $19.95) Premier: $32.95 per month per year (from $29.95)
+      - url: https://9to5mac.com/2022/10/24/apple-music-tv-prices-going-up/
+        publisher: 9to5Mac
+        kind: press
+        published: 2022-10-24
+        archive: https://web.archive.org/web/20221024160101/https://9to5mac.com/2022/10/24/apple-music-tv-prices-going-up/
+        quote: >-
+          This represents the first time Apple has raised the subscription price of Music, TV+ and
+          Apple One in the United States.
+      - url: https://9to5mac.com/2022/10/24/apple-music-tv-prices-going-up/
+        publisher: 9to5Mac
+        kind: press
+        published: 2022-10-24
+        archive: https://web.archive.org/web/20221024160101/https://9to5mac.com/2022/10/24/apple-music-tv-prices-going-up/
+        quote: Current subscribers will be notified of the increases when their service renews.
+      - url: https://9to5mac.com/2022/10/24/apple-music-tv-prices-going-up/
+        publisher: 9to5Mac
+        kind: press
+        published: 2022-10-24
+        archive: https://web.archive.org/web/20221024160101/https://9to5mac.com/2022/10/24/apple-music-tv-prices-going-up/
+        quote: >-
+          The change to Apple Music is due to an increase in licensing costs, and in turn, artists
+          and songwriters will earn more for the streaming of their music.
+      - url: https://www.apple.com/apple-one/
+        publisher: Apple
+        kind: pricing-page
+        published: 2022-11-01
+        archive: https://web.archive.org/web/20221101065937/https://www.apple.com/apple-one/
+        quote: Individual $16.95 /mo. per month
+    added: 2026-12-04
+    updated: 2026-12-04
+    sources_checked: 2026-12-04
+    status_checked: 2026-12-04
+
+  - id: price-2023
+    date: 2023-10-25
+    date_kind: announced
+    category: price-rise
+    title: Apple One goes from $16.95 to $19.95 a month in the US, and Premier to $37.95
+    what_changed: >-
+      Apple One went from $16.95 to $19.95 a month for Individual, $22.95 to $25.95 for Family and
+      $32.95 to $37.95 for Premier in the US on 25 October 2023. Apple TV+, Apple Arcade and Apple
+      News+ went up the same day.
+    before: $16.95, $22.95 or $32.95 a month
+    after: $19.95, $25.95 or $37.95 a month
+    user_impact: >-
+      New US subscribers paid it from 25 October 2023, and existing ones 30 days later, on their next
+      renewal date.
+    company_said: >-
+      Apple said it was consistently adding high-quality entertainment, content and features to its
+      services.
+    severity: 1
+    status: in-force
+    regions: [US]
+    prices:
+      - { plan: individual-us, from: 16.95, to: 19.95 }
+      - { plan: family-us, from: 22.95, to: 25.95 }
+      - { plan: premier-us, from: 32.95, to: 37.95 }
+    sources:
+      - url: https://9to5mac.com/2023/10/25/apple-one-bundle-tv-arcade-news-price-increases/
+        publisher: 9to5Mac
+        kind: press
+        published: 2023-10-25
+        archive: https://web.archive.org/web/20231025145842/https://9to5mac.com/2023/10/25/apple-one-bundle-tv-arcade-news-price-increases/
+        quote: >-
+          The Apple One Individual bundle is now priced at $19.95/mo, Apple One Family costs
+          $25.95/mo, and Premier costs $37.95/mo.
+      - url: https://9to5mac.com/2023/10/25/apple-one-bundle-tv-arcade-news-price-increases/
+        publisher: 9to5Mac
+        kind: press
+        published: 2023-10-25
+        archive: https://web.archive.org/web/20231025145842/https://9to5mac.com/2023/10/25/apple-one-bundle-tv-arcade-news-price-increases/
+        quote: Apple One Individual used to cost $16.95
+      - url: https://9to5mac.com/2023/10/25/apple-one-bundle-tv-arcade-news-price-increases/
+        publisher: 9to5Mac
+        kind: press
+        published: 2023-10-25
+        archive: https://web.archive.org/web/20231025145842/https://9to5mac.com/2023/10/25/apple-one-bundle-tv-arcade-news-price-increases/
+        quote: >-
+          Existing subscribers will see these price increases 30 days later, on their next renewal
+          date.
+      - url: https://9to5mac.com/2023/10/25/apple-one-bundle-tv-arcade-news-price-increases/
+        publisher: 9to5Mac
+        kind: press
+        published: 2023-10-25
+        archive: https://web.archive.org/web/20231025145842/https://9to5mac.com/2023/10/25/apple-one-bundle-tv-arcade-news-price-increases/
+        quote: >-
+          by consistently adding high-quality entertainment, content, and innovative features to our
+          services.
+      - url: https://www.apple.com/apple-one/
+        publisher: Apple
+        kind: pricing-page
+        published: 2023-11-01
+        archive: https://web.archive.org/web/20231101050718/https://www.apple.com/apple-one/
+        quote: Premier $37.95 /mo. per month
+    added: 2026-12-04
+    updated: 2026-12-04
+    sources_checked: 2026-12-04
+    status_checked: 2026-12-04
+
+  - id: family-premier-price-2026
+    date: 2026-07-17
+    date_kind: announced
+    category: price-rise
+    title: Apple One Family goes from $25.95 to $27.95 a month in the US, and Premier to $39.95
+    what_changed: >-
+      Apple One Family went from $25.95 to $27.95 a month and Premier from $37.95 to $39.95 in the
+      US on 17 July 2026, while Individual stayed at $19.95. Apple Music went up the same day.
+    before: $25.95 or $37.95 a month
+    after: $27.95 or $39.95 a month
+    user_impact: Subscribers on the Family and Premier plans, while Individual stayed the same.
+    company_said: Apple said Apple Music's rise was a result of rising licensing costs.
+    severity: 1
+    status: in-force
+    regions: [US]
+    prices:
+      - { plan: family-us, from: 25.95, to: 27.95 }
+      - { plan: premier-us, from: 37.95, to: 39.95 }
+    sources:
+      - url: https://9to5mac.com/2026/07/17/apple-raises-prices-for-apple-music-and-apple-one-subscriptions/
+        publisher: 9to5Mac
+        kind: press
+        published: 2026-07-17
+        archive: https://web.archive.org/web/20261203141528/https://9to5mac.com/2026/07/17/apple-raises-prices-for-apple-music-and-apple-one-subscriptions/
+        quote: >-
+          Apple One Individual : $19.95 (unchanged) Family : $27.95 (up from $25.95) Premier :
+          $39.95 (up from $37.95)
+      - url: https://9to5mac.com/2026/07/17/apple-raises-prices-for-apple-music-and-apple-one-subscriptions/
+        publisher: 9to5Mac
+        kind: press
+        published: 2026-07-17
+        archive: https://web.archive.org/web/20261203141528/https://9to5mac.com/2026/07/17/apple-raises-prices-for-apple-music-and-apple-one-subscriptions/
+        quote: >-
+          As a result of rising licensing costs, Apple Music is increasing its subscription price
+          beginning today.
+      - url: https://www.apple.com/apple-one/
+        publisher: Apple
+        kind: pricing-page
+        published: 2026-08-01
+        archive: https://web.archive.org/web/20260801002303/https://www.apple.com/apple-one/
+        quote: Premier $39.95 /mo. per month
+    added: 2026-12-04
+    updated: 2026-12-04
+    sources_checked: 2026-12-04
+    status_checked: 2026-12-04
+
+  - id: individual-price-2026
+    date: 2026-08-28
+    date_kind: announced
+    category: price-rise
+    title: Apple One Individual goes from $19.95 to $21.95 a month in the US
+    what_changed: >-
+      Apple One Individual went from $19.95 to $21.95 a month in the US on 28 August 2026, a few
+      weeks after Family and Premier went up. Apple TV went up the same day.
+    before: $19.95 a month
+    after: $21.95 a month
+    user_impact: >-
+      New US subscribers paid it from 28 August 2026, and Apple said existing ones would be told
+      about a month before they were charged it.
+    severity: 1
+    status: in-force
+    regions: [US]
+    prices:
+      - { plan: individual-us, from: 19.95, to: 21.95 }
+    sources:
+      - url: https://9to5mac.com/2026/08/28/apple-announces-price-increase-for-apple-tv-and-apple-one-subscriptions/
+        publisher: 9to5Mac
+        kind: press
+        published: 2026-08-28
+        archive: https://web.archive.org/web/20260828141916/https://9to5mac.com/2026/08/28/apple-announces-price-increase-for-apple-tv-and-apple-one-subscriptions/
+        quote: >-
+          Apple One Individual : $21.95 (up from $19.95) Prices for other Apple One plans are
+          unchanged.
+      - url: https://9to5mac.com/2026/08/28/apple-announces-price-increase-for-apple-tv-and-apple-one-subscriptions/
+        publisher: 9to5Mac
+        kind: press
+        published: 2026-08-28
+        archive: https://web.archive.org/web/20260828141916/https://9to5mac.com/2026/08/28/apple-announces-price-increase-for-apple-tv-and-apple-one-subscriptions/
+        quote: >-
+          Apple says existing subscribers will be notified of the price increase about a month
+          before they are charged the new price.
+      - url: https://www.apple.com/apple-one/
+        publisher: Apple
+        kind: pricing-page
+        published: 2026-10-01
+        archive: https://web.archive.org/web/20261001044635/https://www.apple.com/apple-one/
+        quote: Individual $21.95 /mo. per month
+    added: 2026-12-04
+    updated: 2026-12-04
+    sources_checked: 2026-12-04
+    status_checked: 2026-12-04
