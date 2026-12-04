@@ -216,3 +216,130 @@ changes:
     sources_checked: 2026-11-20
     status_checked: 2026-11-20
 
+
+  - id: search-history-ai-training
+    date: 2026-06
+    date_kind: announced
+    category: ai
+    title: Google trains generative AI on Search services history unless people opt out
+    what_changed: >-
+      Google emailed users in June 2026 about new Search Services History settings, which can save
+      searches and media and are used to train its generative AI. Rolling out over the following
+      months across Search, Maps, Shopping, Flights, Hotels, Translate and News, they copied each
+      person's old choices, so anyone with Web & App Activity on had Search Services History
+      switched on, and turning the history off was the only way to keep future searches out of
+      training. On 30 November
+      2026 Google said a separate training opt-out would roll out globally over the coming months.
+    user_impact: >-
+      People with Web & App Activity on, outside school accounts, had their Search services history
+      used for training as the settings reached them, Google Lens images and voice searches could be
+      saved too, and training data made from their media can be kept for up to 4 years after they
+      delete the activity.
+    company_said: >-
+      Google told Wired the new settings help people get more relevant results and revisit their
+      searches.
+    severity: 1
+    status: in-force
+    related: [linkedin/ai-training-default]
+    sources:
+      - url: https://support.google.com/websearch/answer/17025248
+        publisher: Google Search Help
+        kind: primary
+        published: 2026-11-22
+        archive: https://web.archive.org/web/20261122052703/https://support.google.com/websearch/answer/17025248
+        quote: >-
+          Search Services History may now include media (like images and audio) from your
+          interactions, depending on your settings.
+      - url: https://support.google.com/websearch/answer/17025248
+        publisher: Google Search Help
+        kind: primary
+        published: 2026-11-22
+        archive: https://web.archive.org/web/20261122052703/https://support.google.com/websearch/answer/17025248
+        quote: If these were on, these new settings are also on.
+      - url: https://support.google.com/websearch/answer/17025248
+        publisher: Google Search Help
+        kind: primary
+        published: 2026-11-22
+        archive: https://web.archive.org/web/20261122052703/https://support.google.com/websearch/answer/17025248
+        quote: which include Search, Maps, Shopping, Flights, Hotels, Translate, and News
+      - url: https://support.google.com/websearch/answer/17024959
+        publisher: Google Search Help
+        kind: primary
+        published: 2026-11-22
+        archive: https://web.archive.org/web/20261122131426/https://support.google.com/websearch/answer/17024959
+        quote: such as training generative AI models
+      - url: https://support.google.com/websearch/answer/17024959
+        publisher: Google Search Help
+        kind: primary
+        published: 2026-11-22
+        archive: https://web.archive.org/web/20261122131426/https://support.google.com/websearch/answer/17024959
+        quote: >-
+          When Search Services History is off, your future activity won't be used to train Google’s
+          generative AI models, unless you provide feedback.
+      - url: https://support.google.com/websearch/answer/17024959
+        publisher: Google Search Help
+        kind: primary
+        published: 2026-11-22
+        archive: https://web.archive.org/web/20261122131426/https://support.google.com/websearch/answer/17024959
+        quote: >-
+          If you got your Google Account through your educational institution, Google does not use
+          your Search Services History data to train generative AI models.
+      - url: https://techcrunch.com/2026/07/06/if-you-use-google-youre-training-its-ai-heres-how-to-opt-out/
+        publisher: TechCrunch
+        kind: press
+        published: 2026-07-06
+        archive: https://web.archive.org/web/20261107070831/https://techcrunch.com/2026/07/06/if-you-use-google-youre-training-its-ai-heres-how-to-opt-out/
+        quote: announced in June via a customer email
+      - url: https://www.wired.com/story/how-to-opt-out-of-google-search-new-ai-data-training/
+        publisher: Wired
+        kind: press
+        published: 2026-06-24
+        archive: https://web.archive.org/web/20261102041203/https://www.wired.com/story/how-to-opt-out-of-google-search-new-ai-data-training/
+        quote: It’s part of Google’s global rollout happening over the next few months
+      - url: https://www.wired.com/story/how-to-opt-out-of-google-search-new-ai-data-training/
+        publisher: Wired
+        kind: press
+        published: 2026-06-24
+        archive: https://web.archive.org/web/20261102041203/https://www.wired.com/story/how-to-opt-out-of-google-search-new-ai-data-training/
+        quote: >-
+          This includes things like Google Lens images, recordings from Search Live or Translate
+          speaking practice, content you upload, and voice searches.
+      - url: https://www.wired.com/story/how-to-opt-out-of-google-search-new-ai-data-training/
+        publisher: Wired
+        kind: press
+        published: 2026-06-24
+        archive: https://web.archive.org/web/20261102041203/https://www.wired.com/story/how-to-opt-out-of-google-search-new-ai-data-training/
+        quote: This training data will be kept for up to 4 years, even if you delete the original activity
+      - url: https://www.wired.com/story/how-to-opt-out-of-google-search-new-ai-data-training/
+        publisher: Wired
+        kind: press
+        published: 2026-06-24
+        archive: https://web.archive.org/web/20261102041203/https://www.wired.com/story/how-to-opt-out-of-google-search-new-ai-data-training/
+        quote: These new settings help users get more relevant results and revisit their searches
+      - url: https://blog.google/products-and-platforms/products/search/search-services-history-controls/
+        publisher: Google
+        kind: primary
+        published: 2026-11-30
+        archive: https://web.archive.org/web/20261203065613/https://blog.google/products-and-platforms/products/search/search-services-history-controls/
+        quote: >-
+          you can keep your Search Services History on and opt out of having your future activity in
+          Search services (including Google Search, Maps, and Shopping) used to train generative AI
+          models
+      - url: https://blog.google/products-and-platforms/products/search/search-services-history-controls/
+        publisher: Google
+        kind: primary
+        published: 2026-11-30
+        archive: https://web.archive.org/web/20261203065613/https://blog.google/products-and-platforms/products/search/search-services-history-controls/
+        quote: This new setting will be rolling out globally over the coming months.
+      - url: https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/
+        publisher: TechCrunch
+        kind: press
+        published: 2026-11-30
+        archive: https://web.archive.org/web/20261202071519/https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/
+        quote: >-
+          allowed the tech giant to train its AI models on users’ search history unless they turned
+          off search history entirely
+    added: 2026-12-04
+    updated: 2026-12-04
+    sources_checked: 2026-12-04
+    status_checked: 2026-12-04
