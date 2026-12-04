@@ -1,0 +1,117 @@
+service: microsoft-store
+name: Microsoft Store
+company: microsoft
+url: https://apps.microsoft.com
+wikipedia: https://en.wikipedia.org/wiki/Microsoft_Store
+
+changes:
+  - id: ebooks-deleted
+    date: 2019-07-02
+    date_kind: reported
+    category: bricked
+    title: Microsoft closes its e-book store and removes bought and free e-books, with refunds
+    question: When did Microsoft delete people's e-books?
+    what_changed: >-
+      Microsoft began refunding e-books from the Microsoft Store in July 2019, which its FAQ said was
+      when they'd be removed from Microsoft Edge. It had closed the store's books category on 2 April
+      2019, and Thurrott reported on 2 July that the refunds had begun, with an email for each book,
+      free ones included at $0.
+    before: E-books bought or downloaded free from the Microsoft Store, read in Edge
+    after: No books category, and bought and free e-books removed from Edge as Microsoft refunded them
+    user_impact: >-
+      People who'd bought or downloaded free e-books from the Microsoft Store lost them as the refunds
+      went through, along with any notes they'd made in them. Microsoft refunded eligible buyers the
+      original purchase price, to their payment method or as Microsoft account credit, plus a $25
+      credit if they'd annotated a book before 2 April 2019.
+    company_said: >-
+      Microsoft's FAQ said "Unfortunately, this means that starting July 2019 your ebooks will no
+      longer be available to read, but you'll get a full refund for all book purchases." NPR reported
+      that it hadn't given a reason for the closure.
+    severity: 4
+    status: in-force
+    related: [kindle/orwell-books-deleted, playstation/discovery-removal]
+    sources:
+      - url: https://support.microsoft.com/en-us/help/4497396/books-in-microsoft-store-faq
+        publisher: Microsoft
+        kind: primary
+        published: 2019-04-02
+        archive: https://web.archive.org/web/20190406010223/https://support.microsoft.com/en-us/help/4497396/books-in-microsoft-store-faq
+        quote: >-
+          Starting April 2, 2019, the books category in Microsoft Store will be closing. Unfortunately,
+          this means that starting July 2019 your ebooks will no longer be available to read, but you'll
+          get a full refund for all book purchases.
+      - url: https://support.microsoft.com/en-us/help/4497396/books-in-microsoft-store-faq
+        publisher: Microsoft
+        kind: primary
+        published: 2019-04-02
+        archive: https://web.archive.org/web/20190406010223/https://support.microsoft.com/en-us/help/4497396/books-in-microsoft-store-faq
+        quote: >-
+          You can continue to read books you've purchased until July 2019 when they will no longer be
+          available, and you will receive a full refund of the original purchase price.
+      - url: https://support.microsoft.com/en-us/help/4497396/books-in-microsoft-store-faq
+        publisher: Microsoft
+        kind: primary
+        published: 2019-04-02
+        archive: https://web.archive.org/web/20190406010223/https://support.microsoft.com/en-us/help/4497396/books-in-microsoft-store-faq
+        quote: >-
+          Mark-ups and annotations made in books acquired from Microsoft Store will be available until
+          early July 2019 when your books are removed from Microsoft Edge.
+      - url: https://support.microsoft.com/en-us/help/4497396/books-in-microsoft-store-faq
+        publisher: Microsoft
+        kind: primary
+        published: 2019-04-02
+        archive: https://web.archive.org/web/20190406010223/https://support.microsoft.com/en-us/help/4497396/books-in-microsoft-store-faq
+        quote: >-
+          You can continue to read free books you've downloaded until July 2019 when they will no
+          longer be accessible.
+      - url: https://support.microsoft.com/en-us/help/4497396/books-in-microsoft-store-faq
+        publisher: Microsoft
+        kind: primary
+        published: 2019-04-02
+        archive: https://web.archive.org/web/20190406010223/https://support.microsoft.com/en-us/help/4497396/books-in-microsoft-store-faq
+        quote: >-
+          If you have made mark-ups or annotations in any of your acquired books prior to April 2, 2019,
+          you'll receive an additional $25 credit to your Microsoft account at the same time refunds are
+          processed.
+      - url: https://support.microsoft.com/en-us/help/4497396/books-in-microsoft-store-faq
+        publisher: Microsoft
+        kind: primary
+        published: 2019-04-02
+        archive: https://web.archive.org/web/20190406010223/https://support.microsoft.com/en-us/help/4497396/books-in-microsoft-store-faq
+        quote: >-
+          Your books will be removed from Microsoft Edge when Microsoft processes the refunds.
+      - url: https://www.theverge.com/2019/4/2/18292177/microsoft-ebooks-refund-stops-selling-digital-books-store
+        publisher: The Verge
+        kind: press
+        published: 2019-04-02
+        archive: https://web.archive.org/web/20190402172542/https://www.theverge.com/2019/4/2/18292177/microsoft-ebooks-refund-stops-selling-digital-books-store
+        quote: >-
+          Starting today, Microsoft is ending all ebook sales in its Microsoft Store for Windows PCs.
+          Previously purchased ebooks will be removed from users’ libraries in early July. Even free ones
+          will be deleted.
+      - url: https://www.thurrott.com/cloud/web-browsers/microsoft-edge/209622/microsoft-issues-ebook-refunds
+        publisher: Thurrott.com
+        kind: press
+        published: 2019-07-02
+        archive: https://web.archive.org/web/20190723172335/https://www.thurrott.com/cloud/web-browsers/microsoft-edge/209622/microsoft-issues-ebook-refunds
+        quote: >-
+          Microsoft has begun issuing refunds to customers who purchased ebooks from its online store.
+      - url: https://www.thurrott.com/cloud/web-browsers/microsoft-edge/209622/microsoft-issues-ebook-refunds
+        publisher: Thurrott.com
+        kind: press
+        published: 2019-07-02
+        archive: https://web.archive.org/web/20190723172335/https://www.thurrott.com/cloud/web-browsers/microsoft-edge/209622/microsoft-issues-ebook-refunds
+        quote: >-
+          But if you did purchase ebooks from the company, you can expect to get one email for each
+          ebook, including free books that come with a $0 refund.
+      - url: https://www.npr.org/2019/07/07/739316746/microsoft-closes-the-book-on-its-e-library-erasing-all-user-content
+        publisher: NPR
+        kind: press
+        published: 2019-07-07
+        archive: https://web.archive.org/web/20190707202654/https://www.npr.org/2019/07/07/739316746/microsoft-closes-the-book-on-its-e-library-erasing-all-user-content
+        quote: >-
+          The company has not provided a reason for the closure.
+    added: 2026-12-04
+    updated: 2026-12-04
+    sources_checked: 2026-12-04
+    status_checked: 2026-12-04
