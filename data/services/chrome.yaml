@@ -6,6 +6,154 @@ crw: https://consumerrights.wiki/w/Google_Chrome
 wikipedia: https://en.wikipedia.org/wiki/Google_Chrome
 
 changes:
+  - id: auto-sign-in
+    date: 2018-09-04
+    date_kind: effective
+    category: tracking
+    title: Chrome 69 signs you in to the browser when you sign in to a Google website
+    what_changed: >-
+      From Chrome 69, released on 4 September 2018, signing in to a Google website such as Gmail
+      signed you in to Chrome itself as well. Clearing your cookies also left Google's sign-in
+      cookies in place, so you stayed signed in. Chrome sync stayed off unless you turned it on.
+    before: Signing in to Chrome was a separate step you chose to take
+    after: Signing in to Gmail signed you in to Chrome too
+    user_impact: >-
+      Chrome users who signed in to Gmail, YouTube or another Google service were signed in to the
+      browser without being told, which critics said put turning on Chrome sync, and with it
+      sending their browsing history to Google, a single accidental click away.
+    company_said: >-
+      Google said it was to stop people on shared devices, like a family computer, from searching
+      or browsing into a different person's synced account, and that it didn't turn on Chrome sync.
+    severity: 1
+    status: reversed
+    reversed:
+      date: '2024'
+      what: >-
+        Google said in September 2018 that Chrome 70 would add a setting to turn the linking off,
+        and that clearing cookies would sign you out. The setting was there by June 2024, when
+        Chrome's help page still said signing in to Gmail signed you in to Chrome automatically.
+        By December 2024 the page said you may be asked whether you also want to sign in to
+        Chrome, with Sign in, Don't sign in and Ask every time to choose from.
+      sources:
+        - url: https://www.blog.google/products/chrome/product-updates-based-your-feedback/
+          publisher: Google
+          kind: primary
+          published: 2018-09-26
+          archive: https://web.archive.org/web/20180926233149/https://www.blog.google/products/chrome/product-updates-based-your-feedback/
+          quote: >-
+            we're adding a control that allows users to turn off linking web-based sign-in with
+            browser-based sign-in
+        - url: https://www.blog.google/products/chrome/product-updates-based-your-feedback/
+          publisher: Google
+          kind: primary
+          published: 2018-09-26
+          archive: https://web.archive.org/web/20180926233149/https://www.blog.google/products/chrome/product-updates-based-your-feedback/
+          quote: >-
+            We will change this behavior that so all cookies are deleted and you will be signed
+            out.
+        - url: https://support.google.com/chrome/answer/9159867
+          publisher: Google Chrome Help
+          kind: primary
+          published: 2024-06-17
+          archive: https://web.archive.org/web/20240617140701/https://support.google.com/chrome/answer/9159867
+          quote: >-
+            When you sign in to your Google Account, through a service like Gmail, you'll be
+            automatically signed in to Chrome.
+        - url: https://support.google.com/chrome/answer/9159867
+          publisher: Google Chrome Help
+          kind: primary
+          published: 2024-06-17
+          archive: https://web.archive.org/web/20240617140701/https://support.google.com/chrome/answer/9159867
+          quote: Under "Other Google services," turn off Allow Chrome sign-in
+        - url: https://support.google.com/chrome/answer/9159867?hl=en&co=GENIE.Platform%3DDesktop
+          publisher: Google Chrome Help
+          kind: primary
+          published: 2024-12-10
+          archive: https://web.archive.org/web/20241210161823/https://support.google.com/chrome/answer/9159867?hl=en&authuser=3&ref_topic=7439538&co=GENIE.Platform%3DDesktop
+          quote: >-
+            When you sign in to your Google Account through a Google service, like Gmail, you may
+            be asked if you also want to sign in to Chrome.
+        - url: https://support.google.com/chrome/answer/9159867?hl=en&co=GENIE.Platform%3DDesktop
+          publisher: Google Chrome Help
+          kind: primary
+          published: 2024-12-10
+          archive: https://web.archive.org/web/20241210161823/https://support.google.com/chrome/answer/9159867?hl=en&authuser=3&ref_topic=7439538&co=GENIE.Platform%3DDesktop
+          quote: "Ask every time : To have Chrome ask you every time."
+    sources:
+      - url: https://www.blog.google/products/chrome/product-updates-based-your-feedback/
+        publisher: Google
+        kind: primary
+        published: 2018-09-26
+        archive: https://web.archive.org/web/20180926233149/https://www.blog.google/products/chrome/product-updates-based-your-feedback/
+        quote: >-
+          Now, when you sign into any Google website, you're also signed into Chrome with the same
+          account.
+      - url: https://www.blog.google/products/chrome/product-updates-based-your-feedback/
+        publisher: Google
+        kind: primary
+        published: 2018-09-26
+        archive: https://web.archive.org/web/20180926233149/https://www.blog.google/products/chrome/product-updates-based-your-feedback/
+        quote: >-
+          In the current version of Chrome, we keep the Google auth cookies to allow you to stay
+          signed in after cookies are cleared.
+      - url: https://www.blog.google/products/chrome/product-updates-based-your-feedback/
+        publisher: Google
+        kind: primary
+        published: 2018-09-26
+        archive: https://web.archive.org/web/20180926233149/https://www.blog.google/products/chrome/product-updates-based-your-feedback/
+        quote: >-
+          We think these UI changes help prevent users from inadvertently performing searches or
+          navigating to websites that could be saved to a different user's synced account.
+      - url: https://chromereleases.googleblog.com/2018/09/stable-channel-update-for-desktop.html
+        publisher: Chrome Releases
+        kind: primary
+        published: 2018-09-04
+        archive: https://web.archive.org/web/20180904230058/https://chromereleases.googleblog.com/2018/09/stable-channel-update-for-desktop.html
+        quote: >-
+          The Chrome team is delighted to announce the promotion of Chrome 69 to the stable channel
+          for Windows, Mac and Linux.
+      - url: https://www.theverge.com/2018/9/24/17895536/google-chrome-69-log-in-sync-password-user-data-privacy
+        publisher: The Verge
+        kind: press
+        published: 2018-09-24
+        archive: https://web.archive.org/web/20180924173810/https://www.theverge.com/2018/9/24/17895536/google-chrome-69-log-in-sync-password-user-data-privacy
+        quote: >-
+          But with Chrome 69, the latest version of the browser, whenever someone logs in to a
+          Google service like Gmail or YouTube, they are now automatically logged in to Chrome as
+          well.
+      - url: https://www.theverge.com/2018/9/24/17895536/google-chrome-69-log-in-sync-password-user-data-privacy
+        publisher: The Verge
+        kind: press
+        published: 2018-09-24
+        archive: https://web.archive.org/web/20180924173810/https://www.theverge.com/2018/9/24/17895536/google-chrome-69-log-in-sync-password-user-data-privacy
+        quote: >-
+          Green says that despite the fact that Chrome Sync isn't automatically turned on, the end
+          effect is still to nudge users into sharing more data.
+      - url: https://www.theverge.com/2018/9/24/17895536/google-chrome-69-log-in-sync-password-user-data-privacy
+        publisher: The Verge
+        kind: press
+        published: 2018-09-24
+        archive: https://web.archive.org/web/20180924173810/https://www.theverge.com/2018/9/24/17895536/google-chrome-69-log-in-sync-password-user-data-privacy
+        quote: into something I can now do with a single accidental click.
+      - url: https://www.theverge.com/2018/9/24/17895536/google-chrome-69-log-in-sync-password-user-data-privacy
+        publisher: The Verge
+        kind: press
+        published: 2018-09-24
+        archive: https://web.archive.org/web/20180924173810/https://www.theverge.com/2018/9/24/17895536/google-chrome-69-log-in-sync-password-user-data-privacy
+        quote: >-
+          Doing so means users can sync information like bookmarks, passwords, and browsing history
+          between devices
+      - url: https://www.theverge.com/2018/9/24/17895536/google-chrome-69-log-in-sync-password-user-data-privacy
+        publisher: The Verge
+        kind: press
+        published: 2018-09-24
+        archive: https://web.archive.org/web/20180924173810/https://www.theverge.com/2018/9/24/17895536/google-chrome-69-log-in-sync-password-user-data-privacy
+        quote: In past versions of the browser, this was a voluntary step.
+    added: 2026-12-04
+    updated: 2026-12-04
+    sources_checked: 2026-12-04
+    status_checked: 2026-12-04
+
   - id: chromium-sync-cutoff
     date: 2021-01-15
     date_kind: announced
