@@ -1,0 +1,115 @@
+service: apple-arcade
+name: Apple Arcade
+company: apple
+url: https://www.apple.com/apple-arcade/
+wikipedia: https://en.wikipedia.org/wiki/Apple_Arcade
+
+plans:
+  - id: monthly-us
+    name: Apple Arcade (monthly)
+    region: US
+    currency: USD
+    billing: month
+    since: 2019-09-19
+    price: 4.99
+    source:
+      url: https://www.apple.com/newsroom/2019/09/apple-arcade-invites-you-to-play-something-extraordinary/
+      publisher: Apple Newsroom
+      kind: primary
+      published: 2019-09-10
+      archive: https://web.archive.org/web/20190911101145/https://www.apple.com/newsroom/2019/09/apple-arcade-invites-you-to-play-something-extraordinary/
+      quote: >-
+        Groundbreaking Game Subscription Service Launches on the App Store for $4.99 per Month on
+        September 19
+
+  - id: annual-us
+    name: Apple Arcade (annual)
+    region: US
+    currency: USD
+    billing: year
+    since: 2019-12-16
+    price: 49.99
+    source:
+      url: https://9to5mac.com/2019/12/16/apple-arcade-annual-subscription/
+      publisher: 9to5Mac
+      kind: press
+      published: 2019-12-16
+      archive: https://web.archive.org/web/20191217183923/https://9to5mac.com/2019/12/16/apple-arcade-annual-subscription/
+      quote: >-
+        You can now take out an Apple Arcade annual subscription for $49.99 per year, instead of
+        $4.99 per month.
+
+changes:
+  - id: price-2023
+    date: 2023-10-25
+    date_kind: announced
+    category: price-rise
+    title: Apple Arcade goes from $4.99 to $6.99 a month in the US, its first rise
+    what_changed: >-
+      Apple Arcade went from $4.99 to $6.99 a month in the US on 25 October 2023, its first rise
+      since it launched in 2019. The annual plan stayed at $49.99, and Apple TV+, Apple News+ and
+      Apple One went up the same day.
+    before: $4.99 a month
+    after: $6.99 a month
+    user_impact: >-
+      New US subscribers paid it from 25 October 2023, and existing ones 30 days later, on their next
+      renewal date.
+    company_said: >-
+      Apple said Arcade had nearly tripled the titles it had when it launched in 2019.
+    severity: 2
+    status: in-force
+    regions: [US]
+    prices:
+      - { plan: monthly-us, from: 4.99, to: 6.99 }
+    sources:
+      - url: https://9to5mac.com/2023/10/25/apple-one-bundle-tv-arcade-news-price-increases/
+        publisher: 9to5Mac
+        kind: press
+        published: 2023-10-25
+        archive: https://web.archive.org/web/20231025145842/https://9to5mac.com/2023/10/25/apple-one-bundle-tv-arcade-news-price-increases/
+        quote: Apple Arcade has gone up from $4.99 to $6.99
+      - url: https://9to5mac.com/2023/10/25/apple-one-bundle-tv-arcade-news-price-increases/
+        publisher: 9to5Mac
+        kind: press
+        published: 2023-10-25
+        archive: https://web.archive.org/web/20231025145842/https://9to5mac.com/2023/10/25/apple-one-bundle-tv-arcade-news-price-increases/
+        quote: >-
+          This is the first time Arcade and News+ price has been adjusted since their launch in
+          2019.
+      - url: https://9to5mac.com/2023/10/25/apple-one-bundle-tv-arcade-news-price-increases/
+        publisher: 9to5Mac
+        kind: press
+        published: 2023-10-25
+        archive: https://web.archive.org/web/20231025145842/https://9to5mac.com/2023/10/25/apple-one-bundle-tv-arcade-news-price-increases/
+        quote: >-
+          Existing subscribers will see these price increases 30 days later, on their next renewal
+          date.
+      - url: https://9to5mac.com/2023/10/25/apple-one-bundle-tv-arcade-news-price-increases/
+        publisher: 9to5Mac
+        kind: press
+        published: 2023-10-25
+        archive: https://web.archive.org/web/20231025145842/https://9to5mac.com/2023/10/25/apple-one-bundle-tv-arcade-news-price-increases/
+        quote: >-
+          nearly tripling the titles available when the service first debuted in 2019
+      - url: https://www.apple.com/apple-arcade/
+        publisher: Apple
+        kind: pricing-page
+        published: 2023-12-01
+        archive: https://web.archive.org/web/20231201000406/https://www.apple.com/apple-arcade/
+        quote: Free 1-month trial $6.99 /mo. per month
+      - url: https://www.apple.com/apple-arcade/
+        publisher: Apple
+        kind: pricing-page
+        published: 2024-06-01
+        archive: https://web.archive.org/web/20240601010405/https://www.apple.com/apple-arcade/
+        quote: $6.99 per month or $49.99 per year with the annual plan
+      - url: https://www.apple.com/apple-arcade/
+        publisher: Apple
+        kind: pricing-page
+        published: 2026-12-01
+        archive: https://web.archive.org/web/20261201101919/https://www.apple.com/apple-arcade/
+        quote: Family Sharing $6.99 /mo. per month
+    added: 2026-12-04
+    updated: 2026-12-04
+    sources_checked: 2026-12-04
+    status_checked: 2026-12-04
