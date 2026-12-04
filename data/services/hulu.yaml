@@ -109,3 +109,92 @@ changes:
     updated: 2026-12-01
     sources_checked: 2026-11-22
     status_checked: 2026-11-22
+
+  - id: price-2025
+    date: 2025-09-23
+    date_kind: reported
+    effective: 2025-10-21
+    category: price-rise
+    title: Standalone Hulu with ads goes from $9.99 to $11.99 a month in the US
+    what_changed: >-
+      Variety reported on 23 September 2025 that Disney would raise standalone US Hulu with ads from
+      $9.99 to $11.99 a month on 21 October 2025. Standalone Hulu without ads stayed at $18.99.
+    before: $9.99 a month with ads
+    after: $11.99 a month with ads
+    user_impact: >-
+      Standalone US Hulu with ads went up by 20%, while the plan without ads kept its price.
+    severity: 1
+    status: in-force
+    regions: [US]
+    related: [disney-plus/price-2025]
+    sources:
+      - url: https://variety.com/2025/tv/news/disney-plus-hulu-price-increases-october-2025-1236527241/
+        publisher: Variety
+        kind: press
+        published: 2025-09-23
+        archive: https://web.archive.org/web/20250923211622/https://variety.com/2025/tv/news/disney-plus-hulu-price-increases-october-2025-1236527241/
+        quote: >-
+          The Hulu standalone plan with ads is increasing from $9.99 to $11.99/month as of the same
+          date; the premium version of Hulu with no ads will remain at $18.99 per month.
+      - url: https://variety.com/2025/tv/news/disney-plus-hulu-price-increases-october-2025-1236527241/
+        publisher: Variety
+        kind: press
+        published: 2025-09-23
+        archive: https://web.archive.org/web/20250923211622/https://variety.com/2025/tv/news/disney-plus-hulu-price-increases-october-2025-1236527241/
+        quote: on Oct. 21, 2025
+    added: 2026-12-04
+    updated: 2026-12-04
+    sources_checked: 2026-12-04
+    status_checked: 2026-12-04
+
+  - id: price-2026
+    date: 2026-09-23
+    date_kind: effective
+    category: price-rise
+    title: Standalone Hulu without ads goes from $18.99 to $21.49 and with ads to $12.49 in the US
+    what_changed: >-
+      Disney raised standalone US Hulu without ads from $18.99 to $21.49 a month, and Hulu with ads
+      from $11.99 to $12.49, on 23 September 2026. New subscribers paid it straight away and existing ones from
+      their next monthly bill.
+    before: $11.99 a month with ads, $18.99 without
+    after: $12.49 a month with ads, $21.49 without
+    user_impact: Subscribers paid 13% more without ads and 4% more with ads.
+    severity: 1
+    status: in-force
+    regions: [US]
+    related: [disney-plus/price-2026]
+    sources:
+      - url: https://variety.com/2026/tv/news/disney-plus-hulu-price-increase-2026-1236873281/
+        publisher: Variety
+        kind: press
+        published: 2026-09-23
+        archive: https://web.archive.org/web/20260923162359/https://variety.com/2026/tv/news/disney-plus-hulu-price-increase-2026-1236873281/
+        quote: >-
+          Disney+ Premium and Hulu Premium, the plans without ads, are both increasing from $18.99
+          to $21.49/month, up 13%.
+      - url: https://variety.com/2026/tv/news/disney-plus-hulu-price-increase-2026-1236873281/
+        publisher: Variety
+        kind: press
+        published: 2026-09-23
+        archive: https://web.archive.org/web/20260923162359/https://variety.com/2026/tv/news/disney-plus-hulu-price-increase-2026-1236873281/
+        quote: >-
+          The ad-supported Disney+ and Hulu (SVOD only) plans are also getting a hike, from $11.99
+          to $12.49/month.
+      - url: https://variety.com/2026/tv/news/disney-plus-hulu-price-increase-2026-1236873281/
+        publisher: Variety
+        kind: press
+        published: 2026-09-23
+        archive: https://web.archive.org/web/20260923162359/https://variety.com/2026/tv/news/disney-plus-hulu-price-increase-2026-1236873281/
+        quote: >-
+          The Disney+ and Hulu price increases are effective Wednesday (Sept. 23) for new
+          subscribers. Existing customers will see the new pricing on their next monthly bill.
+      - url: https://arstechnica.com/gadgets/2026/09/disney-and-hulu-raise-prices-by-up-to-13-percent-after-doubling-profits/
+        publisher: Ars Technica
+        kind: press
+        published: 2026-09-23
+        archive: https://web.archive.org/web/20260923213553/https://arstechnica.com/gadgets/2026/09/disney-and-hulu-raise-prices-by-up-to-13-percent-after-doubling-profits/
+        quote: Disney+ and Hulu’s respective standalone plans with ads increased from $12 to $12.50.
+    added: 2026-12-04
+    updated: 2026-12-04
+    sources_checked: 2026-12-04
+    status_checked: 2026-12-04
