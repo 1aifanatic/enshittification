@@ -1,0 +1,253 @@
+service: iphone
+name: iPhone
+company: apple
+url: https://www.apple.com/iphone/
+wikipedia: https://en.wikipedia.org/wiki/IPhone
+
+changes:
+  - id: error-53
+    date: 2016-02-05
+    date_kind: reported
+    category: bricked
+    title: iOS updates and restores disable some iPhones repaired outside Apple with Error 53
+    what_changed: >-
+      Reports in February 2016 showed iOS updates and restores disabling some iPhones whose Touch ID
+      had been fixed outside Apple, with an "error 53" message. Apple's support page said an
+      unauthorised screen replacement could fail its Touch ID check and stop the update finishing,
+      and MacRumors said on 5 February that affected iPhone 6 owners lost all access to their phones.
+    user_impact: >-
+      People who'd had their iPhone's screen or Touch ID repaired outside Apple could be locked out
+      of the phone and its data, and Apple's page pointed them to out-of-warranty repair pricing.
+    company_said: >-
+      Apple first said the check kept the device and its Touch ID features secure, then that it was
+      a factory test that wasn't intended to affect customers.
+    severity: 4
+    status: reversed
+    reversed:
+      date: 2016-02-18
+      what: >-
+        Apple released an updated iOS 9.2.1 through iTunes that restored iPhones and iPads disabled
+        by error 53, left Touch ID off until an Apple-authorised repair, and told people who'd paid
+        for an out-of-warranty replacement to ask Apple Support about a reimbursement.
+      sources:
+        - url: https://support.apple.com/en-us/HT205628
+          publisher: Apple Support
+          kind: primary
+          published: 2016-02-19
+          archive: https://web.archive.org/web/20160220180900/https://support.apple.com/en-us/HT205628
+          quote: >-
+            For anyone who experienced error 53, Apple has released an update to iOS 9.2.1 to allow
+            you to successfully restore your device using iTunes on your Mac or PC.
+        - url: https://support.apple.com/en-us/HT205628
+          publisher: Apple Support
+          kind: primary
+          published: 2016-02-19
+          archive: https://web.archive.org/web/20160220180900/https://support.apple.com/en-us/HT205628
+          quote: >-
+            If you believe that you paid for an out-of-warranty device replacement based on an error
+            53 issue, contact Apple Support to ask about reimbursement.
+        - url: https://www.macrumors.com/2016/02/18/apple-ios-9-2-1-error-53-fix/
+          publisher: MacRumors
+          kind: press
+          published: 2016-02-18
+          archive: https://web.archive.org/web/20160218215859/http://www.macrumors.com/2016/02/18/apple-ios-9-2-1-error-53-fix/
+          quote: >-
+            Today's update will restore iPhones and iPads that have been disabled due to "error 53"
+            to full working condition and it will ensure that future iOS devices that have had
+            similar repairs will not be fully disabled. Touch ID will not, however, be accessible
+            until Apple-authorized repairs are made to a device affected by the issue.
+    sources:
+      - url: https://support.apple.com/en-us/HT205628
+        publisher: Apple Support
+        kind: primary
+        published: 2015-12-21
+        archive: https://web.archive.org/web/20160216015704/https://support.apple.com/en-us/HT205628
+        quote: >-
+          When iOS finds an unidentified or unexpected Touch ID module, the check fails. For example,
+          an unauthorized or faulty screen replacement could cause the check to fail.
+      - url: https://support.apple.com/en-us/HT205628
+        publisher: Apple Support
+        kind: primary
+        published: 2015-12-21
+        archive: https://web.archive.org/web/20160216015704/https://support.apple.com/en-us/HT205628
+        quote: >-
+          If the screen or any other part on your iPhone or iPad was replaced somewhere else, contact
+          Apple Support about pricing information for out-of-warranty repairs.
+      - url: https://support.apple.com/en-us/HT205628
+        publisher: Apple Support
+        kind: primary
+        published: 2015-12-21
+        archive: https://web.archive.org/web/20160216015704/https://support.apple.com/en-us/HT205628
+        quote: >-
+          This check keeps your device and the iOS features related to Touch ID secure.
+      - url: https://www.macrumors.com/2016/02/05/error-53-home-button-iphone-brick/
+        publisher: MacRumors
+        kind: press
+        published: 2016-02-05
+        archive: https://web.archive.org/web/20160205204107/http://www.macrumors.com/2016/02/05/error-53-home-button-iphone-brick/
+        quote: >-
+          Users who have had Touch ID on their iPhone 6 fixed by a non-Apple technician, and agreed to
+          update the iPhone to the most recent version of iOS, are facing an issue which essentially
+          prevents all access to the iPhone.
+      - url: https://support.apple.com/en-us/HT205628
+        publisher: Apple Support
+        kind: primary
+        published: 2016-02-19
+        archive: https://web.archive.org/web/20160220180900/https://support.apple.com/en-us/HT205628
+        quote: >-
+          This test was designed to check whether Touch ID works properly before the device leaves
+          the factory, and wasn't intended to affect customers.
+    added: 2026-12-04
+    updated: 2026-12-04
+    sources_checked: 2026-12-04
+    status_checked: 2026-12-04
+
+  - id: older-battery-slowdown
+    date: 2017-01-23
+    date_kind: effective
+    category: removed-feature
+    title: iOS 10.2.1 limits peak performance on iPhones with older batteries
+    question: Did Apple slow down iPhones with old batteries?
+    what_changed: >-
+      iOS 10.2.1, out on 23 January 2017, limited peak performance on iPhone 6, 6s and SE models when
+      their batteries could no longer handle peak loads. Apple explained it in December 2017, after
+      Geekbench showed lower scores on older iPhones, said it had brought the same to the iPhone 7 in
+      iOS 11.2, and apologised for how it had communicated it. iOS 11.3 in March 2018 added a switch to
+      turn it off once it had kicked in, which turns itself back on after another unexpected shutdown.
+    before: Unexpected shutdowns on some older batteries
+    after: Longer app launch times and lower frame rates
+    user_impact: >-
+      Some owners of the iPhone 6, 6 Plus, 6s, 6s Plus and SE, and later the 7 and 7 Plus, saw slower
+      phones on older batteries, which Geekbench warned would leave people thinking they needed a new
+      phone rather than a new battery.
+    company_said: >-
+      Apple said the feature's only intent was to prevent unexpected shutdowns, that it would never
+      degrade the user experience to drive upgrades, and cut out-of-warranty battery replacements
+      from $79 to $29 through 2018.
+    severity: 3
+    status: in-force
+    sources:
+      - url: https://www.apple.com/iphone-battery-and-performance/
+        publisher: Apple
+        kind: primary
+        published: 2017-12-28
+        archive: https://web.archive.org/web/20171228214625/https://www.apple.com/iphone-battery-and-performance/
+        quote: >-
+          About a year ago in iOS 10.2.1, we delivered a software update that improves power
+          management during peak workloads to avoid unexpected shutdowns on iPhone 6, iPhone 6 Plus,
+          iPhone 6s, iPhone 6s Plus, and iPhone SE. With the update, iOS dynamically manages the
+          maximum performance of some system components when needed to prevent a shutdown.
+      - url: https://www.apple.com/iphone-battery-and-performance/
+        publisher: Apple
+        kind: primary
+        published: 2017-12-28
+        archive: https://web.archive.org/web/20171228214625/https://www.apple.com/iphone-battery-and-performance/
+        quote: >-
+          We recently extended the same support for iPhone 7 and iPhone 7 Plus in iOS 11.2.
+      - url: https://www.apple.com/iphone-battery-and-performance/
+        publisher: Apple
+        kind: primary
+        published: 2017-12-28
+        archive: https://web.archive.org/web/20171228214625/https://www.apple.com/iphone-battery-and-performance/
+        quote: >-
+          and how we have communicated that process. We know that some of you feel Apple has let you
+          down. We apologize.
+      - url: https://www.apple.com/iphone-battery-and-performance/
+        publisher: Apple
+        kind: primary
+        published: 2017-12-28
+        archive: https://web.archive.org/web/20171228214625/https://www.apple.com/iphone-battery-and-performance/
+        quote: >-
+          Apple is reducing the price of an out-of-warranty iPhone battery replacement by $50
+      - url: https://www.apple.com/iphone-battery-and-performance/
+        publisher: Apple
+        kind: primary
+        published: 2017-12-28
+        archive: https://web.archive.org/web/20171228214625/https://www.apple.com/iphone-battery-and-performance/
+        quote: >-
+          from $79 to $29
+      - url: https://www.apple.com/iphone-battery-and-performance/
+        publisher: Apple
+        kind: primary
+        published: 2017-12-28
+        archive: https://web.archive.org/web/20171228214625/https://www.apple.com/iphone-battery-and-performance/
+        quote: >-
+          available worldwide through December 2018
+      - url: https://www.apple.com/iphone-battery-and-performance/
+        publisher: Apple
+        kind: primary
+        published: 2017-12-28
+        archive: https://web.archive.org/web/20171228214625/https://www.apple.com/iphone-battery-and-performance/
+        quote: >-
+          or degrade the user experience to drive customer upgrades
+      - url: https://support.apple.com/en-us/HT207482
+        publisher: Apple Support
+        kind: primary
+        published: 2017-01-23
+        archive: https://web.archive.org/web/20170123192023/https://support.apple.com/en-us/HT207482
+        quote: >-
+          Released January 23, 2017
+      - url: https://support.apple.com/en-us/HT208387
+        publisher: Apple Support
+        kind: primary
+        published: 2017-12-28
+        archive: https://web.archive.org/web/20171228223943/https://support.apple.com/en-us/HT208387
+        quote: >-
+          This feature's only intent is to prevent unexpected shutdowns so that the iPhone can still
+          be used.
+      - url: https://support.apple.com/en-us/HT208387
+        publisher: Apple Support
+        kind: primary
+        published: 2018-03-29
+        archive: https://web.archive.org/web/20180401223623/https://support.apple.com/en-us/HT208387
+        quote: >-
+          Longer app launch times
+      - url: https://support.apple.com/en-us/HT208387
+        publisher: Apple Support
+        kind: primary
+        published: 2018-03-29
+        archive: https://web.archive.org/web/20180401223623/https://support.apple.com/en-us/HT208387
+        quote: >-
+          Lower frame rates while scrolling
+      - url: https://support.apple.com/en-us/HT208387
+        publisher: Apple Support
+        kind: primary
+        published: 2018-03-29
+        archive: https://web.archive.org/web/20180401223623/https://support.apple.com/en-us/HT208387
+        quote: >-
+          Additionally, users can see if the performance management feature that dynamically manages
+          maximum performance to prevent unexpected shutdowns is on and can choose to turn it off.
+      - url: https://support.apple.com/en-us/HT208387
+        publisher: Apple Support
+        kind: primary
+        published: 2018-03-29
+        archive: https://web.archive.org/web/20180401223623/https://support.apple.com/en-us/HT208387
+        quote: >-
+          It will be turned on again automatically if an unexpected shutdown occurs.
+      - url: https://support.apple.com/en-us/HT208693
+        publisher: Apple Support
+        kind: primary
+        published: 2018-03-29
+        archive: https://web.archive.org/web/20180329175503/https://support.apple.com/en-us/HT208693
+        quote: >-
+          Released March 29, 2018
+      - url: https://www.geekbench.com/blog/2017/12/iphone-performance-and-battery-age/
+        publisher: Geekbench
+        kind: press
+        published: 2017-12-18
+        archive: https://web.archive.org/web/20171218171634/https://www.geekbench.com/blog/2017/12/iphone-performance-and-battery-age/
+        quote: >-
+          I believe (as do others) that Apple introduced a change to limit performance when battery
+          condition decreases past a certain point.
+      - url: https://www.geekbench.com/blog/2017/12/iphone-performance-and-battery-age/
+        publisher: Geekbench
+        kind: press
+        published: 2017-12-18
+        archive: https://web.archive.org/web/20171218171634/https://www.geekbench.com/blog/2017/12/iphone-performance-and-battery-age/
+        quote: >-
+          This fix will also cause users to think, "my phone is slow so I should replace it" not, "my
+          phone is slow so I should replace its battery".
+    added: 2026-12-04
+    updated: 2026-12-04
+    sources_checked: 2026-12-04
+    status_checked: 2026-12-04
