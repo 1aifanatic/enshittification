@@ -1,0 +1,64 @@
+service: comixology
+name: ComiXology
+company: amazon
+url: https://www.comixology.com
+wikipedia: https://en.wikipedia.org/wiki/ComiXology
+
+changes:
+  - id: ios-in-app-purchases-removed
+    date: 2014-04-26
+    date_kind: effective
+    category: removed-feature
+    title: ComiXology takes comic buying out of its iPhone and iPad app
+    question: When did ComiXology remove in-app purchases from its iOS app?
+    what_changed: >-
+      ComiXology replaced its iPhone and iPad app on 26 April 2014 with one that couldn't buy comics,
+      so purchases moved to comixology.com. Amazon had bought ComiXology earlier that month, and The
+      Verge said the change meant it didn't have to give Apple its 30 percent cut. ComiXology offered
+      past buyers a $5 credit to ease the move.
+    before: Buy comics in the iPhone and iPad app
+    after: Buy on comixology.com, then download to the app
+    user_impact: >-
+      iPhone and iPad users had to go to the website to buy comics, since paid comics could only be
+      added to a wish list in the app for buying online later.
+    severity: 2
+    status: in-force
+    sources:
+      - url: https://comixology.tumblr.com/post/83931330905/important-changes
+        publisher: ComiXology
+        kind: primary
+        published: 2014-04-26
+        archive: https://web.archive.org/web/20140429214924/http://comixology.tumblr.com:80/post/83931330905/important-changes
+        quote: >-
+          We have introduced a new comiXology iPhone and iPad Comics App and are retiring the old one.
+          iPhone and iPad users will now buy comics on comixology.com and download to the app.
+      - url: https://comixology.tumblr.com/post/83931330905/important-changes
+        publisher: ComiXology
+        kind: primary
+        published: 2014-04-26
+        archive: https://web.archive.org/web/20140429214924/http://comixology.tumblr.com:80/post/83931330905/important-changes
+        quote: >-
+          to thank our loyal customers and ease this transition, we are offering a $5 eGift Card credit
+          to all those who have purchased through the comiXology platform in the past.
+      - url: https://www.theverge.com/2014/4/26/5656468/comixology-ios-update-removes-in-app-purchases
+        publisher: The Verge
+        kind: press
+        published: 2014-04-26
+        archive: https://web.archive.org/web/20140427014252/http://www.theverge.com/2014/4/26/5656468/comixology-ios-update-removes-in-app-purchases
+        quote: >-
+          You can browse comics in the new app and download free comics directly, but paid comics can
+          only be added to your wish list for later purchase online.
+      - url: https://www.theverge.com/2014/4/26/5656468/comixology-ios-update-removes-in-app-purchases
+        publisher: The Verge
+        kind: press
+        published: 2014-04-26
+        archive: https://web.archive.org/web/20140427014252/http://www.theverge.com/2014/4/26/5656468/comixology-ios-update-removes-in-app-purchases
+        quote: >-
+          Apple's App Store policies demand that it receive a 30 percent cut of all in-app purchases
+          and subscriptions. By forcing its users to make purchases on the Comixology website, the
+          company doesn't have to give Apple a cut. Amazon — which just purchased Comixology earlier
+          this month
+    added: 2026-12-04
+    updated: 2026-12-04
+    sources_checked: 2026-12-04
+    status_checked: 2026-12-04
