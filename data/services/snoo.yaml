@@ -1,0 +1,136 @@
+service: snoo
+name: Snoo
+company: happiest-baby
+url: https://www.happiestbaby.com/products/snoo-smart-bassinet
+
+plans:
+  - id: premium-us
+    name: Premium App Subscription
+    region: US
+    currency: USD
+    billing: month
+    since: 2024-07
+    price: 19.99
+    source:
+      url: https://www.happiestbaby.com/blogs/snoo/premium-app-features
+      publisher: Happiest Baby
+      kind: pricing-page
+      published: 2024-07-16
+      archive: https://web.archive.org/web/20240716165807/https://www.happiestbaby.com/blogs/snoo/premium-app-features
+      quote: >-
+        can enjoy the Premium Happiest Baby App settings and features for $19.99/month
+
+changes:
+  - id: premium-app-paywall
+    date: 2024-07
+    date_kind: effective
+    category: paywall
+    title: Happiest Baby puts some Snoo app features behind a $19.99 monthly subscription
+    question: When did the Snoo start charging a subscription?
+    what_changed: >-
+      Happiest Baby began charging $19.99 a month in July 2024 for Premium app features on its Snoo
+      bassinet, including weaning mode and level lock. Buyers from Happiest Baby or a partner got 9
+      months of Premium free, while secondhand and borrowed Snoos needed the subscription for those
+      features. Some of the features had been free to Snoo users before.
+    before: Some app features free to Snoo users
+    after: $19.99 a month, with 9 months free for buyers from Happiest Baby
+    user_impact: >-
+      Parents using a secondhand or borrowed Snoo, which has a big resale market as a $1,700 bed,
+      needed the subscription for weaning mode, level lock and the other Premium settings, though the
+      bed itself kept working without it.
+    company_said: >-
+      Happiest Baby said you don't need Premium to get the Snoo's key benefits, since the bed has full
+      functionality and safety features without the app.
+    severity: 2
+    status: in-force
+    sources:
+      - url: https://www.happiestbaby.com/blogs/snoo/premium-app-features
+        publisher: Happiest Baby
+        kind: primary
+        published: 2024-07-16
+        archive: https://web.archive.org/web/20240716165807/https://www.happiestbaby.com/blogs/snoo/premium-app-features
+        quote: >-
+          Those who are not original purchasers (for example, secondhand buyers or those who are
+          borrowing their SNOO)
+      - url: https://www.happiestbaby.com/blogs/snoo/premium-app-features
+        publisher: Happiest Baby
+        kind: primary
+        published: 2024-07-16
+        archive: https://web.archive.org/web/20240716165807/https://www.happiestbaby.com/blogs/snoo/premium-app-features
+        quote: >-
+          can enjoy the Premium Happiest Baby App settings and features for $19.99/month
+      - url: https://www.happiestbaby.com/blogs/snoo/premium-app-features
+        publisher: Happiest Baby
+        kind: primary
+        published: 2024-07-16
+        archive: https://web.archive.org/web/20240716165807/https://www.happiestbaby.com/blogs/snoo/premium-app-features
+        quote: >-
+          bought it directly from Happiest Baby or an authorized partner before July 15, 2024
+      - url: https://www.happiestbaby.com/blogs/snoo/premium-app-features
+        publisher: Happiest Baby
+        kind: primary
+        published: 2024-07-16
+        archive: https://web.archive.org/web/20240716165807/https://www.happiestbaby.com/blogs/snoo/premium-app-features
+        quote: >-
+          will get a free 9-month Premium subscription
+      - url: https://www.happiestbaby.com/blogs/snoo/premium-app-features
+        publisher: Happiest Baby
+        kind: primary
+        published: 2024-07-16
+        archive: https://web.archive.org/web/20240716165807/https://www.happiestbaby.com/blogs/snoo/premium-app-features
+        quote: >-
+          Weaning Mode: This mode perfectly prepares babies for an easy transition to the crib.
+      - url: https://www.happiestbaby.com/blogs/snoo/premium-app-features
+        publisher: Happiest Baby
+        kind: primary
+        published: 2024-07-16
+        archive: https://web.archive.org/web/20240716165807/https://www.happiestbaby.com/blogs/snoo/premium-app-features
+        quote: >-
+          Level Lock: Keep SNOO's rhythms locked on your baby's favorite level
+      - url: https://www.thestar.com.my/tech/tech-news/2024/08/19/parents-rage-against-new-fee-to-keep-their-smart-bassinets-smart
+        publisher: The Star
+        kind: press
+        published: 2024-08-19
+        archive: https://web.archive.org/web/20240819020852/https://www.thestar.com.my/tech/tech-news/2024/08/19/parents-rage-against-new-fee-to-keep-their-smart-bassinets-smart
+        quote: >-
+          features that used to be available to Snoo users indefinitely, at no extra cost
+      - url: https://fortune.com/2024/08/22/snoo-sleeper-bassinet-added-monthly-subscription-parents-mad/
+        publisher: Fortune
+        kind: press
+        published: 2024-08-22
+        archive: https://web.archive.org/web/20240822093627/https://fortune.com/2024/08/22/snoo-sleeper-bassinet-added-monthly-subscription-parents-mad/
+        quote: >-
+          there is a massive online resale market for the smart sleepers
+      - url: https://fortune.com/2024/08/22/snoo-sleeper-bassinet-added-monthly-subscription-parents-mad/
+        publisher: Fortune
+        kind: press
+        published: 2024-08-22
+        archive: https://web.archive.org/web/20240822093627/https://fortune.com/2024/08/22/snoo-sleeper-bassinet-added-monthly-subscription-parents-mad/
+        quote: >-
+          since Happiest Baby introduced the subscription model in July
+      - url: https://fortune.com/2024/08/22/snoo-sleeper-bassinet-added-monthly-subscription-parents-mad/
+        publisher: Fortune
+        kind: press
+        published: 2024-08-22
+        archive: https://web.archive.org/web/20240822093627/https://fortune.com/2024/08/22/snoo-sleeper-bassinet-added-monthly-subscription-parents-mad/
+        quote: >-
+          This $1,700 cult bassinet just added a $20 monthly subscription
+      - url: https://fortune.com/2024/08/22/snoo-sleeper-bassinet-added-monthly-subscription-parents-mad/
+        publisher: Fortune
+        kind: press
+        published: 2024-08-22
+        archive: https://web.archive.org/web/20240822093627/https://fortune.com/2024/08/22/snoo-sleeper-bassinet-added-monthly-subscription-parents-mad/
+        quote: >-
+          You don't need a premium subscription to get the key benefits
+      - url: https://fortune.com/2024/08/22/snoo-sleeper-bassinet-added-monthly-subscription-parents-mad/
+        publisher: Fortune
+        kind: press
+        published: 2024-08-22
+        archive: https://web.archive.org/web/20240822093627/https://fortune.com/2024/08/22/snoo-sleeper-bassinet-added-monthly-subscription-parents-mad/
+        quote: >-
+          The bed has full functionality, safety features, and automatically responds to your baby's
+          needs without using WiFi or the app at all.
+    added: 2026-12-04
+    updated: 2026-12-04
+    sources_checked: 2026-12-04
+    status_checked: 2026-12-04

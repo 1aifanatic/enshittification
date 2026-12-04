@@ -325,3 +325,7 @@
   name: OpenAI
   url: https://openai.com
   wikipedia: https://en.wikipedia.org/wiki/OpenAI
+
+- id: happiest-baby
+  name: Happiest Baby
+  url: https://www.happiestbaby.com
