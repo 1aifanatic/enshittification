@@ -871,3 +871,113 @@ changes:
     updated: 2026-11-19
     sources_checked: 2026-11-19
     status_checked: 2026-11-19
+
+  - id: windows-10-end-of-support
+    date: 2025-10-14
+    date_kind: effective
+    category: removed-feature
+    title: Windows 10 support ends, and signing up for more updates needs a Microsoft account
+    question: When did Windows 10 support end?
+    what_changed: >-
+      Windows 10 stopped getting security updates when Microsoft ended support on 14 October 2025.
+      Personal PCs could keep getting them until 13 October 2026 through Extended Security Updates
+      (ESU), by signing in with a Microsoft account and then syncing PC settings, redeeming 1,000
+      Microsoft Rewards points or paying $30, while in the European Economic Area staying signed in
+      got it free. By July 2026 Microsoft's ESU page had moved the end to 12 October 2027.
+    before: Security updates for Windows 10
+    after: ESU updates to 12 October 2027, for PCs signed up with a Microsoft account
+    user_impact: >-
+      People using Windows 10 on their own PCs had to sign up for ESU with a Microsoft account to
+      keep getting security updates, and for PCs that don't meet Windows 11's requirements,
+      Microsoft's advice was ESU or a new device.
+    company_said: >-
+      Microsoft said ESU was there to keep Windows 10 PCs protected while people moved to Windows
+      11, and wasn't meant to be a long-term solution.
+    severity: 2
+    status: in-force
+    related: [windows/windows-11-home-account, windows/windows-10-new-pc-ads]
+    sources:
+      - url: https://support.microsoft.com/en-us/windows/windows-10-support-has-ended-on-october-14-2025-2ca8b313-1946-43d3-b55c-2b95b107f281
+        publisher: Microsoft Support
+        kind: primary
+        published: 2025-10-14
+        archive: https://web.archive.org/web/20251015073438/https://support.microsoft.com/en-us/windows/windows-10-support-has-ended-on-october-14-2025-2ca8b313-1946-43d3-b55c-2b95b107f281
+        quote: >-
+          Windows 10 has reached the end of support on October 14, 2025. At this point technical
+          assistance, feature updates and security updates is no longer provided.
+      - url: https://support.microsoft.com/en-us/windows/windows-10-support-has-ended-on-october-14-2025-2ca8b313-1946-43d3-b55c-2b95b107f281
+        publisher: Microsoft Support
+        kind: primary
+        published: 2025-10-14
+        archive: https://web.archive.org/web/20251015073438/https://support.microsoft.com/en-us/windows/windows-10-support-has-ended-on-october-14-2025-2ca8b313-1946-43d3-b55c-2b95b107f281
+        quote: >-
+          If devices do not meet the technical requirements to run on Windows 11, we recommend
+          that you enroll in the
+      - url: https://support.microsoft.com/en-us/windows/windows-10-support-has-ended-on-october-14-2025-2ca8b313-1946-43d3-b55c-2b95b107f281
+        publisher: Microsoft Support
+        kind: primary
+        published: 2025-10-14
+        archive: https://web.archive.org/web/20251015073438/https://support.microsoft.com/en-us/windows/windows-10-support-has-ended-on-october-14-2025-2ca8b313-1946-43d3-b55c-2b95b107f281
+        quote: >-
+          program or replace the device with one that supports Windows 11.
+      - url: https://www.microsoft.com/en-us/windows/extended-security-updates
+        publisher: Microsoft
+        kind: primary
+        published: 2025-10-19
+        archive: https://web.archive.org/web/20251019004151/https://www.microsoft.com/en-us/windows/extended-security-updates
+        quote: >-
+          You will need to sign into your Microsoft account in order to enroll in ESU.
+      - url: https://www.microsoft.com/en-us/windows/extended-security-updates
+        publisher: Microsoft
+        kind: primary
+        published: 2025-10-19
+        archive: https://web.archive.org/web/20251019004151/https://www.microsoft.com/en-us/windows/extended-security-updates
+        quote: >-
+          Redeem 1,000 Microsoft Rewards points. One-time purchase of $30 USD or local currency
+          equivalent plus applicable tax. All enrollment options provide extended security updates
+          through October 13, 2026.
+      - url: https://blogs.windows.com/windowsexperience/2025/06/24/stay-secure-with-windows-11-copilot-pcs-and-windows-365-before-support-ends-for-windows-10/
+        publisher: Microsoft
+        kind: primary
+        published: 2025-06-24
+        archive: https://web.archive.org/web/20250624172048/https://blogs.windows.com/windowsexperience/2025/06/24/stay-secure-with-windows-11-copilot-pcs-and-windows-365-before-support-ends-for-windows-10/
+        quote: >-
+          Use Windows Backup to sync your settings to the cloud
+      - url: https://blogs.windows.com/windowsexperience/2025/06/24/stay-secure-with-windows-11-copilot-pcs-and-windows-365-before-support-ends-for-windows-10/
+        publisher: Microsoft
+        kind: primary
+        published: 2025-06-24
+        archive: https://web.archive.org/web/20250624172048/https://blogs.windows.com/windowsexperience/2025/06/24/stay-secure-with-windows-11-copilot-pcs-and-windows-365-before-support-ends-for-windows-10/
+        quote: >-
+          is designed to help keep your Windows 10 PC protected after support ends on Oct. 14,
+          2025. ESU delivers monthly critical and important security updates to help you stay
+          secure during the transition. However, it's not meant to be a long-term solution
+      - url: https://www.microsoft.com/en-ie/windows/extended-security-updates
+        publisher: Microsoft
+        kind: primary
+        published: 2025-11-26
+        archive: https://web.archive.org/web/20251126121751/https://www.microsoft.com/en-ie/windows/extended-security-updates
+        quote: >-
+          If you are already signed into the PC with a Microsoft account, you will be eligible to
+          enroll in ESU for no additional cost so long as you remain signed in to the PC with the
+          same account.
+      - url: https://www.microsoft.com/en-ie/windows/extended-security-updates
+        publisher: Microsoft
+        kind: primary
+        published: 2025-11-26
+        archive: https://web.archive.org/web/20251126121751/https://www.microsoft.com/en-ie/windows/extended-security-updates
+        quote: >-
+          Consumers in the European Economic Area can enroll in ESU through one of the following
+          ways after signing in with a Microsoft account
+      - url: https://www.microsoft.com/en-us/windows/extended-security-updates
+        publisher: Microsoft
+        kind: primary
+        published: 2026-07-03
+        archive: https://web.archive.org/web/20260703134026/https://www.microsoft.com/en-us/windows/extended-security-updates
+        quote: >-
+          Windows 10 support has ended. You can enroll in ESU any time until the program ends on
+          October 12, 2027.
+    added: 2026-12-04
+    updated: 2026-12-04
+    sources_checked: 2026-12-04
+    status_checked: 2026-12-04
