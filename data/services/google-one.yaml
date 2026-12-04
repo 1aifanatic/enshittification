@@ -94,3 +94,77 @@ changes:
     updated: 2026-12-03
     sources_checked: 2026-12-03
     status_checked: 2026-12-03
+
+  - id: uk-2tb-loses-home-and-health-premium
+    date: 2026-10-01
+    date_kind: effective
+    category: paywall
+    title: Google One's UK 2 TB plan stops including Google Home Premium and Google Health Premium
+    what_changed: >-
+      On 1 October 2026, UK Google One 2 TB subscribers lost the Google Home Premium and Google
+      Health Premium included with their plan. Google said to upgrade to Google AI Pro or Ultra to
+      keep them. UK Google One Premium plans had included both, then called Nest Aware and Fitbit
+      Premium, since March 2024.
+    before: Google Home Premium and Google Health Premium included with the 2 TB plan
+    after: Not part of the 2 TB plan, included with Google AI Pro and Ultra
+    user_impact: >-
+      UK 2 TB subscribers using the included Google Home Premium for their cameras or Google Health
+      Premium with a Fitbit or Pixel Watch had to upgrade to Google AI Pro or Ultra to keep them
+      included, and those with an active Home Premium Advanced add-on had it cancelled with a
+      prorated refund.
+    severity: 2
+    status: in-force
+    regions: [GB]
+    related: [gemini/ai-plus-loses-pro]
+    sources:
+      - url: https://support.google.com/googleone/answer/14674938?hl=en-GB
+        publisher: Google One Help
+        kind: primary
+        published: 2026-12-04
+        archive: https://web.archive.org/web/20261204111518/https://support.google.com/googleone/answer/14674938?hl=en-GB
+        quote: >-
+          On 1 October 2026, all current 2 TB plan holders lost Google Home Premium entitlements. To
+          retain your Google Home Premium benefits, you must upgrade to a Google AI Pro or Google AI
+          Ultra membership.
+      - url: https://support.google.com/googleone/answer/14674938?hl=en-GB
+        publisher: Google One Help
+        kind: primary
+        published: 2026-12-04
+        archive: https://web.archive.org/web/20261204111518/https://support.google.com/googleone/answer/14674938?hl=en-GB
+        quote: >-
+          On 1 October 2026, all current 2 TB plan holders lost Google Health Premium benefits.
+      - url: https://support.google.com/googleone/answer/14674938?hl=en-GB
+        publisher: Google One Help
+        kind: primary
+        published: 2026-12-04
+        archive: https://web.archive.org/web/20261204111518/https://support.google.com/googleone/answer/14674938?hl=en-GB
+        quote: >-
+          If you had an active add-on, it was cancelled immediately. You automatically received a
+          prorated refund for the unused portion of your billing cycle.
+      - url: https://9to5google.com/2024/03/06/google-one-fitbit-premium-nest-aware/
+        publisher: 9to5Google
+        kind: press
+        published: 2024-03-06
+        archive: https://web.archive.org/web/20240306220720/https://9to5google.com/2024/03/06/google-one-fitbit-premium-nest-aware/
+        quote: >-
+          Google has confirmed to us that “Fitbit Premium & Nest Aware are currently available with
+          Google One Premium plans in the UK,” which start at 2 TB.
+      - url: https://9to5google.com/2025/10/01/google-nest-camera-gemini-features-price/
+        publisher: 9to5Google
+        kind: press
+        published: 2025-10-01
+        archive: https://web.archive.org/web/20251001130853/https://9to5google.com/2025/10/01/google-nest-camera-gemini-features-price/
+        quote: >-
+          Gemini features on Nest cameras will require Google Home Premium, the new subscription that
+          replaces Nest Aware.
+      - url: https://9to5google.com/2026/04/23/google-health-logo/
+        publisher: 9to5Google
+        kind: press
+        published: 2026-04-23
+        archive: https://web.archive.org/web/20260424010208/https://9to5google.com/2026/04/23/google-health-logo/
+        quote: >-
+          Additionally, “Google Health Premium” will replace the “Fitbit Premium” subscription.
+    added: 2026-12-04
+    updated: 2026-12-04
+    sources_checked: 2026-12-04
+    status_checked: 2026-12-04
