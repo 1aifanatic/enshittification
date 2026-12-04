@@ -1,0 +1,124 @@
+service: goodreads
+name: Goodreads
+company: amazon
+url: https://www.goodreads.com
+wikipedia: https://en.wikipedia.org/wiki/Goodreads
+
+changes:
+  - id: giveaways-paid
+    date: 2018-01-09
+    date_kind: effective
+    category: paywall
+    title: Goodreads starts charging to list a print book giveaway
+    question: When did Goodreads start charging for print giveaways?
+    what_changed: >-
+      Goodreads started charging to list a print book giveaway on 9 January 2018, after saying in 2016
+      that print listings would stay free. It announced the new program on 29 November 2017, at $119
+      for the Standard package after half-price offers until 31 January, with giveaways listed before
+      then left to run as scheduled. New giveaways were open to US residents only at first.
+    before: Print giveaways free to list, as of 2016
+    after: $119 for up to 100 copies, or $599 with Premium placement
+    user_impact: >-
+      Authors and publishers who had listed print giveaways for free had to pay for each new one.
+    company_said: >-
+      Goodreads said the new program added marketing benefits authors and publishers had been asking
+      for, like putting the book on every entrant's Want-to-Read list.
+    severity: 2
+    status: in-force
+    regions: [US]
+    sources:
+      - url: https://www.goodreads.com/blog/show/1108-goodreads-introduces-new-u-s-giveaways-program-a-more-powerful-book-mar
+        publisher: Goodreads Blog
+        kind: primary
+        published: 2017-11-29
+        archive: https://web.archive.org/web/20171215071901/https://www.goodreads.com/blog/show/1108-goodreads-introduces-new-u-s-giveaways-program-a-more-powerful-book-mar
+        quote: >-
+          All of these benefits are included in the Standard package which costs $119 for up to 100
+          copies (either Kindle ebook or print book). The new Goodreads Giveaways program, which
+          replaces our current Giveaways program, will go live on January 9, 2018, and will initially
+          be for giveaways open to U.S. residents.
+      - url: https://www.goodreads.com/blog/show/1108-goodreads-introduces-new-u-s-giveaways-program-a-more-powerful-book-mar
+        publisher: Goodreads Blog
+        kind: primary
+        published: 2017-11-29
+        archive: https://web.archive.org/web/20171215071901/https://www.goodreads.com/blog/show/1108-goodreads-introduces-new-u-s-giveaways-program-a-more-powerful-book-mar
+        quote: >-
+          The new program is designed to deliver additional marketing benefits that authors and
+          publishers have been asking for, including more ways to reach the author’s readers, and
+          automatically adding the book to the Want-to-Read lists of anyone entering the giveaway.
+      - url: https://www.goodreads.com/blog/show/1108-goodreads-introduces-new-u-s-giveaways-program-a-more-powerful-book-mar
+        publisher: Goodreads Blog
+        kind: primary
+        published: 2017-11-29
+        archive: https://web.archive.org/web/20171215071901/https://www.goodreads.com/blog/show/1108-goodreads-introduces-new-u-s-giveaways-program-a-more-powerful-book-mar
+        quote: The Premium package is $599 and is available for either print books or Kindle ebooks.
+      - url: https://www.goodreads.com/blog/show/1108-goodreads-introduces-new-u-s-giveaways-program-a-more-powerful-book-mar
+        publisher: Goodreads Blog
+        kind: primary
+        published: 2017-11-29
+        archive: https://web.archive.org/web/20171215071901/https://www.goodreads.com/blog/show/1108-goodreads-introduces-new-u-s-giveaways-program-a-more-powerful-book-mar
+        quote: >-
+          Giveaways created prior to 1/9/18 will continue to run as scheduled, but will not benefit
+          from any of the enhancements in our new Giveaways program.
+      - url: https://www.goodreads.com/blog/show/1108-goodreads-introduces-new-u-s-giveaways-program-a-more-powerful-book-mar
+        publisher: Goodreads Blog
+        kind: primary
+        published: 2017-11-29
+        archive: https://web.archive.org/web/20171215071901/https://www.goodreads.com/blog/show/1108-goodreads-introduces-new-u-s-giveaways-program-a-more-powerful-book-mar
+        quote: >-
+          we’ll be offering special introductory pricing of $59 (save 50%) for all Standard giveaways
+          and $299 (save 50%) for all Premium giveaways created between January 9, 2018, and January
+          31, 2018.
+      - url: https://www.goodreads.com/blog/show/646-goodreads-introduces-kindle-ebook-giveaways-beta-program-u-s-market
+        publisher: Goodreads Blog
+        kind: primary
+        published: 2016-05-03
+        archive: https://web.archive.org/web/20170718235131/https://www.goodreads.com/blog/show/646-goodreads-introduces-kindle-ebook-giveaways-beta-program-u-s-market
+        quote: >-
+          The cost of listing a Kindle book giveaway is $119, which allows you to offer up to 100
+          Kindle ebooks. Listing a print book giveaway will continue to be free.
+    added: 2026-12-04
+    updated: 2026-12-04
+    sources_checked: 2026-12-04
+    status_checked: 2026-12-04
+
+  - id: api-keys-ended
+    date: 2020-12-08
+    date_kind: effective
+    category: api-restriction
+    title: Goodreads stops issuing API keys and plans to retire its public API
+    question: When did Goodreads stop issuing API keys?
+    what_changed: >-
+      Goodreads stopped issuing new developer keys for its public API on 8 December 2020, and said it
+      planned to retire the current version of these tools. It also began disabling API access for
+      developers who hadn't used it in more than 30 days.
+    before: Developer keys for new apps
+    after: No new keys, and access disabled after 30 days unused
+    user_impact: >-
+      Developers could no longer get a key to build on Goodreads data, and those who hadn't used the
+      API in more than 30 days started losing access.
+    severity: 1
+    status: in-force
+    related: [crowdtangle/shut-down]
+    sources:
+      - url: https://www.goodreads.com/api
+        publisher: Goodreads
+        kind: primary
+        published: 2020-12-08
+        archive: https://web.archive.org/web/20210102160144/https://www.goodreads.com/api
+        quote: >-
+          As of December 8th 2020, Goodreads no longer issues new developer keys for our public
+          developer API and plans to retire the current version of these tools.
+      - url: https://debugger.medium.com/goodreads-is-retiring-its-current-api-and-book-loving-developers-arent-happy-11ed764dd95
+        publisher: Debugger
+        kind: press
+        published: 2020-12-17
+        archive: https://web.archive.org/web/20260710083830/https://debugger.medium.com/goodreads-is-retiring-its-current-api-and-book-loving-developers-arent-happy-11ed764dd95
+        quote: >-
+          The popular book tracking website is disabling access to its API for users who haven’t used
+          the product in more than 30 days.
+        paywalled: true
+    added: 2026-12-04
+    updated: 2026-12-04
+    sources_checked: 2026-12-04
+    status_checked: 2026-12-04
