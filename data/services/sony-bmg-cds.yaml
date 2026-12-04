@@ -1,0 +1,143 @@
+service: sony-bmg-cds
+name: Sony BMG CDs
+company: sony
+url: https://web.archive.org/web/20051124053248/http://cp.sonybmg.com/xcp/
+wikipedia: https://en.wikipedia.org/wiki/Sony_BMG_copy_protection_rootkit_scandal
+
+changes:
+  - id: xcp-rootkit
+    date: 2005-10-31
+    date_kind: reported
+    category: lock-out
+    title: Sony BMG's XCP CDs install a rootkit on Windows PCs to limit copying
+    question: When did the Sony BMG rootkit scandal happen?
+    what_changed: >-
+      Mark Russinovich reported on 31 October 2005 that a Sony BMG CD had put a rootkit on his
+      Windows PC, software that hid itself and had no uninstaller. It was XCP, copy protection from
+      First4Internet that Sony BMG said was on 52 of its titles, and on a PC the music only played
+      through a player on the disc that allowed at most 3 copies.
+    user_impact: >-
+      People who played one of the CDs on a Windows PC could end up with hidden software that a
+      Trojan soon used to hide its own file, and deleting its files by hand could disable the CD
+      drive in Windows.
+    company_said: >-
+      Sony BMG said XCP was designed solely to stop unlimited copying and ripping of the discs, that
+      it wasn't meant to harm computers and that it wasn't a monitoring technology.
+    severity: 3
+    status: reversed
+    reversed:
+      date: 2005-11-18
+      what: >-
+        Sony BMG said on 18 November 2005 that it had stopped making CDs with XCP, had asked shops
+        to stop selling them and send them back, and had opened a mail-in exchange for copies
+        without it, plus MP3 files of the album.
+      sources:
+        - url: https://cp.sonybmg.com/xcp/
+          publisher: Sony BMG
+          kind: primary
+          published: 2005-11-18
+          archive: https://web.archive.org/web/20051124053248/http://cp.sonybmg.com/xcp/
+          quote: SONY BMG has ceased manufacturing compact discs with XCP software.
+        - url: https://cp.sonybmg.com/xcp/
+          publisher: Sony BMG
+          kind: primary
+          published: 2005-11-18
+          archive: https://web.archive.org/web/20051124053248/http://cp.sonybmg.com/xcp/
+          quote: >-
+            SONY BMG Music Entertainment today announced the commencement of a mail-in program
+            through which consumers can exchange compact discs (CDs) containing XCP content
+            protection software for a replacement version of the same CD without the XCP software,
+            in addition to receiving MP3 files of that CD.
+        - url: https://cp.sonybmg.com/xcp/
+          publisher: Sony BMG
+          kind: primary
+          published: 2005-11-18
+          archive: https://web.archive.org/web/20051124053248/http://cp.sonybmg.com/xcp/
+          quote: >-
+            It has asked retailers to cease sale of those discs and to return them to SONY BMG.
+        - url: https://www.wired.com/2005/11/sony-folds-tent-recalls-cds/
+          publisher: Wired
+          kind: press
+          published: 2005-11-16
+          archive: https://web.archive.org/web/20200805112027/https://www.wired.com/2005/11/sony-folds-tent-recalls-cds/
+          quote: >-
+            Sony BMG, yielding to consumer concern, said on Wednesday it was recalling music CDs
+            containing copy-protection software that acts like virus software and hides deep inside
+            a computer.
+    sources:
+      - url: https://cp.sonybmg.com/xcp/
+        publisher: Sony BMG
+        kind: primary
+        published: 2005-11-18
+        archive: https://web.archive.org/web/20051124053248/http://cp.sonybmg.com/xcp/
+        quote: XCP content protection software is included on 52 SONY BMG titles.
+      - url: https://cp.sonybmg.com/xcp/
+        publisher: Sony BMG
+        kind: primary
+        published: 2005-11-18
+        archive: https://web.archive.org/web/20051124053248/http://cp.sonybmg.com/xcp/
+        quote: >-
+          This content protection technology was provided by a third-party vendor, First4Internet,
+          and was designed to prevent unlimited copying and unauthorized redistribution of the music
+          on the disc.
+      - url: https://cp.sonybmg.com/xcp/english/faq.html
+        publisher: Sony BMG
+        kind: primary
+        published: 2005-11
+        archive: https://web.archive.org/web/20051124053859/http://cp.sonybmg.com/xcp/english/faq.html
+        quote: >-
+          The content protection software was designed solely to prevent the unlimited copying and
+          ripping of discs featuring the XCP content protection solution. It is not intended to
+          cause any harm to your computer and is not a monitoring technology.
+      - url: https://www.sysinternals.com/blog/2005/10/sony-rootkits-and-digital-rights.html
+        publisher: Mark's Sysinternals Blog
+        kind: press
+        published: 2005-10-31
+        archive: https://web.archive.org/web/20051102053346/http://www.sysinternals.com/blog/2005/10/sony-rootkits-and-digital-rights.html
+        quote: >-
+          Not only had Sony put software on my system that uses techniques commonly used by malware
+          to mask its presence, the software is poorly written and provides no means for uninstall.
+      - url: https://www.sysinternals.com/blog/2005/10/sony-rootkits-and-digital-rights.html
+        publisher: Mark's Sysinternals Blog
+        kind: press
+        published: 2005-10-31
+        archive: https://web.archive.org/web/20051102053346/http://www.sysinternals.com/blog/2005/10/sony-rootkits-and-digital-rights.html
+        quote: >-
+          When I logged in again I discovered that the CD drive was missing from Explorer. Deleting
+          the drivers had disabled the CD.
+      - url: https://www.sysinternals.com/blog/2005/10/sony-rootkits-and-digital-rights.html
+        publisher: Mark's Sysinternals Blog
+        kind: press
+        published: 2005-10-31
+        archive: https://web.archive.org/web/20051102053346/http://www.sysinternals.com/blog/2005/10/sony-rootkits-and-digital-rights.html
+        quote: >-
+          a CD recently that can only be played using the media player that ships on the CD itself
+          and that limits you to at most 3 copies
+      - url: https://www.theregister.co.uk/2005/11/01/sony_rootkit_drm/
+        publisher: The Register
+        kind: press
+        published: 2005-11-01
+        archive: https://web.archive.org/web/20051103062021/http://www.theregister.co.uk/2005/11/01/sony_rootkit_drm/
+        quote: >-
+          when they're played on a Windows PC the software forces playback through a bundled media
+          player, and restricts how many digital copies can be made from Windows
+      - url: https://www.theregister.co.uk/2005/11/10/sony_drm_trojan/
+        publisher: The Register
+        kind: press
+        published: 2005-11-10
+        archive: https://web.archive.org/web/20051124005556/http://www.theregister.co.uk/2005/11/10/sony_drm_trojan/
+        quote: >-
+          Virus writers have begun taking advantage of Sony-BMG's use of rootkit technology in DRM
+          software bundled with its music CDs.
+      - url: https://www.theregister.co.uk/2005/11/10/sony_drm_trojan/
+        publisher: The Register
+        kind: press
+        published: 2005-11-10
+        archive: https://web.archive.org/web/20051124005556/http://www.theregister.co.uk/2005/11/10/sony_drm_trojan/
+        quote: >-
+          This means, that for systems infected by the Sony DRM rootkit technology, the dropped file
+          is entirely invisible to the user.
+    added: 2026-12-04
+    updated: 2026-12-04
+    sources_checked: 2026-12-04
+    status_checked: 2026-12-04
