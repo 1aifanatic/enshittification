@@ -5,6 +5,89 @@ url: https://gemini.google.com
 wikipedia: https://en.wikipedia.org/wiki/Gemini_(chatbot)
 
 changes:
+  - id: free-model-picker-removed
+    date: 2026-10-09
+    date_kind: effective
+    category: paywall
+    title: Gemini's free users can no longer pick Flash or Pro, and most prompts go to Flash-Lite
+    what_changed: >-
+      From 9 October 2026, people using the Gemini app without a Google AI plan could no longer
+      pick Gemini's models, only Auto. Google had first said they'd be limited to Flash-Lite, then
+      said Auto sends most prompts to Flash-Lite, its fastest model, and those needing deeper
+      reasoning may go to Flash or Pro. With smart model selection turned off, every reply uses
+      Flash-Lite.
+    before: Free users could pick Flash or Pro
+    after: Auto only, with most prompts going to Flash-Lite
+    user_impact: >-
+      People using Gemini without a plan lost the choice of model and got Flash-Lite for most
+      prompts, while picking Flash needed AI Plus and picking Pro needed AI Pro or above.
+    company_said: >-
+      Google said Auto sends each prompt to the Gemini model that suits it best.
+    severity: 1
+    status: in-force
+    related: [gemini/ai-plus-loses-pro]
+    sources:
+      - url: https://support.google.com/gemini/answer/17004136
+        publisher: Google
+        kind: primary
+        published: 2026-10-21
+        archive: https://web.archive.org/web/20261021084111/https://support.google.com/gemini/answer/17004136
+        quote: >-
+          These changes will start to take effect for users without an AI subscription on October 9th.
+      - url: https://support.google.com/gemini/answer/17004136
+        publisher: Google
+        kind: primary
+        published: 2026-10-21
+        archive: https://web.archive.org/web/20261021084111/https://support.google.com/gemini/answer/17004136
+        quote: >-
+          Auto will be the default setting for users without a Google AI plan. Gemini will use auto model selection to send each prompt to the Gemini model that suits it best. Most prompts will go to Flash-Lite, our fastest model. Prompts that need deeper reasoning may go to Flash or Pro.
+      - url: https://support.google.com/gemini/answer/17004136
+        publisher: Google
+        kind: primary
+        published: 2026-10-21
+        archive: https://web.archive.org/web/20261021084111/https://support.google.com/gemini/answer/17004136
+        quote: >-
+          If smart model selection is turned off, chats for users without an AI plan will use Flash-Lite for all responses.
+      - url: https://9to5google.com/2026/10/09/gemini-auto-free-users/
+        publisher: 9to5Google
+        kind: press
+        published: 2026-10-09
+        archive: https://web.archive.org/web/20261010015237/https://9to5google.com/2026/10/09/gemini-auto-free-users/
+        quote: >-
+          Free users “without a plan” can no longer switch models. Officially, their only option in the model picker is “Auto” with “Gemini 3 models.”
+      - url: https://9to5google.com/2026/10/09/gemini-auto-free-users/
+        publisher: 9to5Google
+        kind: press
+        published: 2026-10-09
+        archive: https://web.archive.org/web/20261010015237/https://9to5google.com/2026/10/09/gemini-auto-free-users/
+        quote: >-
+          We’re seeing the free change rolled out on the vast majority of our free accounts this evening (PT).
+      - url: https://9to5google.com/2026/10/03/gemini-model-limits-oct-26/
+        publisher: 9to5Google
+        kind: press
+        published: 2026-10-03
+        archive: https://web.archive.org/web/20261003230310/https://9to5google.com/2026/10/03/gemini-model-limits-oct-26/
+        quote: >-
+          According to an updated support document this week, Gemini app users without a Google AI subscription will be limited to the (3.5) Flash-Lite model. Starting October 9, users who do not pay for Gemini will no longer be able to access (3.6) Flash or (3.1) Pro.
+      - url: https://9to5google.com/2026/10/03/gemini-model-limits-oct-26/
+        publisher: 9to5Google
+        kind: press
+        published: 2026-10-03
+        archive: https://web.archive.org/web/20261003230310/https://9to5google.com/2026/10/03/gemini-model-limits-oct-26/
+        quote: >-
+          Meanwhile, AI Plus subscribers will be limited to Flash-Lite and Flash, with Pro no longer available.
+      - url: https://9to5google.com/2026/10/14/gemini-ai-plus-loses-pro-november/
+        publisher: 9to5Google
+        kind: press
+        published: 2026-10-14
+        archive: https://web.archive.org/web/20261014223242/https://9to5google.com/2026/10/14/gemini-ai-plus-loses-pro-november/
+        quote: >-
+          the ability to select Pro models in both the Gemini app and AI Mode in Google Search will only be available to Google AI Pro subscribers and above.
+    added: 2026-12-04
+    updated: 2026-12-04
+    sources_checked: 2026-12-04
+    status_checked: 2026-12-04
+
   - id: ai-plus-loses-pro
     date: 2026-11-13
     date_kind: effective
