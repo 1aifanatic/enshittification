@@ -90,3 +90,135 @@ changes:
     updated: 2026-11-22
     sources_checked: 2026-11-22
     status_checked: 2026-11-22
+
+  - id: terms-2027-ai-training
+    date: 2026-12-04
+    date_kind: reported
+    effective: 2027-01-06
+    category: ai
+    title: Chamberlain's new myQ terms take a perpetual licence to users' video, AI training too
+    what_changed: >-
+      The Verge reported on 4 December 2026 that Chamberlain's myQ terms due on 6 January 2027 take
+      a perpetual licence to the video and data its products capture. The licence covers the video,
+      audio, images and data captured, stored or processed by myQ products, is freely sublicensable
+      and transferable, and is for any purpose, including training AI models. Turning off myQ's AI
+      features doesn't revoke it, and the terms only say Chamberlain may from time to time offer a
+      choice over using certain video for training. The 2023 terms gave it a perpetual licence only
+      to content people shared through its services, and let it use the rest to provide, protect and
+      improve its products and develop new ones. The new terms also swap 30 days' notice of fee
+      changes for notice of subscription price rises in accordance with applicable law.
+    before: A perpetual licence only to content people shared
+    after: A perpetual, sublicensable licence to all of it, AI training included
+    user_impact: >-
+      People using myQ's home garage door openers, cameras and app from 6 January 2027, whose video
+      and data Chamberlain can use, sublicense and train AI on, with no guaranteed way to opt out.
+    severity: 1
+    status: scheduled
+    related: [myq/third-party-apps-blocked]
+    sources:
+      - url: https://www.myq.com/terms-of-use-2027
+        publisher: myQ
+        kind: primary
+        published: 2026-12-02
+        archive: https://web.archive.org/web/20261202162524/https://www.myq.com/terms-of-use-2027
+        quote: 'myQ® TERMS OF SERVICE Last Updated: January 6, 2027.'
+      - url: https://www.myq.com/terms-of-use-2027
+        publisher: myQ
+        kind: primary
+        published: 2026-12-02
+        archive: https://web.archive.org/web/20261202162524/https://www.myq.com/terms-of-use-2027
+        quote: >-
+          all video, audio, images, text, and other information, content, materials, and data
+          captured, stored, managed, accessed, retrieved, or processed on, by, or through your myQ
+          Products and/or your use of the myQ Offerings
+      - url: https://www.myq.com/terms-of-use-2027
+        publisher: myQ
+        kind: primary
+        published: 2026-12-02
+        archive: https://web.archive.org/web/20261202162524/https://www.myq.com/terms-of-use-2027
+        quote: >-
+          a non-exclusive, worldwide, royalty-free, perpetual, irrevocable, freely sublicensable, and
+          freely transferable right and license to store, process, and use
+      - url: https://www.myq.com/terms-of-use-2027
+        publisher: myQ
+        kind: primary
+        published: 2026-12-02
+        archive: https://web.archive.org/web/20261202162524/https://www.myq.com/terms-of-use-2027
+        quote: >-
+          all Content (including, without limitation, all related intellectual property rights and
+          other proprietary rights) for any purpose and in any and all media now known or hereafter
+          developed without any further obligation to you, including, without limitation, to
+          operate, provide, and improve the myQ Offerings and CG’s other products and services, for
+          analysis, and to create new products and services.
+      - url: https://www.myq.com/terms-of-use-2027
+        publisher: myQ
+        kind: primary
+        published: 2026-12-02
+        archive: https://web.archive.org/web/20261202162524/https://www.myq.com/terms-of-use-2027
+        quote: >-
+          in connection with providing, improving, training, maintaining, and developing the AI
+          Processing Features and other artificial intelligence features, services, models, and
+          machine learning technologies.
+      - url: https://www.myq.com/terms-of-use-2027
+        publisher: myQ
+        kind: primary
+        published: 2026-12-02
+        archive: https://web.archive.org/web/20261202162524/https://www.myq.com/terms-of-use-2027
+        quote: >-
+          you understand and agree that disabling AI Processing Features will not revoke or
+          otherwise impact the licenses you have granted hereunder. From time to time, CG may
+          provide you with the ability from within the myQ App or CG Website to choose whether or
+          not you would like CG to use certain of your video Content to train certain artificial
+          intelligence models
+      - url: https://www.myq.com/terms-of-use-2027
+        publisher: myQ
+        kind: primary
+        published: 2026-12-02
+        archive: https://web.archive.org/web/20261202162524/https://www.myq.com/terms-of-use-2027
+        quote: >-
+          CG will post or otherwise provide notice if the price of a Subscription Service increases
+          in accordance with applicable law.
+      - url: https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license
+        publisher: The Verge
+        kind: press
+        published: 2026-12-04
+        archive: https://web.archive.org/web/20261205000040/https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license
+        quote: >-
+          On January 6th, 2027, it’s overhauling its Terms of Service to give itself full,
+          unfettered, permanent access to any data — including video — that its MyQ smart home
+          devices touch.
+      - url: https://www.myq.com/terms-of-use
+        publisher: myQ
+        kind: primary
+        published: 2026-12-03
+        archive: https://web.archive.org/web/20261203214752/https://www.myq.com/terms-of-use
+        quote: 'This version is effective as of January 10, 2023'
+      - url: https://www.myq.com/terms-of-use
+        publisher: myQ
+        kind: primary
+        published: 2026-12-03
+        archive: https://web.archive.org/web/20261203214752/https://www.myq.com/terms-of-use
+        quote: >-
+          create derivative works from such Content that you share through our services for any
+          purpose and in any media format.
+      - url: https://www.myq.com/terms-of-use
+        publisher: myQ
+        kind: primary
+        published: 2026-12-03
+        archive: https://web.archive.org/web/20261203214752/https://www.myq.com/terms-of-use
+        quote: >-
+          to access and use your Content for the limited purposes of providing services to you,
+          protecting you, improving products and services, developing new products and services, and
+          as otherwise set forth in the Privacy Notice.
+      - url: https://www.myq.com/terms-of-use
+        publisher: myQ
+        kind: primary
+        published: 2026-12-03
+        archive: https://web.archive.org/web/20261203214752/https://www.myq.com/terms-of-use
+        quote: >-
+          License Fees are subject to change (including the imposition of new License Fees) by CG on
+          thirty (30) days’ notice to you
+    added: 2026-12-05
+    updated: 2026-12-05
+    sources_checked: 2026-12-05
+    status_checked: 2026-12-05
