@@ -13,8 +13,9 @@ plans:
     since: 2021-07-21
     price: 2.99
     incomplete: >-
-      Arlo moved to new Plus and Premium plans on 3 January 2025, and we haven't found what that
-      meant for people already on this plan, so it's listed, not charted.
+      Arlo stopped selling this plan when it moved to Basic, Plus and Premium in September 2024,
+      then cut those to Plus and Premium on 3 January 2025, and we haven't found what either meant
+      for people already on this plan, so it's listed, not charted.
     source:
       url: https://www.arlo.com/en-us/arlo-unveils-ai-powered-service-plans-complete-with-new-one-touch-emergency-response-and-coverage-for-unlimited-devices.html
       publisher: Arlo
@@ -31,8 +32,9 @@ plans:
     since: 2021-07-21
     price: 9.99
     incomplete: >-
-      Arlo moved to new Plus and Premium plans on 3 January 2025, and we haven't found what that
-      meant for people already on this plan, so it's listed, not charted.
+      Arlo stopped selling this plan when it moved to Basic, Plus and Premium in September 2024,
+      then cut those to Plus and Premium on 3 January 2025, and we haven't found what either meant
+      for people already on this plan, so it's listed, not charted.
     source:
       url: https://www.arlo.com/en-us/arlo-unveils-ai-powered-service-plans-complete-with-new-one-touch-emergency-response-and-coverage-for-unlimited-devices.html
       publisher: Arlo
@@ -50,8 +52,9 @@ plans:
     since: 2021-07-21
     price: 14.99
     incomplete: >-
-      Arlo moved to new Plus and Premium plans on 3 January 2025, and we haven't found what that
-      meant for people already on this plan, so it's listed, not charted.
+      Arlo stopped selling this plan when it moved to Basic, Plus and Premium in September 2024,
+      then cut those to Plus and Premium on 3 January 2025, and we haven't found what either meant
+      for people already on this plan, so it's listed, not charted.
     source:
       url: https://www.arlo.com/en-us/arlo-unveils-ai-powered-service-plans-complete-with-new-one-touch-emergency-response-and-coverage-for-unlimited-devices.html
       publisher: Arlo
@@ -280,7 +283,7 @@ changes:
     added: 2026-11-26
     updated: 2026-11-26
     sources_checked: 2026-11-26
-    status_checked: 2023-01-03
+    status_checked: 2026-12-05
 
   - id: single-camera-price-2024
     date: 2024-01-31
@@ -326,4 +329,189 @@ changes:
     added: 2026-11-26
     updated: 2026-11-26
     sources_checked: 2026-11-26
-    status_checked: 2024-01-31
+    status_checked: 2026-12-05
+
+  - id: plans-reshuffle-2024
+    date: 2024-09
+    date_kind: effective
+    category: paywall
+    title: Arlo's new US plans put object alerts and Emergency Response on dearer tiers
+    what_changed: >-
+      Arlo swapped the US plans it sold for Basic, Plus and Premium in September 2024, and alerts
+      saying what a camera had seen went to Plus. Arlo Secure, at $12.99 a month for unlimited
+      cameras, had told people when a person, vehicle, animal or package was detected, while Basic,
+      at $14.99 a month after a first-year price of $12.99, sent generic motion alerts and left object
+      detection to Plus at $19.99. 24/7 Emergency Response, part of the $17.99 Secure Plus, went to
+      Premium at $29.99.
+    before: Object detection on the $12.99 plan, Emergency Response on the $17.99 one
+    after: Object detection from $19.99 a month, Emergency Response from $29.99
+    user_impact: >-
+      Anyone signing up in the US who wanted alerts naming what was detected, or Emergency Response,
+      had to pick a plan that cost more, at its regular price after the first 12 months.
+    severity: 2
+    status: in-force
+    regions: [US]
+    related: [arlo/basic-plan-dropped]
+    sources:
+      - url: https://community.arlo.com/t5/Announcements/Get-total-protection-with-Arlo-Secure/m-p/2419002
+        publisher: Arlo Community
+        kind: primary
+        published: 2024-09-19
+        archive: https://web.archive.org/web/20241010170507/https://community.arlo.com/t5/Announcements/Get-total-protection-with-Arlo-Secure/m-p/2419002
+        quote: >-
+          The Basic plan enables you to protect your home and family with 30-Day Video History and
+          Filtered Alerts. The Plus plan gives you even more control, adding advanced Arlo
+          Intelligence features like Object Detection, including Person and Vehicle Recognition.
+      - url: https://community.arlo.com/t5/Announcements/Get-total-protection-with-Arlo-Secure/m-p/2419002
+        publisher: Arlo Community
+        kind: primary
+        published: 2024-09-19
+        archive: https://web.archive.org/web/20241010170507/https://community.arlo.com/t5/Announcements/Get-total-protection-with-Arlo-Secure/m-p/2419002
+        quote: >-
+          the Premium plan adds 24/7 Professional Monitoring, 24/7 Emergency Response, and the Arlo
+          Safe App Family Subscription
+      - url: https://www.arlo.com/en-us/arlosecure.html
+        publisher: Arlo
+        kind: pricing-page
+        published: 2024-09-17
+        archive: https://web.archive.org/web/20240917135817/https://www.arlo.com/en-us/arlosecure.html
+        quote: >-
+          Get alerts that tell you when people, vehicles, animals, or packages have been detected by
+          your camera.
+      - url: https://www.arlo.com/en-us/arlosecure.html
+        publisher: Arlo
+        kind: pricing-page
+        published: 2024-09-17
+        archive: https://web.archive.org/web/20240917135817/https://www.arlo.com/en-us/arlosecure.html
+        quote: >-
+          Secure $12.99 /mo $149.99 /yr or $89.99 for a single camera or $7.99 for a single camera
+          Secure Plus $17.99 /mo $199.99 /yr Safe & Secure Pro $24.99 /mo $299.99 /yr
+      - url: https://www.arlo.com/en-us/arlosecure.html
+        publisher: Arlo
+        kind: pricing-page
+        published: 2024-09-17
+        archive: https://web.archive.org/web/20240917135817/https://www.arlo.com/en-us/arlosecure.html
+        quote: All Arlo Secure features Up to 4K * recording 24/7 Emergency Response $199.99 /yr $17.99 /mo
+      - url: https://www.arlo.com/en-us/arlosecure.html
+        publisher: Arlo
+        kind: pricing-page
+        published: 2024-09-17
+        archive: https://web.archive.org/web/20240917135817/https://www.arlo.com/en-us/arlosecure.html
+        quote: $89.99 /yr $7.99 /mo Single Camera $149.99 /yr $12.99 /mo Unlimited Cameras
+      - url: https://www.arlo.com/en-us/arlosecure.html
+        publisher: Arlo
+        kind: pricing-page
+        published: 2024-10-08
+        archive: https://web.archive.org/web/20241008133316/https://www.arlo.com/en-us/arlosecure.html
+        quote: >-
+          Basic Single Camera $9.99 $7.99 * billed monthly Get Basic Unlimited Cameras $14.99 $12.99
+          * billed monthly
+      - url: https://www.arlo.com/en-us/arlosecure.html
+        publisher: Arlo
+        kind: pricing-page
+        published: 2024-10-08
+        archive: https://web.archive.org/web/20241008133316/https://www.arlo.com/en-us/arlosecure.html
+        quote: >-
+          *Discount valid for the first 12 months; subscription automatically renews at the regular
+          price thereafter.
+      - url: https://www.arlo.com/en-us/arlosecure.html
+        publisher: Arlo
+        kind: pricing-page
+        published: 2024-10-08
+        archive: https://web.archive.org/web/20241008133316/https://www.arlo.com/en-us/arlosecure.html
+        quote: >-
+          With a Basic plan, Filtered Detection reduces unwanted alerts with a pre-configured
+          grouping for people, vehicles, and animals. You'll get generic motion alerts and video
+          recordings only when these things are detected. With the Plus or Premium plan, Object
+          Detection sends alerts to specify when a person, package, vehicle, or animal is detected.
+      - url: https://www.arlo.com/en-us/arlosecure.html
+        publisher: Arlo
+        kind: pricing-page
+        published: 2024-10-08
+        archive: https://web.archive.org/web/20241008133316/https://www.arlo.com/en-us/arlosecure.html
+        quote: Plus Unlimited Cameras $19.99 $17.99 * billed monthly
+      - url: https://www.arlo.com/en-us/arlosecure.html
+        publisher: Arlo
+        kind: pricing-page
+        published: 2024-10-08
+        archive: https://web.archive.org/web/20241008133316/https://www.arlo.com/en-us/arlosecure.html
+        quote: Premium Unlimited Cameras $29.99 $24.99 * billed monthly
+      - url: https://www.arlo.com/en-us/arlosecure.html
+        publisher: Arlo
+        kind: pricing-page
+        published: 2024-10-08
+        archive: https://web.archive.org/web/20241008133316/https://www.arlo.com/en-us/arlosecure.html
+        quote: Set up Emergency Response ahead of time in the Arlo Secure App. Included with Premium
+    added: 2026-12-05
+    updated: 2026-12-05
+    sources_checked: 2026-12-05
+    status_checked: 2026-12-05
+
+  - id: basic-plan-dropped
+    date: 2025-01-03
+    date_kind: announced
+    category: removed-feature
+    title: Arlo drops its US Basic plan, so monthly plans for unlimited cameras start at $19.99
+    what_changed: >-
+      Arlo said on 3 January 2025 that it had cut its US plans to 2, and its pricing page went from
+      Basic, Plus and Premium to Plus and Premium. Basic had cost $14.99 a month for unlimited
+      cameras after a first-year price of $12.99, so the cheapest monthly plan for more than 1
+      camera became Plus at $19.99.
+    before: Basic at $14.99 a month for unlimited cameras
+    after: Plus at $19.99 a month for unlimited cameras
+    user_impact: >-
+      Anyone signing up in the US for more than 1 camera paid at least $19.99 a month on a monthly
+      plan, though Plus came with 60 days of video history and object detection.
+    company_said: >-
+      Arlo said the update doubled cloud video storage and made new AI features available to all
+      its US subscribers.
+    severity: 2
+    status: in-force
+    regions: [US]
+    related: [arlo/plans-reshuffle-2024]
+    sources:
+      - url: https://community.arlo.com/t5/Announcements/Arlo-Secure-plans-update/td-p/2433877
+        publisher: Arlo Community
+        kind: primary
+        published: 2025-01-03
+        archive: https://web.archive.org/web/20250216094953/https://community.arlo.com/t5/Announcements/Arlo-Secure-plans-update/td-p/2433877
+        quote: >-
+          On January 3rd Arlo has updated subscription plans and pricing to enhance the Arlo Secure
+          experience, doubling cloud video storage, and making new AI-powered capabilities available
+          to all subscribers in the US. We have simplified into two plans to allow you to easily
+          identify which features are right for your security needs.
+      - url: https://www.arlo.com/en-us/arlosecure.html
+        publisher: Arlo
+        kind: pricing-page
+        published: 2024-12-25
+        archive: https://web.archive.org/web/20241225134758/https://www.arlo.com/en-us/arlosecure.html
+        quote: >-
+          Basic Single Camera $9.99 $7.99 * billed monthly Get Basic Unlimited Cameras $14.99 $12.99
+          * billed monthly
+      - url: https://www.arlo.com/en-us/arlosecure.html
+        publisher: Arlo
+        kind: pricing-page
+        published: 2025-01-04
+        archive: https://web.archive.org/web/20250104010713/https://www.arlo.com/en-us/arlosecure.html
+        quote: Plus Single Camera $9.99 billed monthly Get Plus Unlimited Cameras $19.99 billed monthly
+      - url: https://www.arlo.com/en-us/arlosecure.html
+        publisher: Arlo
+        kind: pricing-page
+        published: 2025-01-04
+        archive: https://web.archive.org/web/20250104010713/https://www.arlo.com/en-us/arlosecure.html
+        quote: >-
+          Object Detection sends alerts to specify when a person, package, vehicle, or animal is
+          detected. This feature allows you more control on what types of alerts you receive.
+          Included with: Plus Premium
+      - url: https://www.arlo.com/en-us/arlosecure.html
+        publisher: Arlo
+        kind: pricing-page
+        published: 2025-01-04
+        archive: https://web.archive.org/web/20250104010713/https://www.arlo.com/en-us/arlosecure.html
+        quote: >-
+          60-Day Video History stored on the Arlo Secure Cloud. Access videos via smartphone, tablet,
+          and web from anywhere. Filter recordings by day or event type. Included with: Plus Premium
+    added: 2026-12-05
+    updated: 2026-12-05
+    sources_checked: 2026-12-05
+    status_checked: 2026-12-05
