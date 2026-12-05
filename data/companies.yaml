@@ -73,6 +73,11 @@
   url: https://www.bungie.net
   wikipedia: https://en.wikipedia.org/wiki/Bungie
 
+- id: blizzard
+  name: Blizzard Entertainment
+  url: https://www.blizzard.com
+  wikipedia: https://en.wikipedia.org/wiki/Blizzard_Entertainment
+
 - id: belkin
   name: Belkin
   url: https://www.belkin.com

@@ -1,0 +1,126 @@
+service: warcraft-iii-reforged
+name: 'Warcraft III: Reforged'
+company: blizzard
+url: https://warcraft3.blizzard.com
+wikipedia: https://en.wikipedia.org/wiki/Warcraft_III:_Reforged
+
+changes:
+  - id: classic-client-replaced
+    date: 2020-01-28
+    date_kind: effective
+    category: removed-feature
+    title: Warcraft III Reforged update removes ladder, clans and LAN play from the original game
+    what_changed: >-
+      Warcraft III: Reforged's 1.32 update on 28 January 2020 cost the original game its clans,
+      ladder, automated tournaments and LAN and offline play. Installing the old version didn't help
+      once it connected to Blizzard's online services, now shared by both. Blizzard offered full refunds to
+      Reforged buyers who were unhappy with it.
+    user_impact: >-
+      Owners of the original Warcraft III lost features they'd had for years once their client
+      updated, whether or not they'd bought Reforged.
+    company_said: >-
+      Blizzard said tournaments were rarely used and wouldn't be restored.
+    severity: 3
+    status: reversed
+    reversed:
+      date: 2026-04-29
+      what: >-
+        Blizzard brought ranked play back in patch 1.33 on 17 August 2022, clans in 1.34.0 on 1
+        December 2022 and daily tournaments in 1.36 on 9 May 2023, all in the Reforged client. On 29
+        April 2026 it gave everyone who owns Warcraft III the original 1.29 client in the Battle.net
+        app, though only for offline and LAN play, with no online play.
+      sources:
+        - url: https://us.forums.blizzard.com/en/warcraft3/t/warcraft-iii-reforged-patch-notes/23855
+          publisher: Blizzard (Warcraft III forums)
+          kind: primary
+          published: 2022-12-01
+          archive: https://web.archive.org/web/20260612110755/https://us.forums.blizzard.com/en/warcraft3/t/warcraft-iii-reforged-patch-notes/23855
+          quote: >-
+            Version 1.33 August 17, 2022 Ranked Play Players may now choose between Ranked and
+            Unranked Play on the Versus screen.
+        - url: https://us.forums.blizzard.com/en/warcraft3/t/warcraft-iii-reforged-patch-notes/23855
+          publisher: Blizzard (Warcraft III forums)
+          kind: primary
+          published: 2022-12-01
+          archive: https://web.archive.org/web/20260612110755/https://us.forums.blizzard.com/en/warcraft3/t/warcraft-iii-reforged-patch-notes/23855
+          quote: >-
+            Version 1.34.0 December 1, 2022 Clans Players can now create and join a Clan.
+        - url: https://us.forums.blizzard.com/en/warcraft3/t/warcraft-iii-reforged-patch-notes-version-136/30481
+          publisher: Blizzard (Warcraft III forums)
+          kind: primary
+          published: 2023-05-10
+          archive: https://web.archive.org/web/20251220060520/https://us.forums.blizzard.com/en/warcraft3/t/warcraft-iii-reforged-patch-notes-version-136/30481
+          quote: >-
+            Tournaments now accessible via the Versus screen. Tournaments will run daily.
+            Tournaments are open to all players.
+        - url: https://us.forums.blizzard.com/en/warcraft3/t/warcraft-iii-reforged-patch-notes-version-136/30481
+          publisher: Blizzard (Warcraft III forums)
+          kind: primary
+          published: 2023-05-10
+          archive: https://web.archive.org/web/20251220060520/https://us.forums.blizzard.com/en/warcraft3/t/warcraft-iii-reforged-patch-notes-version-136/30481
+          quote: Version 1.36 May 9, 2023
+        - url: https://us.forums.blizzard.com/en/warcraft3/t/warcraft-iii-legacy-the-frozen-throne-129-now-available/38037
+          publisher: Blizzard (Warcraft III forums)
+          kind: primary
+          published: 2026-04-29
+          archive: https://web.archive.org/web/20260920163200/https://us.forums.blizzard.com/en/warcraft3/t/warcraft-iii-legacy-the-frozen-throne-129-now-available/38037/1
+          quote: >-
+            All players who own Warcraft 3 now have access to the original 1.29 client from the
+            Battle.net App.
+        - url: https://us.forums.blizzard.com/en/warcraft3/t/warcraft-iii-legacy-the-frozen-throne-129-now-available/38037
+          publisher: Blizzard (Warcraft III forums)
+          kind: primary
+          published: 2026-04-29
+          archive: https://web.archive.org/web/20260920163200/https://us.forums.blizzard.com/en/warcraft3/t/warcraft-iii-legacy-the-frozen-throne-129-now-available/38037/1
+          quote: 'Please note: The Legacy client supports offline and LAN play only.'
+    sources:
+      - url: https://www.pcgamer.com/warcraft-3-reforged-controversy/
+        publisher: PC Gamer
+        kind: press
+        published: 2020-02-04
+        archive: https://web.archive.org/web/20260727104840/https://www.pcgamer.com/warcraft-3-reforged-controversy/
+        quote: >-
+          Those include clans, automated tournaments, LAN and offline play, ranked ladder play, and
+          more.
+      - url: https://www.pcgamer.com/warcraft-3-reforged-controversy/
+        publisher: PC Gamer
+        kind: press
+        published: 2020-02-04
+        archive: https://web.archive.org/web/20260727104840/https://www.pcgamer.com/warcraft-3-reforged-controversy/
+        quote: >-
+          If players upgrade their clients, they lose features they've had for years, regardless of
+          whether they bought Reforged.
+      - url: https://www.pcgamer.com/warcraft-3-reforged-controversy/
+        publisher: PC Gamer
+        kind: press
+        published: 2020-02-04
+        archive: https://web.archive.org/web/20260727104840/https://www.pcgamer.com/warcraft-3-reforged-controversy/
+        quote: >-
+          A blog post from Blizzard confirms that a couple features, like tournaments, were rarely
+          used and won't be restored.
+      - url: https://us.forums.blizzard.com/en/warcraft3/t/warcraft-iii-reforged-patch-notes/23855
+        publisher: Blizzard (Warcraft III forums)
+        kind: primary
+        published: 2020-04-28
+        archive: https://web.archive.org/web/20260612110755/https://us.forums.blizzard.com/en/warcraft3/t/warcraft-iii-reforged-patch-notes/23855
+        quote: Version 1.32 – January 28, 2020
+      - url: https://www.polygon.com/2020/1/29/21113975/warcraft-3-reforged-downgrade-launch-issues-fan-response-cutscenes-performance-custom-games-dota
+        publisher: Polygon
+        kind: press
+        published: 2020-01-29
+        archive: https://web.archive.org/web/20261115063419/https://www.polygon.com/2020/1/29/21113975/warcraft-3-reforged-downgrade-launch-issues-fan-response-cutscenes-performance-custom-games-dota/
+        quote: >-
+          even if you install the original Warcraft 3, you're still going to end up with the same
+          issues once you connect to Blizzard's online services because the infrastructure is now
+          the same for both the old and the new versions of the game.
+      - url: https://www.polygon.com/2020/2/4/21122208/warcraft-3-reforged-blizzard-apologizes-patch-fixes-refunds
+        publisher: Polygon
+        kind: press
+        published: 2020-02-04
+        archive: https://web.archive.org/web/20261024005057/https://www.polygon.com/2020/2/4/21122208/warcraft-3-reforged-blizzard-apologizes-patch-fixes-refunds/
+        quote: >-
+          Blizzard is currently offering full refunds to those dissatisfied with their purchase.
+    added: 2026-12-05
+    updated: 2026-12-05
+    sources_checked: 2026-12-05
+    status_checked: 2026-12-05
