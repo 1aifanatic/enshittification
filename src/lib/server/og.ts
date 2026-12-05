@@ -117,7 +117,7 @@ const tag = (category: Category) =>
 function strip(changes: Entry[], from: number, to: number, size: number, labels = true) {
   const years = to - from + 1;
   const placed = marks(changes, from, to);
-  const height = (Math.max(0, ...placed.map(({ lane }) => lane)) + 1) * (size + 6) + 8;
+  const height = stackHeight(placed).wide * (size + 6) + 8;
   return div(
     { flexDirection: 'column', gap: 8 },
     div(

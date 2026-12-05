@@ -1,9 +1,7 @@
 import { gunzipSync } from 'node:zlib';
 import { htmlToText } from '#lib/text.ts';
 
-// The one door to the Wayback Machine: one request at a time, 4s apart, and a minute's
-// break on a 429, a 5xx or a refused connection before moving on, since it's free and promises
-// nothing
+// The one door to the Wayback Machine: 4s apart, and a minute off after a 429, 5xx or refusal
 
 export const userAgent = 'Mozilla/5.0 (X11; Linux x86_64; rv:140.0) Gecko/20100101 Firefox/140.0';
 

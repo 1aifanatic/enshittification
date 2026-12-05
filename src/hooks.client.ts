@@ -4,8 +4,7 @@ import { loadPlausible } from '#lib/plausible.ts';
 const dsn = import.meta.env.PUBLIC_SENTRY_DSN;
 let sentry: Promise<(error: unknown) => void> | undefined;
 
-// The SDK only downloads once something's actually broken, so pages that work never pay for it,
-// and if it can't load (offline, or a newer deploy) the report's dropped rather than thrown again
+// The SDK only downloads once something breaks, and a failed load drops the report
 function report(error: unknown) {
   sentry ??= import('#lib/sentry.ts').then(({ start }) => start(dsn)).catch(() => () => {});
   sentry.then((capture) => capture(error));
