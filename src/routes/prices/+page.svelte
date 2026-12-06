@@ -53,24 +53,29 @@
 {/snippet}
 
 {#if data.ranked.length}
-  <table class="league">
-    <caption class="visually-hidden">Plans ranked by their rise since January 2020</caption>
-    <thead>
-      <tr>
-        <th scope="col" class="rank">#</th>
-        <th scope="col">Plan</th>
-        <th scope="col">Jan 2020</th>
-        <th scope="col">Now</th>
-        <th scope="col">Rise</th>
-        <th scope="col">Inflation</th>
-      </tr>
-    </thead>
-    <tbody>
-      {#each data.ranked as rise, index (rise.plan.key)}
-        {@render row(rise, index + 1)}
-      {/each}
-    </tbody>
-  </table>
+  <!-- svelte-ignore a11y_no_noninteractive_tabindex -->
+  <div class="scroller" role="region" aria-labelledby="ranked" tabindex="0">
+    <table class="league">
+      <caption id="ranked" class="visually-hidden">
+        Plans ranked by their rise since January 2020
+      </caption>
+      <thead>
+        <tr>
+          <th scope="col" class="rank">#</th>
+          <th scope="col">Plan</th>
+          <th scope="col">Jan 2020</th>
+          <th scope="col">Now</th>
+          <th scope="col">Rise</th>
+          <th scope="col">Inflation</th>
+        </tr>
+      </thead>
+      <tbody>
+        {#each data.ranked as rise, index (rise.plan.key)}
+          {@render row(rise, index + 1)}
+        {/each}
+      </tbody>
+    </table>
+  </div>
 {:else}
   <p class="empty">
     No plans with a full price history back to 2020 yet. They're being sourced one rise at a time.
@@ -84,22 +89,25 @@
       These didn't exist in January 2020, so they can't be ranked fairly. Here's their rise since
       launch.
     </p>
-    <table class="league">
-      <thead>
-        <tr>
-          <th scope="col">Plan</th>
-          <th scope="col">At launch</th>
-          <th scope="col">Now</th>
-          <th scope="col">Rise</th>
-          <th scope="col">Inflation</th>
-        </tr>
-      </thead>
-      <tbody>
-        {#each data.newer as rise (rise.plan.key)}
-          {@render row(rise)}
-        {/each}
-      </tbody>
-    </table>
+    <!-- svelte-ignore a11y_no_noninteractive_tabindex -->
+    <div class="scroller" role="region" aria-labelledby="newer" tabindex="0">
+      <table class="league">
+        <thead>
+          <tr>
+            <th scope="col">Plan</th>
+            <th scope="col">At launch</th>
+            <th scope="col">Now</th>
+            <th scope="col">Rise</th>
+            <th scope="col">Inflation</th>
+          </tr>
+        </thead>
+        <tbody>
+          {#each data.newer as rise (rise.plan.key)}
+            {@render row(rise)}
+          {/each}
+        </tbody>
+      </table>
+    </div>
   </section>
 {/if}
 
@@ -112,9 +120,11 @@
 </p>
 
 <style>
-  table {
+  .scroller {
     margin-bottom: var(--space-7);
+  }
 
+  table {
     & tbody th a {
       text-decoration: none;
 

@@ -60,36 +60,38 @@
             .map((step) => `${money(step.price, plan.currency)} from ${shortDate(step.date)}`)
             .join(', ')}."
         />
-        <table>
-          <thead>
-            <tr>
-              <th scope="col">From</th><th scope="col">Price</th><th scope="col">Change</th><th
-                scope="col"
-              >
-                Why we know
-              </th>
-            </tr>
-          </thead>
-          <tbody>
-            {#each plan.steps.toReversed() as step, index (step.date)}
-              {@const before = plan.steps[plan.steps.length - index - 2]}
+        <div class="scroller">
+          <table>
+            <thead>
               <tr>
-                <td>{shortDate(step.date)}</td>
-                <td>{money(step.price, plan.currency)}</td>
-                <td>{before ? percent(step.price / before.price - 1) : 'Launch'}</td>
-                <td>
-                  {#if step.change}
-                    <a href="/{service.service}/{step.change}">The change</a>
-                  {:else}
-                    <a href={plan.source.archive} rel="external nofollow">
-                      {plan.source.publisher}
-                    </a>
-                  {/if}
-                </td>
+                <th scope="col">From</th><th scope="col">Price</th><th scope="col">Change</th><th
+                  scope="col"
+                >
+                  Why we know
+                </th>
               </tr>
-            {/each}
-          </tbody>
-        </table>
+            </thead>
+            <tbody>
+              {#each plan.steps.toReversed() as step, index (step.date)}
+                {@const before = plan.steps[plan.steps.length - index - 2]}
+                <tr>
+                  <td>{shortDate(step.date)}</td>
+                  <td>{money(step.price, plan.currency)}</td>
+                  <td>{before ? percent(step.price / before.price - 1) : 'Launch'}</td>
+                  <td>
+                    {#if step.change}
+                      <a href="/{service.service}/{step.change}">The change</a>
+                    {:else}
+                      <a href={plan.source.archive} rel="external nofollow">
+                        {plan.source.publisher}
+                      </a>
+                    {/if}
+                  </td>
+                </tr>
+              {/each}
+            </tbody>
+          </table>
+        </div>
       </article>
     {/each}
   </section>

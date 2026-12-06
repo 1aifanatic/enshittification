@@ -183,4 +183,10 @@
   .note {
     margin-top: var(--space-3);
   }
+
+  @media (max-width: 40rem) {
+    h2 {
+      font-size: var(--text-lg);
+    }
+  }
 </style>

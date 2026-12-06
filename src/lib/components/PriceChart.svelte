@@ -51,7 +51,7 @@
   </div>
   <ol class="years" aria-hidden="true">
     {#each chart.years as { year, x }, index (year)}
-      <li class:minor={thin && index % 2 === 1} style:left="{x}%">{year}</li>
+      <li class:minor={thin && index % 2 === 1} class:end={x > 95} style:left="{x}%">{year}</li>
     {/each}
   </ol>
   <figcaption>
@@ -134,6 +134,10 @@
     & li {
       position: absolute;
       translate: -50% 0;
+
+      &.end {
+        translate: -100% 0;
+      }
     }
   }
 

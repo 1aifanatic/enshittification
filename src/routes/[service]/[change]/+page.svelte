@@ -417,8 +417,17 @@
   }
 
   @media (max-width: 40rem) {
-    .panel p {
-      font-size: var(--text-lg);
+    .panel {
+      grid-template-columns: 1fr;
+
+      & div + div {
+        border-left: 0;
+        border-top: var(--medium) solid var(--edge);
+      }
+
+      & p {
+        font-size: var(--text-lg);
+      }
     }
 
     .neighbours {

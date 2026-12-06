@@ -266,6 +266,10 @@ table {
   }
 }
 
+.scroller {
+  overflow-x: auto;
+}
+
 .button {
   justify-self: start;
   display: inline-flex;

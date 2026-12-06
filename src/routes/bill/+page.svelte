@@ -121,30 +121,35 @@
     {#if !chosen.length}
       <p class="empty">Nothing ticked yet. Go on, it's only money.</p>
     {:else}
-      <table class="league">
-        <thead>
-          <tr>
-            <th scope="col">Plan</th>
-            <th scope="col">Jan {year}</th>
-            <th scope="col">Now</th>
-            <th scope="col">Jan {year}, with inflation</th>
-          </tr>
-        </thead>
-        <tbody>
-          {#each chosen as plan (plan.key)}
-            {@const then = plan.then[year]}
+      <!-- svelte-ignore a11y_no_noninteractive_tabindex -->
+      <div class="scroller" role="region" aria-label="Your plans, then and now" tabindex="0">
+        <table class="league">
+          <thead>
             <tr>
-              <th scope="row">
-                {plan.service}
-                {plan.name} <span>{plan.region}, {perBilling[plan.billing]}</span>
-              </th>
-              <td>{then ? money(then.price, plan.currency) : "Didn't exist yet"}</td>
-              <td>{money(plan.now, plan.currency)}</td>
-              <td>{then?.kept ? money(Math.round(then.kept * 100) / 100, plan.currency) : '-'}</td>
+              <th scope="col">Plan</th>
+              <th scope="col">Jan {year}</th>
+              <th scope="col">Now</th>
+              <th scope="col">Jan {year}, with inflation</th>
             </tr>
-          {/each}
-        </tbody>
-      </table>
+          </thead>
+          <tbody>
+            {#each chosen as plan (plan.key)}
+              {@const then = plan.then[year]}
+              <tr>
+                <th scope="row">
+                  {plan.service}
+                  {plan.name} <span>{plan.region}, {perBilling[plan.billing]}</span>
+                </th>
+                <td>{then ? money(then.price, plan.currency) : "Didn't exist yet"}</td>
+                <td>{money(plan.now, plan.currency)}</td>
+                <td>
+                  {then?.kept ? money(Math.round(then.kept * 100) / 100, plan.currency) : '-'}
+                </td>
+              </tr>
+            {/each}
+          </tbody>
+        </table>
+      </div>
       {#each totals as total (total.currency)}
         <p class="total">
           <b>{money(Math.round(total.now * 100) / 100, total.currency)} a year now.</b>
