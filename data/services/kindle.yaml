@@ -116,6 +116,83 @@ changes:
     sources_checked: 2026-12-03
     status_checked: 2026-12-03
 
+  - id: china-store-closed
+    date: 2022-06-02
+    date_kind: announced
+    effective: 2023-06-30
+    category: removed-feature
+    title: Amazon closes its Kindle store in China, then stops downloads of books bought there
+    what_changed: >-
+      Amazon said on 2 June 2022 that its Kindle e-bookstore in China would stop selling e-books on
+      30 June 2023. People could keep downloading books they'd bought for a year after that, and
+      Amazon said it would take the Kindle app out of Chinese app stores in 2024. It also said it
+      would stop supplying Kindles to retailers in China from that day. The store shut in June 2023,
+      and downloads of bought e-books stopped a year later.
+    before: Kindle's China e-bookstore, with bought books downloadable from Amazon
+    after: No Kindle e-bookstore in China, and no more downloads of books bought there
+    user_impact: >-
+      Kindle owners in China lost the store they bought e-books from, and a year later couldn't
+      download the ones they'd already bought there.
+    company_said: >-
+      Amazon said it was adjusting the strategic focus of its operations, and that the closure wasn't
+      down to government pressure or censorship.
+    severity: 3
+    status: in-force
+    regions: [CN]
+    related: [kindle/india-store-closing]
+    sources:
+      - url: https://www.reuters.com/technology/amazon-says-will-shut-kindle-bookstore-china-next-year-2022-06-02/
+        publisher: Reuters
+        kind: press
+        published: 2022-06-02
+        archive: https://web.archive.org/web/20231206093212/https://www.reuters.com/technology/amazon-says-will-shut-kindle-bookstore-china-next-year-2022-06-02/
+        quote: >-
+          The Kindle China e-bookstore will stop selling ebooks from June 30 next year, it said, though
+          customers will be able to continue downloading any purchased books for a year beyond that.
+      - url: https://www.reuters.com/technology/amazon-says-will-shut-kindle-bookstore-china-next-year-2022-06-02/
+        publisher: Reuters
+        kind: press
+        published: 2022-06-02
+        archive: https://web.archive.org/web/20231206093212/https://www.reuters.com/technology/amazon-says-will-shut-kindle-bookstore-china-next-year-2022-06-02/
+        quote: It will also remove the Kindle app from Chinese app stores in 2024, it added.
+      - url: https://www.reuters.com/technology/amazon-says-will-shut-kindle-bookstore-china-next-year-2022-06-02/
+        publisher: Reuters
+        kind: press
+        published: 2022-06-02
+        archive: https://web.archive.org/web/20231206093212/https://www.reuters.com/technology/amazon-says-will-shut-kindle-bookstore-china-next-year-2022-06-02/
+        quote: >-
+          said it will stop supplying retailers in China with its Kindle e-readers from Thursday and
+          will shut its Kindle e-bookstore there next year
+      - url: https://www.reuters.com/technology/amazon-says-will-shut-kindle-bookstore-china-next-year-2022-06-02/
+        publisher: Reuters
+        kind: press
+        published: 2022-06-02
+        archive: https://web.archive.org/web/20231206093212/https://www.reuters.com/technology/amazon-says-will-shut-kindle-bookstore-china-next-year-2022-06-02/
+        quote: >-
+          Amazon announced the decision on its official WeChat account on Thursday, saying it was
+          adjusting the strategic focus of its operations and that its other business lines in China
+          would continue.
+      - url: https://www.reuters.com/technology/amazon-says-will-shut-kindle-bookstore-china-next-year-2022-06-02/
+        publisher: Reuters
+        kind: press
+        published: 2022-06-02
+        archive: https://web.archive.org/web/20231206093212/https://www.reuters.com/technology/amazon-says-will-shut-kindle-bookstore-china-next-year-2022-06-02/
+        quote: >-
+          The company said the closure of Kindle's China business was not due to government pressure
+          or censorship.
+      - url: https://techcrunch.com/2026/12/01/amazon-is-shutting-down-its-kindle-e-book-store-in-india/
+        publisher: TechCrunch
+        kind: press
+        published: 2026-12-01
+        archive: https://web.archive.org/web/20261203091852/https://techcrunch.com/2026/12/01/amazon-is-shutting-down-its-kindle-e-book-store-in-india/
+        quote: >-
+          The company shuttered its Kindle store in China in June 2023 and stopped allowing customers
+          to download previously purchased e-books a year later.
+    added: 2026-12-06
+    updated: 2026-12-06
+    sources_checked: 2026-12-06
+    status_checked: 2026-12-06
+
   - id: unlimited-price-2023
     date: 2023-05-11
     date_kind: announced
