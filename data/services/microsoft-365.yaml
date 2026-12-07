@@ -206,7 +206,7 @@ changes:
     added: 2026-11-19
     updated: 2026-11-19
     sources_checked: 2026-11-19
-    status_checked: 2026-11-19
+    status_checked: 2026-12-07
 
   - id: personalized-email-ends
     date: 2023-11-30
@@ -384,7 +384,7 @@ changes:
     added: 2026-11-19
     updated: 2026-11-19
     sources_checked: 2026-11-19
-    status_checked: 2026-11-19
+    status_checked: 2026-12-07
 
   - id: uk-copilot-price-2025
     date: 2025-01-16
@@ -431,7 +431,7 @@ changes:
     added: 2026-11-19
     updated: 2026-11-19
     sources_checked: 2026-11-19
-    status_checked: 2026-11-19
+    status_checked: 2026-12-07
 
   - id: copilot-in-apps
     date: 2025-01-16
@@ -504,7 +504,7 @@ changes:
     added: 2026-11-19
     updated: 2026-11-19
     sources_checked: 2026-11-19
-    status_checked: 2026-11-19
+    status_checked: 2026-12-07
 
   - id: defender-vpn-ends
     date: 2025-02-28
@@ -543,7 +543,7 @@ changes:
     added: 2026-11-19
     updated: 2026-11-19
     sources_checked: 2026-11-19
-    status_checked: 2026-11-19
+    status_checked: 2026-12-07
 
   - id: skype-minutes-end
     date: 2025-02-28
@@ -626,7 +626,7 @@ changes:
     added: 2026-11-19
     updated: 2026-11-19
     sources_checked: 2026-11-19
-    status_checked: 2026-11-19
+    status_checked: 2026-12-07
 
   - id: family-shared-storage
     date: 2026-10-08
@@ -691,4 +691,4 @@ changes:
     added: 2026-11-19
     updated: 2026-11-19
     sources_checked: 2026-11-19
-    status_checked: 2026-11-19
+    status_checked: 2026-12-07
