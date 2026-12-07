@@ -6,6 +6,184 @@ crw: https://consumerrights.wiki/w/Snapchat
 wikipedia: https://en.wikipedia.org/wiki/Snapchat
 
 changes:
+  - id: my-ai-pinned-to-chat
+    date: 2023-04-19
+    date_kind: announced
+    category: ai
+    title: Snapchat pins its My AI chatbot to the top of Chat, removable only with Snapchat+
+    question: When did Snapchat roll My AI out to everyone?
+    what_changed: >-
+      Snap said on 19 April 2023 that My AI, its chatbot running OpenAI's GPT technology, was
+      rolling out to Snapchatters globally. It had launched in February for Snapchat+ subscribers
+      only. It sat pinned to the top of the Chat feed, and Snap's help page said only Snapchat+
+      subscribers could unpin or remove it.
+    before: My AI only for Snapchat+ subscribers
+    after: My AI pinned to the top of Chat, removable only with Snapchat+
+    user_impact: >-
+      Snapchatters who got My AI without paying for Snapchat+ had the chatbot pinned to the top of
+      their Chat feed, with no way to unpin or remove it.
+    company_said: >-
+      Snap said Snapchat+ subscribers had been loving My AI, sending nearly 2 million chat messages
+      per day.
+    severity: 1
+    status: reversed
+    reversed:
+      date: '2025'
+      what: >-
+        Snap's help page stopped limiting it to Snapchat+ subscribers. In April it said the option to
+        unpin or remove My AI was rolling out slowly, and by September it said you can unpin or
+        remove My AI from your Chat feed. Clearing the chat doesn't delete what you've shared with
+        My AI.
+      sources:
+        - url: https://help.snapchat.com/hc/en-us/articles/13387249333780-How-do-I-unpin-or-remove-My-AI
+          publisher: Snapchat Support
+          kind: primary
+          published: 2025-04-24
+          archive: https://web.archive.org/web/20250424223000/https://help.snapchat.com/hc/en-us/articles/13387249333780-How-do-I-unpin-or-remove-My-AI
+          quote: This feature is rolling out slowly and may not be available to you just yet.
+        - url: https://help.snapchat.com/hc/en-us/articles/13387249333780-How-do-I-unpin-or-remove-My-AI
+          publisher: Snapchat Support
+          kind: primary
+          published: 2025-09-08
+          archive: https://web.archive.org/web/20250919222133/https://help.snapchat.com/hc/en-us/articles/13387249333780-How-do-I-unpin-or-remove-My-AI
+          quote: You can unpin or remove My AI from your Chat feed.
+        - url: https://help.snapchat.com/hc/en-us/articles/13387249333780-How-do-I-unpin-or-remove-My-AI
+          publisher: Snapchat Support
+          kind: primary
+          published: 2025-09-08
+          archive: https://web.archive.org/web/20250919222133/https://help.snapchat.com/hc/en-us/articles/13387249333780-How-do-I-unpin-or-remove-My-AI
+          quote: >-
+            Clearing removes the conversation thread from your Chat feed. It does not delete data
+            you’ve previously shared with My AI.
+    sources:
+      - url: https://newsroom.snap.com/sps-2023-whats-next-for-my-ai
+        publisher: Snap Newsroom
+        kind: primary
+        published: 2023-04-19
+        archive: https://web.archive.org/web/20230419190320/https://newsroom.snap.com/sps-2023-whats-next-for-my-ai
+        quote: >-
+          Today, we announced My AI is rolling out to Snapchatters globally, now with brand new
+          features
+      - url: https://newsroom.snap.com/sps-2023-whats-next-for-my-ai
+        publisher: Snap Newsroom
+        kind: primary
+        published: 2023-04-19
+        archive: https://web.archive.org/web/20230419190320/https://newsroom.snap.com/sps-2023-whats-next-for-my-ai
+        quote: >-
+          Snapchat+ subscribers have been loving My AI, our AI-powered chatbot, sending nearly 2
+          million chat messages per day
+      - url: https://help.snapchat.com/hc/en-us/articles/13387249333780
+        publisher: Snapchat Support
+        kind: primary
+        published: 2023-10-04
+        archive: https://web.archive.org/web/20231004233735/https://help.snapchat.com/hc/en-us/articles/13387249333780
+        quote: Only Snapchat+ subscribers can unpin or remove My AI at this time.
+      - url: https://techcrunch.com/2023/04/24/snapchat-sees-spike-in-1-star-reviews-as-users-pan-the-my-ai-feature-calling-for-its-removal/
+        publisher: TechCrunch
+        kind: press
+        published: 2023-04-24
+        archive: https://web.archive.org/web/20230424154910/https://techcrunch.com/2023/04/24/snapchat-sees-spike-in-1-star-reviews-as-users-pan-the-my-ai-feature-calling-for-its-removal/
+        quote: >-
+          My AI is pinned to the top of users’ Chat feed inside the app and can’t be unpinned,
+          blocked, or removed, as other conversations can be.
+      - url: https://techcrunch.com/2023/04/24/snapchat-sees-spike-in-1-star-reviews-as-users-pan-the-my-ai-feature-calling-for-its-removal/
+        publisher: TechCrunch
+        kind: press
+        published: 2023-04-24
+        archive: https://web.archive.org/web/20230424154910/https://techcrunch.com/2023/04/24/snapchat-sees-spike-in-1-star-reviews-as-users-pan-the-my-ai-feature-calling-for-its-removal/
+        quote: >-
+          Many are also pushing back at the fact that removing the My AI from their Chat feed
+          requires a Snapchat+ subscription.
+      - url: https://newsroom.snap.com/say-hi-to-my-ai
+        publisher: Snap Newsroom
+        kind: primary
+        published: 2023-02-27
+        archive: https://web.archive.org/web/20230227152314/https://newsroom.snap.com/say-hi-to-my-ai
+        quote: >-
+          Today we’re launching My AI, a new chatbot running the latest version of OpenAI's GPT
+          technology that we've customized for Snapchat. My AI is available as an experimental
+          feature for Snapchat+ subscribers, rolling out this week.
+    added: 2026-12-07
+    updated: 2026-12-07
+    sources_checked: 2026-12-07
+    status_checked: 2026-12-07
+
+  - id: sponsored-snaps-in-chat
+    date: 2024-10-08
+    date_kind: announced
+    category: ads
+    title: Snapchat starts putting Sponsored Snaps ads in the Chat inbox
+    what_changed: >-
+      Snap said on 8 October 2024 it was starting to test Sponsored Snaps, full-screen video ads
+      sent to the Chat inbox, with Disney as the launch partner. TechCrunch noted Snapchat had kept
+      the Chat tab free from ads until then. By September 2025 Snap's advertiser site was offering
+      them as a new ad format in Chat.
+    before: No ads in the Chat tab
+    after: Sponsored Snaps from advertisers in the Chat inbox
+    user_impact: >-
+      Snapchatters outside the EU who got them started seeing ads in Chat, the app's most popular
+      tab, next to messages from their friends, though Sponsored Snaps come without a push
+      notification and disappear if left unopened.
+    company_said: >-
+      Snap called the new placements a natural extension of the way people already engage with
+      businesses on Snapchat.
+    severity: 1
+    status: in-force
+    sources:
+      - url: https://newsroom.snap.com/launching-sponsored-snaps-and-promoted-places
+        publisher: Snap Newsroom
+        kind: primary
+        published: 2024-10-08
+        archive: https://web.archive.org/web/20241008155439/https://newsroom.snap.com/launching-sponsored-snaps-and-promoted-places
+        quote: >-
+          Today, we are excited to begin testing two new advertising placements on Snapchat together
+          with our launch partners: Sponsored Snaps with Disney
+      - url: https://newsroom.snap.com/launching-sponsored-snaps-and-promoted-places
+        publisher: Snap Newsroom
+        kind: primary
+        published: 2024-10-08
+        archive: https://web.archive.org/web/20241008155439/https://newsroom.snap.com/launching-sponsored-snaps-and-promoted-places
+        quote: >-
+          Sponsored Snaps are visually distinct from other Snaps in the inbox, and are not delivered
+          with a push notification. If Sponsored Snaps are left unviewed, they will be removed from
+          the inbox.
+      - url: https://newsroom.snap.com/launching-sponsored-snaps-and-promoted-places
+        publisher: Snap Newsroom
+        kind: primary
+        published: 2024-10-08
+        archive: https://web.archive.org/web/20241008155439/https://newsroom.snap.com/launching-sponsored-snaps-and-promoted-places
+        quote: >-
+          These new placements are a natural extension of the way people already engage with
+          businesses on Snapchat
+      - url: https://techcrunch.com/2024/10/08/snapchat-is-bringing-ads-to-the-chat-tab/
+        publisher: TechCrunch
+        kind: press
+        published: 2024-10-08
+        archive: https://web.archive.org/web/20241008155613/https://techcrunch.com/2024/10/08/snapchat-is-bringing-ads-to-the-chat-tab/
+        quote: >-
+          Up until now, Snapchat has kept the Chat tab free from ads, but users will now start to see
+          “Sponsored Snaps” from advertisers alongside messages from their friends.
+      - url: https://forbusiness.snapchat.com/advertising/sponsored-snaps
+        publisher: Snapchat for Business
+        kind: primary
+        published: 2025-09-13
+        archive: https://web.archive.org/web/20250913192915/https://forbusiness.snapchat.com/advertising/sponsored-snaps
+        quote: >-
+          Sponsored Snaps are a new ad format that allows you to send Snaps directly to your audience
+          and appear in Snapchat’s most popular tab - the Chat.
+      - url: https://forbusiness.snapchat.com/advertising/sponsored-snaps
+        publisher: Snapchat for Business
+        kind: primary
+        published: 2025-09-13
+        archive: https://web.archive.org/web/20250913192915/https://forbusiness.snapchat.com/advertising/sponsored-snaps
+        quote: >-
+          Sponsored Snaps are not served to Snapchatters located in the European Union due to
+          privacy regulations.
+    added: 2026-12-07
+    updated: 2026-12-07
+    sources_checked: 2026-12-07
+    status_checked: 2026-12-07
+
   - id: memories-storage-limit
     date: 2025-09-26
     date_kind: announced
