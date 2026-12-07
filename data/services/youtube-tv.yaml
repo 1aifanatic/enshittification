@@ -275,8 +275,10 @@ changes:
     category: price-rise
     title: YouTube TV goes from $82.99 to $89.99 a month
     what_changed: >-
-      YouTube said on 3 December 2026 that YouTube TV's main plan would go from $82.99 to $89.99 a
-      month, and started telling subscribers that day. Its cheaper genre plans kept their prices.
+      YouTube TV went from $82.99 to $89.99 a month for new members on 3 December 2026, the day
+      YouTube started telling subscribers. Digital Trends reported that YouTube TV's help page kept
+      existing members at $82.99 until their first billing date on or after 6 January 2027. Its
+      other plans kept their prices.
     before: $82.99 a month
     after: $89.99 a month
     user_impact: >-
@@ -325,7 +327,21 @@ changes:
         published: 2026-12-03
         archive: https://web.archive.org/web/20261203190812/https://tv.youtube.com/welcome/
         quote: Our main plan is YouTube TV ($89.99/mo.)
+      - url: https://www.digitaltrends.com/movies/youtube-tv-just-made-cutting-the-cord-feel-a-whole-lot-like-paying-for-cable-again/
+        publisher: Digital Trends
+        kind: press
+        published: 2026-12-04
+        archive: https://web.archive.org/web/20261207023137/https://www.digitaltrends.com/movies/youtube-tv-just-made-cutting-the-cord-feel-a-whole-lot-like-paying-for-cable-again/
+        quote: new members already pay the higher price starting December 3, 2026
+      - url: https://www.digitaltrends.com/movies/youtube-tv-just-made-cutting-the-cord-feel-a-whole-lot-like-paying-for-cable-again/
+        publisher: Digital Trends
+        kind: press
+        published: 2026-12-04
+        archive: https://web.archive.org/web/20261207023137/https://www.digitaltrends.com/movies/youtube-tv-just-made-cutting-the-cord-feel-a-whole-lot-like-paying-for-cable-again/
+        quote: >-
+          The Help page says they stay at $82.99 until their first billing date on or after January
+          6, 2027
     added: 2026-12-04
-    updated: 2026-12-04
+    updated: 2026-12-07
     sources_checked: 2026-12-04
     status_checked: 2026-12-04
