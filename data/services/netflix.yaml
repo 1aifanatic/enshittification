@@ -139,7 +139,7 @@ changes:
     added: 2026-11-19
     updated: 2026-11-19
     sources_checked: 2026-11-19
-    status_checked: 2026-11-19
+    status_checked: 2026-12-07
 
   - id: standard-price-2015
     date: 2015-10-08
@@ -188,7 +188,7 @@ changes:
     added: 2026-11-19
     updated: 2026-11-19
     sources_checked: 2026-11-19
-    status_checked: 2026-11-19
+    status_checked: 2026-12-07
 
   - id: price-hold-ends-2016
     date: 2016-05
@@ -235,7 +235,7 @@ changes:
     added: 2026-11-19
     updated: 2026-11-19
     sources_checked: 2026-11-19
-    status_checked: 2026-11-19
+    status_checked: 2026-12-07
 
   - id: price-2017
     date: 2017-10-05
@@ -284,7 +284,7 @@ changes:
     added: 2026-11-19
     updated: 2026-11-19
     sources_checked: 2026-11-19
-    status_checked: 2026-11-19
+    status_checked: 2026-12-07
 
   - id: price-2019
     date: 2019-01-15
@@ -335,7 +335,7 @@ changes:
     added: 2026-11-19
     updated: 2026-11-19
     sources_checked: 2026-11-19
-    status_checked: 2026-11-19
+    status_checked: 2026-12-07
 
   - id: price-2020
     date: 2020-10-29
@@ -377,7 +377,7 @@ changes:
     added: 2026-11-19
     updated: 2026-11-19
     sources_checked: 2026-11-19
-    status_checked: 2026-11-19
+    status_checked: 2026-12-07
 
   - id: price-2022
     date: 2022-01-14
@@ -420,7 +420,7 @@ changes:
     added: 2026-11-19
     updated: 2026-11-19
     sources_checked: 2026-11-19
-    status_checked: 2026-11-19
+    status_checked: 2026-12-07
 
   - id: paid-sharing
     date: 2023-05-23
@@ -489,7 +489,7 @@ changes:
     added: 2026-11-19
     updated: 2026-11-21
     sources_checked: 2026-11-21
-    status_checked: 2026-11-19
+    status_checked: 2026-12-07
 
   - id: basic-dropped-for-new-members
     date: 2023-07-19
@@ -527,7 +527,7 @@ changes:
     added: 2026-11-19
     updated: 2026-11-19
     sources_checked: 2026-11-19
-    status_checked: 2026-11-19
+    status_checked: 2026-12-07
 
   - id: price-2023
     date: 2023-10-18
@@ -575,7 +575,7 @@ changes:
     added: 2026-11-19
     updated: 2026-11-19
     sources_checked: 2026-11-19
-    status_checked: 2026-11-19
+    status_checked: 2026-12-07
 
   - id: basic-plan-ended
     date: 2024-07-18
@@ -629,7 +629,7 @@ changes:
     added: 2026-11-19
     updated: 2026-11-19
     sources_checked: 2026-11-19
-    status_checked: 2026-11-19
+    status_checked: 2026-12-07
 
   - id: price-2025
     date: 2025-01-21
@@ -681,7 +681,7 @@ changes:
     added: 2026-11-19
     updated: 2026-11-19
     sources_checked: 2026-11-19
-    status_checked: 2026-11-19
+    status_checked: 2026-12-07
 
   - id: phone-casting-removed
     date: 2025-12-01
@@ -691,8 +691,10 @@ changes:
     question: When did Netflix stop casting from phones?
     what_changed: >-
       Netflix stopped casting from its phone app to most TVs and streaming devices, first reported on
-      1 December 2025 after its help page changed. Casting still works with older
-      Chromecasts and TVs with Google Cast built in, and only on ad-free plans.
+      1 December 2025 after its help page changed. Casting still worked with older
+      Chromecasts and TVs with Google Cast built in, and only on ad-free plans. By December 2026 its
+      help page listed only Chromecasts up to the 3rd generation, the Google Nest Hub and select
+      cast-enabled Vizio and Compal TVs.
     user_impact: >-
       People who cast from their phone to a Chromecast with Google TV, a Google TV Streamer or most
       TVs lost the feature.
@@ -724,10 +726,26 @@ changes:
         quote: >-
           Netflix has removed support for casting from its mobile apps to most TVs, including
           Chromecast with Google TV and Google TV Streamer devices.
+      - url: https://help.netflix.com/en/node/100131
+        publisher: Netflix Help Center
+        kind: primary
+        published: 2026-12-07
+        archive: https://web.archive.org/web/20261207162250/https://help.netflix.com/en/node/100131
+        quote: >-
+          If you're not using one of the devices listed below, you won't be able to cast Netflix to
+          your TV from your phone or tablet.
+      - url: https://help.netflix.com/en/node/100131
+        publisher: Netflix Help Center
+        kind: primary
+        published: 2026-12-07
+        archive: https://web.archive.org/web/20261207162250/https://help.netflix.com/en/node/100131
+        quote: >-
+          Chromecast 3rd gen or older (did not come with a physical remote) Google Nest Hub Smart
+          Display Select cast-enabled Vizio TVs Select cast-enabled Compal TVs
     added: 2026-11-19
-    updated: 2026-11-19
+    updated: 2026-12-07
     sources_checked: 2026-11-19
-    status_checked: 2026-11-19
+    status_checked: 2026-12-07
 
   - id: price-2026
     date: 2026-03-26
@@ -787,4 +805,4 @@ changes:
     added: 2026-11-19
     updated: 2026-11-19
     sources_checked: 2026-11-19
-    status_checked: 2026-11-19
+    status_checked: 2026-12-07
