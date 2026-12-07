@@ -118,7 +118,9 @@ changes:
       NBCUniversal confirmed in February 2023 that Xfinity subscribers would lose free Peacock
       Premium on 26 June 2023, which they'd had since its 2020 launch. New Xfinity customers stopped
       getting it from 3 April and got a free trial instead, and Xfinity said it would offer a
-      discounted version.
+      discounted version. By April 2026, Xfinity's page listed Premium as included again with
+      internet plans at Gig speeds or above for 2 to 3 years, with a Sports & News TV or World Soccer
+      Ticket subscription, and for its Diamond and Platinum members.
     before: Peacock Premium at no extra cost with Xfinity
     after: Pay for Premium, normally $4.99 a month, or a discounted Xfinity add-on
     user_impact: >-
@@ -169,10 +171,28 @@ changes:
         quote: >-
           The company also ended its agreement with Cox internet and cable customers in January,
           requiring them to pay up for Peacock Premium as well.
+      - url: https://www.xfinity.com/hub/tv-video/peacock-premium
+        publisher: Xfinity
+        kind: primary
+        published: 2026-04-17
+        archive: https://web.archive.org/web/20260417031202/https://www.xfinity.com/hub/tv-video/peacock-premium
+        quote: If you have an Xfinity Internet plan with Gig speeds or above, you get Peacock Premium included for 2–3 years.
+      - url: https://www.xfinity.com/hub/tv-video/peacock-premium
+        publisher: Xfinity
+        kind: primary
+        published: 2026-04-17
+        archive: https://web.archive.org/web/20260417031202/https://www.xfinity.com/hub/tv-video/peacock-premium
+        quote: When you subscribe to Sports & News TV or World Soccer Ticket, you’ll get a 4K TV box, 300 hours of DVR storage, and Peacock Premium included.
+      - url: https://www.xfinity.com/hub/tv-video/peacock-premium
+        publisher: Xfinity
+        kind: primary
+        published: 2026-04-17
+        archive: https://web.archive.org/web/20260417031202/https://www.xfinity.com/hub/tv-video/peacock-premium
+        quote: If you’re a Diamond or Platinum member, Peacock Premium is included at no extra cost as part of your exclusive benefits.
     added: 2026-11-23
-    updated: 2026-11-23
+    updated: 2026-12-07
     sources_checked: 2026-11-23
-    status_checked: 2023-02-12
+    status_checked: 2026-12-07
 
   - id: price-2023
     date: 2023-07-17
