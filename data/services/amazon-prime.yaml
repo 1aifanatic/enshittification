@@ -188,7 +188,7 @@ changes:
     added: 2026-11-19
     updated: 2026-11-19
     sources_checked: 2026-11-19
-    status_checked: 2026-11-19
+    status_checked: 2026-12-07
 
   - id: price-2014
     date: 2014-03-13
@@ -243,7 +243,7 @@ changes:
     added: 2026-11-19
     updated: 2026-11-19
     sources_checked: 2026-11-19
-    status_checked: 2026-11-19
+    status_checked: 2026-12-07
 
   - id: monthly-price-2018
     date: 2018-01-19
@@ -281,7 +281,7 @@ changes:
     added: 2026-11-19
     updated: 2026-11-19
     sources_checked: 2026-11-19
-    status_checked: 2026-11-19
+    status_checked: 2026-12-07
 
   - id: annual-price-2018
     date: 2018-04-26
@@ -318,7 +318,7 @@ changes:
     added: 2026-11-19
     updated: 2026-11-19
     sources_checked: 2026-11-19
-    status_checked: 2026-11-19
+    status_checked: 2026-12-07
 
   - id: twitch-ad-free-ends
     date: 2018-08-20
@@ -452,7 +452,7 @@ changes:
     added: 2026-11-19
     updated: 2026-11-19
     sources_checked: 2026-11-19
-    status_checked: 2026-11-19
+    status_checked: 2026-12-07
 
   - id: uk-price-2022
     date: 2022-07-26
@@ -499,7 +499,7 @@ changes:
     added: 2026-11-19
     updated: 2026-11-19
     sources_checked: 2026-11-19
-    status_checked: 2026-11-19
+    status_checked: 2026-12-07
 
   - id: music-shuffle-only
     date: 2022-11-01
@@ -559,7 +559,7 @@ changes:
     added: 2026-11-19
     updated: 2026-11-19
     sources_checked: 2026-11-19
-    status_checked: 2026-11-19
+    status_checked: 2026-12-07
 
   - id: fresh-delivery-fee
     date: 2023-01-27
