@@ -1,0 +1,112 @@
+service: microsoft-to-do
+name: Microsoft To Do
+company: microsoft
+url: https://to-do.office.com
+wikipedia: https://en.wikipedia.org/wiki/Microsoft_To_Do
+
+changes:
+  - id: apps-retired
+    date: 2026-11
+    date_kind: announced
+    effective: 2027-06-30
+    category: removed-feature
+    title: Microsoft retires its To Do apps, and Planner won't take personal accounts
+    what_changed: >-
+      Microsoft said in November 2026 that its To Do apps would retire on 30 June 2027, on the web,
+      Windows, Mac, iOS and Android. It pointed work and school accounts to Planner, where existing
+      To Do tasks stay visible until then but won't move across, and said Planner isn't available
+      for personal Microsoft accounts, Microsoft 365 Personal and Family included. The To Do service,
+      APIs and sync retire later, and Microsoft said it would offer a way to export tasks before the
+      apps go.
+    before: To Do apps for work, school and personal accounts
+    after: Planner, for work and school accounts only
+    user_impact: >-
+      People using To Do with a personal Microsoft account, even those paying for Microsoft 365
+      Personal or Family, have to pick another company's task app. Work and school users move to
+      Planner, which has no Windows or Mac app, and their existing To Do tasks and lists don't carry
+      over.
+    company_said: >-
+      Microsoft said it was bringing task management together across Microsoft 365 to make it
+      easier to manage individual tasks and team plans.
+    severity: 4
+    status: scheduled
+    sources:
+      - url: https://support.microsoft.com/en-us/planner/to-do-to-planner
+        publisher: Microsoft Support
+        kind: primary
+        published: 2026-11
+        archive: https://web.archive.org/web/20261119030635/https://support.microsoft.com/en-us/planner/to-do-to-planner
+        quote: >-
+          Microsoft To Do apps will retire on June 30, 2027. This includes To Do on the web,
+          Windows, Mac, iOS, and Android, for both work or school accounts and personal Microsoft
+          accounts.
+      - url: https://support.microsoft.com/en-us/planner/to-do-to-planner
+        publisher: Microsoft Support
+        kind: primary
+        published: 2026-11
+        archive: https://web.archive.org/web/20261119030635/https://support.microsoft.com/en-us/planner/to-do-to-planner
+        quote: >-
+          To Do apps are also retiring for personal Microsoft accounts, including Microsoft 365
+          Personal and Family. Planner is not available for these accounts.
+      - url: https://support.microsoft.com/en-us/planner/to-do-to-planner
+        publisher: Microsoft Support
+        kind: primary
+        published: 2026-11
+        archive: https://web.archive.org/web/20261119030635/https://support.microsoft.com/en-us/planner/to-do-to-planner
+        quote: Existing To Do tasks and lists will not migrate to Planner.
+      - url: https://support.microsoft.com/en-us/planner/to-do-to-planner
+        publisher: Microsoft Support
+        kind: primary
+        published: 2026-11
+        archive: https://web.archive.org/web/20261119030635/https://support.microsoft.com/en-us/planner/to-do-to-planner
+        quote: Microsoft will provide a way to export your To Do data before the apps retire.
+      - url: https://support.microsoft.com/en-us/planner/to-do-to-planner
+        publisher: Microsoft Support
+        kind: primary
+        published: 2026-11
+        archive: https://web.archive.org/web/20261119030635/https://support.microsoft.com/en-us/planner/to-do-to-planner
+        quote: Existing To Do tasks will remain accessible in Planner through June 30, 2027
+      - url: https://support.microsoft.com/en-us/planner/to-do-to-planner
+        publisher: Microsoft Support
+        kind: primary
+        published: 2026-11
+        archive: https://web.archive.org/web/20261119030635/https://support.microsoft.com/en-us/planner/to-do-to-planner
+        quote: The underlying To Do service, APIs, and related synchronization support will retire on separate, later timelines.
+      - url: https://support.microsoft.com/en-us/planner/to-do-to-planner
+        publisher: Microsoft Support
+        kind: primary
+        published: 2026-11
+        archive: https://web.archive.org/web/20261119030635/https://support.microsoft.com/en-us/planner/to-do-to-planner
+        quote: Native Planner apps for Windows and Mac are not planned as replacements for To Do’s desktop apps.
+      - url: https://support.microsoft.com/en-us/planner/to-do-to-planner
+        publisher: Microsoft Support
+        kind: primary
+        published: 2026-11
+        archive: https://web.archive.org/web/20261119030635/https://support.microsoft.com/en-us/planner/to-do-to-planner
+        quote: Choose another task-management application that meets your needs.
+      - url: https://9to5mac.com/2026/11/19/microsoft-to-do-is-retiring-including-mac-and-ios-apps/
+        publisher: 9to5Mac
+        kind: press
+        published: 2026-11-19
+        archive: https://web.archive.org/web/20261121084521/https://9to5mac.com/2026/11/19/microsoft-to-do-is-retiring-including-mac-and-ios-apps/
+        quote: >-
+          We’re bringing task management experiences together across Microsoft 365 to make it
+          easier for customers to manage individual tasks and team plans.
+      - url: https://9to5mac.com/2026/11/19/microsoft-to-do-is-retiring-including-mac-and-ios-apps/
+        publisher: 9to5Mac
+        kind: press
+        published: 2026-11-19
+        archive: https://web.archive.org/web/20261121084521/https://9to5mac.com/2026/11/19/microsoft-to-do-is-retiring-including-mac-and-ios-apps/
+        quote: >-
+          If that’s how you use To Do, you’ll need to pick another task manager, even if you pay for
+          Microsoft 365 Personal or Family, according to the company.
+      - url: https://9to5google.com/2026/11/20/microsoft-to-do-shut-down-wunderlist/
+        publisher: 9to5Google
+        kind: press
+        published: 2026-11-20
+        archive: https://web.archive.org/web/20261121125001/https://9to5google.com/2026/11/20/microsoft-to-do-shut-down-wunderlist/
+        quote: Microsoft’s shuffle, notably, leaves general consumers without a replacement app.
+    added: 2026-12-07
+    updated: 2026-12-07
+    sources_checked: 2026-12-07
+    status_checked: 2026-12-07
