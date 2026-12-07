@@ -61,7 +61,7 @@ changes:
     added: 2026-11-19
     updated: 2026-11-19
     sources_checked: 2026-11-19
-    status_checked: 2026-11-19
+    status_checked: 2026-12-07
 
   - id: cortana-search-edge-only
     date: 2016-04-28
@@ -352,7 +352,7 @@ changes:
     added: 2026-11-19
     updated: 2026-11-19
     sources_checked: 2026-11-19
-    status_checked: 2026-11-19
+    status_checked: 2026-12-07
 
   - id: edgedeflector-blocked
     date: 2021-11-22
@@ -498,7 +498,7 @@ changes:
     added: 2026-11-19
     updated: 2026-11-19
     sources_checked: 2026-11-19
-    status_checked: 2026-11-19
+    status_checked: 2026-12-07
 
   - id: new-outlook-imap-sync
     date: 2023-11-10
