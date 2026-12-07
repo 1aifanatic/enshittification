@@ -135,7 +135,7 @@ changes:
     added: 2026-11-26
     updated: 2026-11-26
     sources_checked: 2026-11-26
-    status_checked: 2014-08-27
+    status_checked: 2026-12-07
 
   - id: surestream-ads
     date: 2016-11-02
@@ -237,7 +237,7 @@ changes:
     added: 2026-11-23
     updated: 2026-11-23
     sources_checked: 2026-11-23
-    status_checked: 2023-05-25
+    status_checked: 2026-12-07
 
   - id: highlights-storage-cap
     date: 2025-02-19
@@ -300,7 +300,7 @@ changes:
     added: 2026-11-23
     updated: 2026-11-23
     sources_checked: 2026-11-23
-    status_checked: 2025-04-14
+    status_checked: 2026-12-07
 
   - id: ai-training-default
     date: 2026-08-12
