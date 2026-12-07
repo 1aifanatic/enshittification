@@ -135,7 +135,7 @@ changes:
       start paying.
     severity: 2
     status: in-force
-    related: [evernote/price-2016]
+    related: [evernote/price-2016, evernote/free-one-device]
     sources:
       - url: https://blog.evernote.com/blog/2016/06/28/changes-to-evernotes-pricing-plans/
         publisher: Evernote
@@ -162,7 +162,7 @@ changes:
           You can access Evernote via the web browser from as many computers as you like, even on a
           Basic account.
     added: 2026-11-21
-    updated: 2026-11-21
+    updated: 2026-12-07
     sources_checked: 2026-11-21
     status_checked: 2026-11-21
 
@@ -299,8 +299,66 @@ changes:
     added: 2026-11-21
     updated: 2026-11-21
     sources_checked: 2026-11-21
-    status_checked: 2026-11-21
+    status_checked: 2026-12-07
 
+  - id: free-one-device
+    date: 2024-08-06
+    date_kind: effective
+    category: paywall
+    title: Evernote limits free accounts to 1 device, counting the web
+    question: When did Evernote limit free accounts to one device?
+    what_changed: >-
+      From 6 August 2024, Evernote let new and existing free accounts use only 1 connected device at
+      a time, down from 2. The web version counted as a device, and switching meant logging out on
+      one and back in on another.
+    before: 2 devices
+    after: 1 device, web included
+    user_impact: >-
+      Free users with Evernote on more than one phone, computer or browser had to disconnect all but
+      one and log out to switch between them, or start paying.
+    company_said: >-
+      Evernote said its terms let it change the service, so it didn't need to give users advance
+      notice of the new device limit.
+    severity: 2
+    status: in-force
+    related: [evernote/basic-two-devices, evernote/free-50-notes]
+    sources:
+      - url: https://help.evernote.com/hc/en-us/articles/32039082181139-Device-limits-in-Evernote-Free-August-2024
+        publisher: Evernote
+        kind: primary
+        published: 2024-08-14
+        archive: https://web.archive.org/web/20240814155529/https://help.evernote.com/hc/en-us/articles/32039082181139-Device-limits-in-Evernote-Free-August-2024
+        quote: >-
+          As of August 6, 2024, new and existing Free accounts will be able to access their
+          Evernote account from one connected device at a time. This is a change from the previous
+          Free device limit of two connected devices.
+      - url: https://help.evernote.com/hc/en-us/articles/32039082181139-Device-limits-in-Evernote-Free-August-2024
+        publisher: Evernote
+        kind: primary
+        published: 2024-08-14
+        archive: https://web.archive.org/web/20240814155529/https://help.evernote.com/hc/en-us/articles/32039082181139-Device-limits-in-Evernote-Free-August-2024
+        quote: >-
+          Going forward, you can switch devices by simply logging out of Evernote on one device and
+          logging back in on another.
+      - url: https://help.evernote.com/hc/en-us/articles/32039082181139-Device-limits-in-Evernote-Free-August-2024
+        publisher: Evernote
+        kind: primary
+        published: 2024-08-14
+        archive: https://web.archive.org/web/20240814155529/https://help.evernote.com/hc/en-us/articles/32039082181139-Device-limits-in-Evernote-Free-August-2024
+        quote: >-
+          we do not need to give users advance notice about account changes like the new device
+          limit.
+      - url: https://help.evernote.com/hc/en-us/articles/32039082181139-Understanding-Evernote-Free-Plan-Limits-1-Device-Explained
+        publisher: Evernote
+        kind: primary
+        published: 2024-12-13
+        archive: https://web.archive.org/web/20250121085917/https://help.evernote.com/hc/en-us/articles/32039082181139-Understanding-Evernote-Free-Plan-Limits-1-Device-Explained
+        quote: >-
+          Yes, Evernote Web also counts as one device.
+    added: 2026-12-07
+    updated: 2026-12-07
+    sources_checked: 2026-12-07
+    status_checked: 2026-12-07
   - id: advanced-migration-2025
     date: 2025-07
     date_kind: effective
@@ -390,4 +448,4 @@ changes:
     added: 2026-11-21
     updated: 2026-11-21
     sources_checked: 2026-11-21
-    status_checked: 2026-11-21
+    status_checked: 2026-12-07
