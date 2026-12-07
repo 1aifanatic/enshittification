@@ -190,7 +190,7 @@ changes:
     added: 2026-11-20
     updated: 2026-11-20
     sources_checked: 2026-11-20
-    status_checked: 2026-11-20
+    status_checked: 2026-12-07
 
   - id: nest-secure-shutdown
     date: 2023-04-07
@@ -242,7 +242,7 @@ changes:
     added: 2026-11-20
     updated: 2026-11-20
     sources_checked: 2026-11-20
-    status_checked: 2026-11-20
+    status_checked: 2026-12-07
 
   - id: dropcam-shutdown
     date: 2023-04-07
@@ -292,7 +292,7 @@ changes:
     added: 2026-11-20
     updated: 2026-11-20
     sources_checked: 2026-11-20
-    status_checked: 2026-11-20
+    status_checked: 2026-12-07
 
   - id: aware-price-2023
     date: 2023-09-01
@@ -479,7 +479,7 @@ changes:
     added: 2026-11-20
     updated: 2026-11-20
     sources_checked: 2026-11-20
-    status_checked: 2026-11-20
+    status_checked: 2026-12-07
 
   - id: aware-price-2025
     date: 2025-07-16
