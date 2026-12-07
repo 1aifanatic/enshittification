@@ -4,6 +4,89 @@ company: microsoft
 url: https://learn.microsoft.com/en-us/previous-versions/bing/search-apis/
 
 changes:
+  - id: price-2023
+    date: 2023-02
+    date_kind: announced
+    effective: 2023-05-01
+    category: price-rise
+    title: Bing Search APIs go up, with the S1 tier from $7 to $25 per 1,000 transactions
+    what_changed: >-
+      Microsoft said in February 2023 that Bing Search API prices would rise in every market on 1
+      May 2023, taking S1 from $7 to $25 per 1,000 transactions. S2 went from $3 to $15 and the Bing
+      Statistics add-in from $1 to $10, while the free tier stayed at 1,000 transactions a month.
+      Bing Custom Search went up too, its S1 from $4 to $18.
+    before: $7 per 1,000 transactions on S1
+    after: $25 per 1,000 transactions on S1
+    user_impact: >-
+      Developers and companies on the paid Bing Search API tiers without a custom agreement with
+      Microsoft were charged the higher prices from 1 May 2023.
+    company_said: >-
+      Microsoft said the new pricing more accurately reflected the technology investments Bing
+      continues to make to improve Search.
+    severity: 2
+    status: in-force
+    related: [bing-search-api/apis-retired]
+    sources:
+      - url: https://www.microsoft.com/en-us/bing/apis/pricing-update
+        publisher: Microsoft Bing
+        kind: primary
+        published: 2023-02
+        archive: https://web.archive.org/web/20230217061754/https://www.microsoft.com/en-us/bing/apis/pricing-update
+        quote: >-
+          The existing Microsoft Bing Search APIs will increase in price effective May 1, 2023. The
+          price increase will apply to all markets.
+      - url: https://www.microsoft.com/en-us/bing/apis/pricing-update
+        publisher: Microsoft Bing
+        kind: primary
+        published: 2023-02
+        archive: https://web.archive.org/web/20230217061754/https://www.microsoft.com/en-us/bing/apis/pricing-update
+        quote: >-
+          The new pricing model reflects more accurately the technology investments Bing continues
+          to make to improve Search.
+      - url: https://www.ghacks.net/2023/02/17/microsoft-increases-bing-search-api-pricing-by-up-to-1000/
+        publisher: gHacks
+        kind: press
+        published: 2023-02-17
+        archive: https://web.archive.org/web/20230217093816/https://www.ghacks.net/2023/02/17/microsoft-increases-bing-search-api-pricing-by-up-to-1000/
+        quote: >-
+          Instance S1's price, for example, increases from $7 per 1000 transactions to $25 per 1000
+          transactions.
+      - url: https://www.ghacks.net/2023/02/17/microsoft-increases-bing-search-api-pricing-by-up-to-1000/
+        publisher: gHacks
+        kind: press
+        published: 2023-02-17
+        archive: https://web.archive.org/web/20230217093816/https://www.ghacks.net/2023/02/17/microsoft-increases-bing-search-api-pricing-by-up-to-1000/
+        quote: >-
+          Instance S2's price jumps from $3 for 1000 transactions to $15, and the price for Bing
+          Statistics Add-in transactions jumps from $1 per 1000 transactions to $10 per 1000
+          transactions.
+      - url: https://www.ghacks.net/2023/02/17/microsoft-increases-bing-search-api-pricing-by-up-to-1000/
+        publisher: gHacks
+        kind: press
+        published: 2023-02-17
+        archive: https://web.archive.org/web/20230217093816/https://www.ghacks.net/2023/02/17/microsoft-increases-bing-search-api-pricing-by-up-to-1000/
+        quote: >-
+          The only instance without a price change is the free instance. It is limited to 1000
+          transactions per month
+      - url: https://www.ghacks.net/2023/02/17/microsoft-increases-bing-search-api-pricing-by-up-to-1000/
+        publisher: gHacks
+        kind: press
+        published: 2023-02-17
+        archive: https://web.archive.org/web/20230217093816/https://www.ghacks.net/2023/02/17/microsoft-increases-bing-search-api-pricing-by-up-to-1000/
+        quote: >-
+          The change impacts all developers and organizations who query Microsoft Bing Search APIs
+          in their products and do not have custom agreements with the company.
+      - url: https://www.microsoft.com/en-us/bing/apis/pricing
+        publisher: Microsoft Bing
+        kind: pricing-page
+        published: 2023-05-13
+        archive: https://web.archive.org/web/20230513055636/https://www.microsoft.com/en-us/bing/apis/pricing
+        quote: $25 per 1,000 transactions
+    added: 2026-12-07
+    updated: 2026-12-07
+    sources_checked: 2026-12-07
+    status_checked: 2026-12-07
+
   - id: apis-retired
     date: 2025-08-11
     date_kind: effective
