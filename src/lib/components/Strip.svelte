@@ -2,6 +2,7 @@
   import Pictogram from '#lib/components/Pictogram.svelte';
   import { fit, height, marks, nowAt } from '#lib/strip.ts';
   import { levelOf, type Entry } from '#lib/data/types.ts';
+  import { plural } from '#lib/format.ts';
 
   let {
     changes,
@@ -31,7 +32,7 @@
   style:--narrow-posts={posts.narrow}
   style:--wide-fit={fit.wide}
   style:--narrow-fit={fit.narrow}
-  aria-label="{name}, {changes.length} changes on a year line"
+  aria-label="{name}, {plural(changes.length, 'change')} on a year line"
 >
   {#if now < 100}
     <li class="now" style:--at="{now}%" aria-hidden="true"></li>

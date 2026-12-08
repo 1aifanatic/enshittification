@@ -2,6 +2,7 @@ import { data, stats } from '#lib/server/data.ts';
 import { shortDate } from '#lib/dates.ts';
 import { absolute, site } from '#lib/site.ts';
 import { levelOf } from '#lib/data/types.ts';
+import { plural } from '#lib/format.ts';
 
 export const prerender = true;
 
@@ -24,7 +25,7 @@ export const GET = () => {
       link(
         `${service.name}, every change`,
         `/${service.service}`,
-        `${service.changes.length} changes, newest first`
+        `${plural(service.changes.length, 'change')}, newest first`
       ),
       ...service.changes.map((change) =>
         link(change.title, change.path, `${shortDate(change.date)}, ${levelOf(change.severity)}`)
